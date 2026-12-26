@@ -84,4 +84,34 @@ def main():
         .sort_values("YearMonth")
     )
     plt.figure(figsize=(12, 5))
-    plt.plot(monthly["YearMonth"], monthly["Revenue"] / 1e6, marker="o", linewidth=2, color
+    plt.plot(monthly["YearMonth"], monthly["Revenue"] / 1e6, marker="o", linewidth=2, color="#2563eb")
+    plt.title("SalesScope: Monthly Valid Revenue Trend (Dec 2009 - Dec 2011)", fontsize=13, fontweight="bold")
+    plt.xlabel("Month")
+    plt.ylabel("Revenue (Million GBP)")
+    plt.xticks(rotation=45, ha="right")
+    plt.grid(axis="y", linestyle="--", alpha=0.5)
+    plt.tight_layout()
+    trend_path = FIGURES_DIR / "monthly_revenue_trend.png"
+    plt.savefig(trend_path, dpi=150)
+    plt.close()
+    print(f"Saved chart to: {trend_path}")
+
+    # 3. Top 10 countries (excluding UK for clearer international view)
+    top_intl = country_summary[country_summary["Country"] != "United Kingdom"].head(10).sort_values("total_revenue_gbp")
+    plt.figure(figsize=(10, 5))
+    plt.barh(top_intl["Country"], top_intl["total_revenue_gbp"] / 1e3, color="#0d9488")
+    plt.title("SalesScope: Top 10 International Markets by Revenue (Excl. UK)", fontsize=13, fontweight="bold")
+    plt.xlabel("Revenue (Thousand GBP)")
+    plt.ylabel("Country")
+    plt.grid(axis="x", linestyle="--", alpha=0.5)
+    plt.tight_layout()
+    country_chart_path = FIGURES_DIR / "top_10_intl_countries.png"
+    plt.savefig(country_chart_path, dpi=150)
+    plt.close()
+    print(f"Saved chart to: {country_chart_path}")
+
+    print("\nAnalysis complete!")
+
+
+if __name__ == "__main__":
+    main()
