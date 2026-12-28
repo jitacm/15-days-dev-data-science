@@ -54,11 +54,25 @@ Kharif, Rabi and Summer denote monsoon, cool and hot reporting seasons. Conventi
 
 ## Blanks and deliberate quality issues
 
-An empty CSV field indicates an unknown or inapplicable value. Preserve the distinction from numeric zero. District and crop spellings may contain extra spaces or mixed case. Irrigation area, fertilizer quantity and humidity may be unreported. The climate key is unique. Crop observations may repeat and spelling differences can prevent exact matches. Agricultural years are integer start years. No exact planting or harvest dates are recorded.Exact copies were appended to about 1% of the crop observations. Investigate extreme values before excluding them. Review unfamiliar categories against the vocabulary before treating them as invalid.
+An empty CSV field indicates an unknown or inapplicable value. Preserve the distinction from numeric zero. District and crop spellings may contain extra spaces or mixed case. Irrigation area, fertilizer quantity and humidity may be unreported.
+
+The climate key is unique. Crop observations may repeat, and spelling differences can prevent exact matches. Agricultural years are integer start years. No exact planting or harvest dates are recorded.
+
+Exact copies were appended to about 1% of the crop observations. During analysis, 157 exact duplicate crop rows were identified. These records were retained rather than silently removed. Investigate extreme values before excluding them. Review unfamiliar categories against the vocabulary before treating them as invalid.
 
 ## Cleaning and validation
 
-Record group sizes before and after each change. Keep original labels alongside proposed mappings until ambiguous cases have been reviewed. Compare repeated IDs across all fields before deciding what to retain. Check irrigated land against planted area. Test duplicate climate keys and unmatched district spellings. Verify the temperature ordering and retain crop IDs.
+The analysis standardizes state, district and season labels by trimming whitespace and normalizing case while retaining the original raw datasets unchanged.
+
+Crop and climate records are linked using state, district, agricultural_year and season. The climate dataset contains unique matching keys, allowing a validated many-to-one merge.
+
+Before label normalization, 15,341 of 15,907 crop records matched climate records. After normalization, all 15,907 records matched.
+
+The analysis also checks missing values, exact duplicate crop records, unmatched keys, production totals before and after merging, temperature ordering and irrigation-area bounds.
+
+Yield is calculated as production in tonnes divided by cultivated area in hectares, with checks for non-positive cultivated area.
+
+Climate summaries use unique climate observations to avoid counting the same rainfall measurement multiple times when several crop records refer to one climate key.
 
 ## Load and preserve
 
