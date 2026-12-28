@@ -119,7 +119,10 @@ AgriVision/
 │   └── figures/
 │       └── .gitkeep
 ├── src/
-│   └── load_data.py
+│   ├── load_data.py
+│   └── report.py
+├── tests/
+│   └── test_report.py
 ├── requirements.txt
 ├── README.md
 └── CONTRIBUTING.md
@@ -149,6 +152,15 @@ jupyter notebook
 ```
 
 Open [the notebook](notebooks/AgriVision.ipynb), select the environment’s Python kernel and run the cells in order. The data files work offline after installation. If imports fail, check which Python the kernel uses.
+
+### Annual crop report
+
+```sh
+python src/report.py 2020
+python src/report.py 2020 --output reports/crops-2020.md
+```
+
+The report covers one start year from 1990 through 2024. It removes exact duplicate records, unifies crop spelling and lists records, districts, area, production and area-weighted yield for each crop. The raw files stay unchanged and an existing output file is never replaced. Run the checks with `python -m unittest discover -s tests -v`.
 
 ### Notebook walkthrough
 
