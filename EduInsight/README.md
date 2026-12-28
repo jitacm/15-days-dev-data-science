@@ -68,7 +68,7 @@ Use Python 3.11 or 3.12 for a straightforward setup. From the repository root, r
 **Windows PowerShell**
 
 ```powershell
-cd Project-01-EduInsight
+cd EduInsight
 py -3 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 ```
@@ -76,7 +76,7 @@ py -3 -m venv .venv
 **Linux or macOS**
 
 ```bash
-cd Project-01-EduInsight
+cd EduInsight
 python3 -m venv .venv
 source .venv/bin/activate
 ```
