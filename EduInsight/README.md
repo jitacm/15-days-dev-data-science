@@ -129,3 +129,11 @@ Jakub Kuzilek, Martin Hlosta and Zdenek Zdrahal (2015). [Open University Learnin
 2. Keep your change focused. Preserve `data/raw/` and use `data/processed/` for derived tables and `reports/figures/` for charts.
 3. Restart the kernel and run the notebook in order. Clear saved outputs and exclude local environments and caches.
 4. Open a pull request describing the change, how you tested it and any assumptions. Link the relevant issue if available. Your pull request is your submission.
+## Key Data Quality Checks & Limitations
+
+Before comparing student performance across courses, keep these checks in mind:
+
+- **Missing values:** Check `studentInfo.csv` (e.g., `imd_band`), `studentAssessment.csv` (`score`), and `studentRegistration.csv` (`date_unregistration`) for blank or null entries before calculating averages.
+- **Unit of analysis:** A single student (`id_student`) can enroll in multiple modules or repeat a presentation. Group carefully by `(id_student, code_module, code_presentation)` to avoid double-counting.
+- **Withdrawn students:** Students with a `date_unregistration` value may have incomplete assessment records, which can skew score comparisons if treated the same as students who finished the offering.
+- **Assessment weights:** Exam and assignment weights in `assessments.csv` vary by module presentation, so raw scores should not be averaged directly without accounting for `weight`.
