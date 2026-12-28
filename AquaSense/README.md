@@ -30,6 +30,60 @@ Water monitoring teams could plan repeat sampling and laboratory staff could rev
 
 ## Existing functionality
 
+AquaSense now provides reusable Python modules for loading, validating, analyzing and visualizing water quality records.
+
+### 1. Dataset loading
+- Loads the original CSV using project-relative paths.
+- Handles missing files, empty datasets and malformed CSV input.
+- Returns a Pandas DataFrame without modifying raw data.
+
+### 2. Measurement validation
+- Checks required dataset columns.
+- Identifies non-numeric measurement values.
+- Checks pH values outside the 0–14 range.
+- Detects negative measurement values.
+- Preserves the original DataFrame.
+
+### 3. Data quality reporting
+- Calculates missing values and missing percentages.
+- Identifies exact duplicate rows.
+- Reports data types and unique values for each column.
+
+### 4. Statistical analysis
+- Calculates count, mean, standard deviation, minimum, maximum and quartiles.
+- Includes median, missing-value counts and skewness.
+
+### 5. Outlier detection
+- Uses the Interquartile Range (IQR) method.
+- Reports lower and upper bounds.
+- Calculates outlier counts and percentages.
+- Supports configurable IQR multipliers.
+
+### 6. Correlation analysis
+- Supports Pearson, Spearman and Kendall correlation methods.
+- Generates correlation matrices.
+- Creates and saves annotated correlation heatmaps.
+
+### 7. Processed dataset export
+- Exports DataFrames as CSV files.
+- Stores processed files in `data/processed/`.
+- Keeps the original raw dataset unchanged.
+
+### 8. Exploratory visualizations
+- Generates distribution histograms for pH, turbidity, hardness and temperature.
+- Saves generated figures in `reports/figures/`.
+
+### Automated testing
+
+The project includes pytest tests for validation, data quality reporting, statistical analysis, outlier detection, correlation analysis, CSV export and visualization.
+
+Run all tests from the repository root:
+
+```bash
+python -m pytest AquaSense/tests/ -v
+```
+
+**Important:** AquaSense uses synthetic teaching data. Statistical patterns and correlations are exploratory findings, not evidence of drinking-water safety or causal relationships.
 The [Python loader](src/load_data.py) locates input files relative to its own folder. It checks for missing files, empty tables and basic parsing errors. Call load_dataset() to obtain a Pandas DataFrame. The [notebook](notebooks/AquaSense.ipynb) previews the first ten rows and lists raw categories for water_source. Later sections provide space for investigation. Running the starter leaves all input files intact.
 
 ### Technology stack
@@ -94,12 +148,35 @@ AquaSense/
 │   ├── raw/
 │   │   └── water_quality.csv
 │   ├── processed/
+│   │   └── water_quality_processed.csv
 │   │   └── .gitkeep
 │   └── DATASET.md
 ├── notebooks/
 │   └── AquaSense.ipynb
 ├── reports/
 │   └── figures/
+│       ├── correlation_heatmap.png
+│       ├── ph_distribution.png
+│       ├── turbidity_ntu_distribution.png
+│       ├── hardness_mg_l_distribution.png
+│       └── temperature_celsius_distribution.png
+├── src/
+│   ├── load_data.py
+│   ├── validate.py
+│   ├── quality_report.py
+│   ├── statistical_report.py
+│   ├── outlier_detection.py
+│   ├── correlation_analysis.py
+│   ├── export_data.py
+│   └── visualizations.py
+├── tests/
+│   ├── test_validate.py
+│   ├── test_quality_report.py
+│   ├── test_statistical_report.py
+│   ├── test_outlier_detection.py
+│   ├── test_correlation_analysis.py
+│   ├── test_export_data.py
+│   └── test_visualizations.py
 │       └── .gitkeep
 ├── src/
 │   └── load_data.py
@@ -107,6 +184,8 @@ AquaSense/
 ├── README.md
 └── CONTRIBUTING.md
 ```
+
+The `src/` directory contains reusable analysis modules. Automated tests are maintained in `tests/`. Generated CSV files belong in `data/processed/`, while charts are stored in `reports/figures/`. Original observations remain in `data/raw/` and must not be modified.
 
 The banner in `assets` illustrates the project. The raw directory holds the source observations described in the dictionary. The dataset guide explains their origins. Keep derived CSVs in `data/processed` and charts in `reports/figures`. Both directories use `.gitkeep` to stay in version control while empty. The notebook contains the investigation, and the script provides reusable input checks. The requirements file lists dependencies. This README covers usage and the contribution guide covers review.
 
@@ -126,6 +205,65 @@ python -m pip install -r requirements.txt
 
 ## How to run
 
+Run these commands from the AquaSense project directory.
+
+### 1. Load the dataset
+
+```bash
+python src/load_data.py
+```
+
+### 2. Validate measurements
+
+```bash
+python -c "from src.validate import validate_dataset; from src.load_data import load_dataset; print(validate_dataset(load_dataset()))"
+```
+
+### 3. Generate data quality report
+
+```bash
+python src/quality_report.py
+```
+
+### 4. Generate statistical report
+
+```bash
+python src/statistical_report.py
+```
+
+### 5. Run outlier detection
+
+```bash
+python src/outlier_detection.py
+```
+
+### 6. Generate correlation heatmap
+
+```bash
+python src/correlation_analysis.py
+```
+
+### 7. Export processed dataset
+
+```bash
+python src/export_data.py
+```
+
+### 8. Generate distribution visualizations
+
+```bash
+python src/visualizations.py
+```
+
+### 9. Run automated tests
+
+From the repository root:
+
+```bash
+python -m pytest AquaSense/tests/ -v
+```
+
+Generated reports and figures are saved in their respective project directories. The raw dataset is preserved.
 ```sh
 python src/load_data.py
 jupyter notebook
@@ -179,6 +317,71 @@ How can readers explore a station over time? Consider building the following ext
 
 ## Contributions
 
+Contributions are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting changes.
+
+### Implemented contributions
+
+- Measurement validation and input checks.
+- Missing-value and duplicate-row quality reporting.
+- Descriptive statistical analysis.
+- IQR-based outlier detection.
+- Pearson, Spearman and Kendall correlation analysis.
+- Correlation heatmap generation.
+- Processed CSV export.
+- Distribution visualizations for selected measurements.
+- Automated pytest coverage for implemented modules.
+
+### Future contribution opportunities
+
+- Missing-value treatment strategies with documented assumptions.
+- Duplicate sample ID investigation.
+- Standardization of district and water-source labels.
+- District-wise and state-wise comparisons.
+- Seasonal and monthly trend analysis.
+- Water-source comparison.
+- Data quality scoring.
+- Interactive data exploration dashboard.
+
+### Pull request checklist
+
+- Keep original files in `data/raw/` unchanged.
+- Include reproducible code and relevant tests.
+- Document assumptions and limitations.
+- Use clear chart titles, axis labels and units.
+- Avoid unsupported causal or drinking-water safety claims.
+- Keep changes limited to the AquaSense project.
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines and the pull request workflow.
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for all 25 opportunities and the pull request workflow. Multiple analyses, scripts, charts and original proposals are welcome.
+
+
+### Testing and validation
+
+AquaSense uses pytest to verify the reusable analysis modules.
+
+Run the complete test suite from the repository root:
+
+```bash
+python -m pytest AquaSense/tests/ -v
+```
+
+The automated tests cover:
+
+- Required-column and measurement validation.
+- Missing values and invalid input handling.
+- Data quality statistics and duplicate detection.
+- Descriptive statistical calculations.
+- IQR-based outlier detection.
+- Correlation calculations and heatmap file generation.
+- Processed CSV export and data preservation.
+- Distribution plot generation.
+
+Tests use small sample DataFrames and temporary directories where appropriate. They verify expected results, error handling and that input data is not modified.
+
+The original raw dataset should remain unchanged throughout analysis and testing.
+
+**Limitations:** The dataset is synthetic. Outlier flags are statistical indicators, not proof of measurement errors. Correlations do not establish causation, and these analyses cannot determine whether water is safe to drink.
 - **Beginner** — missing value treatment, duplicate sample identification, ph distribution analysis, turbidity distribution.
 - **Intermediate** — standardization of location names, water hardness analysis, conductivity comparison, temperature variation analysis.
 - **Advanced** — data quality scoring, interactive dashboard.
