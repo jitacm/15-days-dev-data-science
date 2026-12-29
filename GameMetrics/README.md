@@ -104,7 +104,10 @@ GameMetrics/
 │   └── figures/
 │       └── .gitkeep
 ├── src/
+│   ├── developer_report.py
 │   └── load_data.py
+├── tests/
+│   └── test_developer_report.py
 ├── requirements.txt
 ├── README.md
 └── CONTRIBUTING.md
@@ -134,6 +137,25 @@ jupyter notebook
 ```
 
 Open [the notebook](notebooks/GameMetrics.ipynb), select the environment’s Python kernel and run the cells in order. The data files work offline after installation. If imports fail, check which Python the kernel uses.
+
+### Compare studios
+
+Run these commands from the project directory.
+
+```sh
+python -m src.developer_report
+python -m src.developer_report --platform VR --min-titles 15
+python -m unittest discover -s tests
+```
+
+The report has one row per studio, ordered by median sales per title.
+
+- Exact duplicate rows are counted once, and the output shows how many were removed.
+- Studios with fewer than `--min-titles` titles are left out. The default is 20.
+- `critic_scored` and `user_scored` show how many titles have each score. A median shows `-` when that number is below the minimum.
+- `--platform` and `--genre` narrow the selection.
+
+All 80 studios pass the default minimum across the full dataset. For VR alone none do, and nine have at least 15 titles. The data is synthetic, so the order says nothing about real studios.
 
 ### Notebook walkthrough
 
