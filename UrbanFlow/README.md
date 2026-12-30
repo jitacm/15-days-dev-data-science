@@ -18,7 +18,7 @@ The objective is to trace each chart back to recorded observations. Use the dash
 
 - **Overview** — Compare valid trips, all rows, mean minutes, station count and membership bars.
 - **Trip Explorer** — Use membership and calendar bounds, then search the table using its toolbar. Check missing counts against selected rows.
-- **Travel Patterns** — Read departure counts by hour and weekday, the ten busiest named starts, a duration histogram in minutes and the net flow of each station.
+- **Travel Patterns** — Read departure counts by hour and weekday, the ten busiest named starts, a duration histogram in minutes and the net flow of each station. Choose an hour window, such as 7 to 10, to see which stations lose bicycles at that time. **Suggested transfers** pairs them with nearby stations that gain bicycles, on a map and as CSV.
 - **Station Map** — Choose station names and open blue markers. The coordinate table includes departure counts.
 - **About Dataset** — Review provenance, selection, credits and the complete field dictionary.
 
@@ -118,6 +118,10 @@ Departures reflect sampled ride starts, never dock inventory. Ordering can bias 
 
 Parse ISO start and end clocks independently. The overview counts all selected rows and shows invalid timestamps and negative intervals separately. Valid trips include zero minutes. Group valid rows by local hour, weekday and membership. Rank named origins by departures and use the first valid latitude and longitude for each name. Net flow is arrivals minus departures per station name and skips blank names. It describes sampled rides, not dock inventory.
 
+**Hour window.** A departure counts at its start hour and an arrival at its end hour, both included. One trip can therefore count on one side only. A window such as 22 to 5 runs past midnight.
+
+**Transfers.** Take the stations with the largest losses, starting from the largest. Cover each from the nearest stations that gain trips, up to the chosen distance and without taking more than they gained. Station positions are median coordinates from both trip ends. Distances are great-circle kilometres, so streets make them longer. The rule is greedy. It does not find the shortest total distance or plan a truck route. On all dates, 7 to 10 within 1 km offsets 173 of the 244 trips lost by the ten stations.
+
 **Calculation.** Duration = (end − start) in seconds / 60. For example, 450 seconds gives 7.5 minutes. A negative interval is flagged separately from a failed parse.
 
 A DataFrame holds one source record per row. Grouping combines rows with a common label. Counts measure frequency, while the arithmetic mean divides the observed sum by its valid count. Empty groups and missing measurements have distinct meanings. Exact duplicates remain in the raw file. Zero minutes remain valid. Negative and invalid intervals appear separately.
@@ -187,11 +191,13 @@ Paths are relative to `UrbanFlow/`.
 | `src/__init__.py` | Python package marker |
 | `src/charts.py` | Chart construction and labels |
 | `src/data_loader.py` | Raw validation and loading |
-| `src/map_visualization.py` | Departure markers |
+| `src/map_visualization.py` | Departure markers and transfer lines |
 | `src/preprocessing.py` | Typed copy and calendar selection |
+| `src/rebalancing.py` | Hour windows, distances and transfers |
 | `src/station_analysis.py` | Station ranks and point selection |
 | `src/trip_analysis.py` | Duration and calendar groups |
 | `tests/test_data_loader.py` | Offline regression tests |
+| `tests/test_rebalancing.py` | Offline regression tests |
 | `tests/test_trip_analysis.py` | Offline regression tests |
 
 ## Notebook
@@ -225,6 +231,8 @@ Run `python -m pytest` in this folder. Tests use the local snapshot and isolated
 | T13 | Absent file | Start the app in a disposable copy without raw data | Recovery message identifies the data path |
 | T14 | Invalid file | Use a header-only file in a separate copy | Loader rejects the empty dataset |
 | T15 | Net flow | Open Travel Patterns with no filters | E 1 St & 1 Ave shows 174 departures, 127 arrivals and net -47 |
+| T16 | Hour window | Set 7 to 10 with no filters | Grand St & Samuel Dickstein Plaza shows net -31 |
+| T17 | Transfers | Keep 1 km and ten stations for 7 to 10 | 173 of 244 lost trips are offset |
 
 ## Troubleshooting
 
