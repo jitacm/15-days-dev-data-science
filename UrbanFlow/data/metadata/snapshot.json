@@ -1,0 +1,9 @@
+{
+  "url": "https://s3.amazonaws.com/tripdata/202505-citibike-tripdata.zip",
+  "selection": "NYC May 2025 monthly ZIP. Read each CSV in filename order, keeping row 1 and every 60th row thereafter in each part. Preserve the header and original records.",
+  "retrieved_utc": "2026-12-29",
+  "rows": 72094,
+  "columns": 13,
+  "bytes": 14072518,
+  "sha256": "805babddc5746201cce60d7b5e4a5a51352be4c4050ddba352dda292f3c566d0"
+}

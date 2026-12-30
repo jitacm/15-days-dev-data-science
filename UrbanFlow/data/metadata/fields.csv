@@ -1,0 +1,14 @@
+Field,Type,Meaning,Unit,Example,If missing
+ride_id,text,Ride identifier,—,9DD48ABED65F7015,Unreported or inapplicable
+rideable_type,text,Bicycle category,—,classic_bike,Unreported or inapplicable
+started_at,date/time,Departure clock,local time,2025-05-04 14:19:21.329,"Unknown, excluded from calculation"
+ended_at,date/time,Arrival clock,local time,2025-05-04 14:24:15.721,"Unknown, excluded from calculation"
+start_station_name,text,Origin name,—,W Broadway & Spring St,Unreported or inapplicable
+start_station_id,text,Origin code,—,5569.06,Unreported or inapplicable
+end_station_name,text,Destination name,—,Lafayette St & Grand St,Unreported or inapplicable
+end_station_id,text,Destination code,—,5422.09,Unreported or inapplicable
+start_lat,number,Origin latitude,degrees,40.72494672359416,"Unknown, excluded from calculation"
+start_lng,number,Origin longitude,degrees,-74.00165855884552,"Unknown, excluded from calculation"
+end_lat,number,Arrival latitude,degrees,40.72028,"Unknown, excluded from calculation"
+end_lng,number,Arrival longitude,degrees,-73.99879,"Unknown, excluded from calculation"
+member_casual,text,Membership class,—,member,Unreported or inapplicable
