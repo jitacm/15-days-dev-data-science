@@ -18,7 +18,7 @@ The objective is to trace each chart back to recorded observations. Use the dash
 
 - **Overview** — Compare valid trips, all rows, mean minutes, station count and membership bars.
 - **Trip Explorer** — Use membership and calendar bounds, then search the table using its toolbar. Check missing counts against selected rows.
-- **Travel Patterns** — Read departure counts by hour and weekday, the ten busiest named starts and a duration histogram in minutes.
+- **Travel Patterns** — Read departure counts by hour and weekday, the ten busiest named starts, a duration histogram in minutes and the net flow of each station.
 - **Station Map** — Choose station names and open blue markers. The coordinate table includes departure counts.
 - **About Dataset** — Review provenance, selection, credits and the complete field dictionary.
 
@@ -116,7 +116,7 @@ Departures reflect sampled ride starts, never dock inventory. Ordering can bias 
 
 ## Methods
 
-Parse ISO start and end clocks independently. The overview counts all selected rows and shows invalid timestamps and negative intervals separately. Valid trips include zero minutes. Group valid rows by local hour, weekday and membership. Rank named origins by departures and use the first valid latitude and longitude for each name.
+Parse ISO start and end clocks independently. The overview counts all selected rows and shows invalid timestamps and negative intervals separately. Valid trips include zero minutes. Group valid rows by local hour, weekday and membership. Rank named origins by departures and use the first valid latitude and longitude for each name. Net flow is arrivals minus departures per station name and skips blank names. It describes sampled rides, not dock inventory.
 
 **Calculation.** Duration = (end − start) in seconds / 60. For example, 450 seconds gives 7.5 minutes. A negative interval is flagged separately from a failed parse.
 
@@ -224,6 +224,7 @@ Run `python -m pytest` in this folder. Tests use the local snapshot and isolated
 | T12 | Small screen | Narrow browser and reopen sidebar | Controls remain reachable |
 | T13 | Absent file | Start the app in a disposable copy without raw data | Recovery message identifies the data path |
 | T14 | Invalid file | Use a header-only file in a separate copy | Loader rejects the empty dataset |
+| T15 | Net flow | Open Travel Patterns with no filters | E 1 St & 1 Ave shows 174 departures, 127 arrivals and net -47 |
 
 ## Troubleshooting
 

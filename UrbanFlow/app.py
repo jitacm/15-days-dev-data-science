@@ -154,6 +154,11 @@ elif page == pages[2]:
         b.departures(v).head(10), "Start station", "Departures", horizontal=True
     )
     charts.hist(v.minutes, "Duration (min)")
+    st.subheader("Net station flow")
+    st.caption(
+        "Net is arrivals minus departures in the selected trips. Negative stations lose bicycles and positive stations gain them. Blank station names are skipped. This is a sample of rides, not a count of bicycles at a dock."
+    )
+    st.dataframe(b.net_flow(v))
 elif page == pages[3]:
     from streamlit_folium import st_folium
 
