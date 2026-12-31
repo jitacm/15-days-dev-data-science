@@ -1,0 +1,4 @@
+metric,before_imputation,after_imputation
+missing_count,240.0,0.0
+mean_humidity,57.0236,57.0354
+median_humidity,53.345,53.255
