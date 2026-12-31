@@ -7,10 +7,20 @@ import plotly.express as px
 from src.data_loader import ROOT, RAW, load
 from src.preprocessing import clean, window
 from src import charts, energy_analysis as a, time_series as b, sub_metering as c
+from src import anomaly_detection as anomaly
+from src import load_duration_analysis as load_duration
 
 NAME = "PowerPulse"
 TAG = "Understand the energy behind everyday life."
-pages = ["Overview", "Consumption Trends", "Sub-Metering", "Dataset Explorer", "About"]
+pages = [
+    "Overview",
+    "Consumption Trends",
+    "Sub-Metering",
+    "Anomaly Detection",
+    "Load Duration Curve",
+    "Dataset Explorer",
+    "About",
+]
 assets = ROOT / "assets"
 hero = str(assets / "images/hero.webp")
 st.set_page_config(
@@ -159,6 +169,89 @@ elif page == pages[2]:
     )
     st.write("Minute readings in Wh")
     st.dataframe(readings.describe())
+
 elif page == pages[3]:
+    st.subheader("Unusual Hourly Energy Consumption")
+
+    result = anomaly.detect_hourly_anomalies(d)
+
+    if result.empty:
+        st.info("Not enough valid observations to detect anomalies.")
+    else:
+        flagged = result[result["Is anomaly"]]
+
+        col1, col2 = st.columns(2)
+        col1.metric("Hours analysed", len(result))
+        col2.metric("Anomalies detected", len(flagged))
+
+        charts.show(
+            px.scatter(
+                result.reset_index(),
+                x="date",
+                y="Energy (kWh)",
+                color="Is anomaly",
+                color_discrete_map={
+                    False: "#059669",
+                    True: "#F472B6",
+                },
+                title="Hourly Energy Consumption Anomalies",
+                labels={
+                    "date": "Hour",
+                    "Energy (kWh)": "Energy (kWh)",
+                    "Is anomaly": "Anomaly",
+                },
+            )
+        )
+
+        st.subheader("Flagged observations")
+        st.dataframe(flagged)
+
+elif page == "Load Duration Curve":
+    st.subheader("Load Duration Curve")
+    st.caption(
+        "Valid, unique minute-average active power observations ranked from highest "
+        "to lowest. Each observation represents one recorded minute."
+    )
+
+    curve = load_duration.load_duration_curve(d)
+    summary = load_duration.demand_summary(d)
+    if curve.empty:
+        st.info("No valid active-power observations are available for this selection.")
+    else:
+        cols = st.columns(3)
+        for col, (label, value) in zip(cols, summary.items()):
+            col.metric(label, f"{value:,.3f}")
+
+        figure = px.line(
+            curve.reset_index(),
+            x="Rank",
+            y="Demand (kW)",
+            title="Demand ranked from highest to lowest",
+            labels={
+                "Rank": "Observed minute rank",
+                "Demand (kW)": "Active power (kW)",
+            },
+        )
+        figure.update_traces(line={"width": 1.5})
+        charts.show(figure)
+
+        st.subheader("Time spent above a demand threshold")
+        max_demand = float(curve["Demand (kW)"].max())
+        threshold = st.number_input(
+            "Demand threshold (kW)",
+            min_value=0.0,
+            value=max(0.0, round(max_demand * 0.75, 2)),
+            step=0.1,
+        )
+        duration = load_duration.duration_at_or_above(d, [threshold])
+        st.dataframe(duration, hide_index=True)
+        st.caption(
+            "Percentage denominator: valid, unique active-power minute observations "
+            "in the current calendar selection. Missing readings are excluded."
+        )
+        with st.expander("View ranked observations"):
+            st.dataframe(curve)
+
+elif page == pages[4]:
     inspect()
     st.dataframe(d.select_dtypes("number").describe())

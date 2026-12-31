@@ -19,6 +19,9 @@ The objective is to trace each chart back to recorded observations. Use the dash
 - **Overview** — Check measured kWh, mean and peak kW, voltage and minute coverage.
 - **Consumption Trends** — Switch between daily and hourly totals. Read time on x and kWh on y, then inspect coverage in the table.
 - **Sub-Metering** — Compare channel totals and daily lines in kWh. The descriptive table retains original minute Wh.
+- **Load Duration Curve** — Rank valid minute-average active power from highest to lowest; inspect peak, average, minimum and demand-threshold duration.
+
+The load duration view uses each valid, unique minute observation once. Its curve is a ranked distribution rather than a chronological time series. The threshold percentage denominator is the number of valid observations in the current date selection; missing active-power readings are excluded.
 - **Dataset Explorer** — Search source strings and parsed timestamps. Compare missing markers with numeric counts.
 - **About** — Review provenance, selection, credits and the complete field dictionary.
 
@@ -185,6 +188,7 @@ Paths are relative to `PowerPulse/`.
 | `src/preprocessing.py` | Typed copy and calendar selection |
 | `src/sub_metering.py` | Channel selection and Wh conversion |
 | `src/time_series.py` | Unique timestamps and coverage |
+| `src/load_duration_analysis.py` | Ranked demand curve and duration statistics |
 | `tests/test_energy_calculations.py` | Offline regression tests |
 | `tests/test_preprocessing.py` | Offline regression tests |
 
