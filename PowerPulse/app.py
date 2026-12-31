@@ -6,11 +6,24 @@ import pandas as pd
 import plotly.express as px
 from src.data_loader import ROOT, RAW, load
 from src.preprocessing import clean, window
-from src import charts, energy_analysis as a, time_series as b, sub_metering as c
+from src import (
+    charts,
+    energy_analysis as a,
+    time_series as b,
+    sub_metering as c,
+    reactive_power as rp,
+)
 
 NAME = "PowerPulse"
 TAG = "Understand the energy behind everyday life."
-pages = ["Overview", "Consumption Trends", "Sub-Metering", "Dataset Explorer", "About"]
+pages = [
+    "Overview",
+    "Consumption Trends",
+    "Sub-Metering",
+    "Dataset Explorer",
+    "Reactive Power",
+    "About",
+]
 assets = ROOT / "assets"
 hero = str(assets / "images/hero.webp")
 st.set_page_config(
@@ -162,3 +175,64 @@ elif page == pages[2]:
 elif page == pages[3]:
     inspect()
     st.dataframe(d.select_dtypes("number").describe())
+elif page == pages[4]:
+    st.caption(
+        "Reactive power analysis · Hourly and daily measurements"
+    )
+
+    freq = st.radio(
+        "Analysis interval",
+        ["Hourly", "Daily"],
+        horizontal=True,
+    )
+    interval = "h" if freq == "Hourly" else "D"
+
+    comparison = rp.active_reactive_comparison(d, interval)
+    anomalies = rp.detect_high_reactive_periods(d, interval)
+
+    st.subheader("Active vs Reactive Energy")
+
+    fig = px.line(
+        comparison,
+        x=comparison.index,
+        y=[
+            "Active Energy (kWh)",
+            "Reactive Energy (kVARh)",
+        ],
+        markers=True,
+        labels={
+            "value": "Energy",
+            "variable": "Measurement",
+        },
+    )
+
+    fig.data[1].update(yaxis="y2")
+    fig.update_layout(
+        yaxis=dict(title="Active Energy (kWh)"),
+        yaxis2=dict(
+            title="Reactive Energy (kVARh)",
+            overlaying="y",
+            side="right",
+            showgrid=False,
+        ),
+    )
+    charts.show(fig)
+
+    st.subheader("Reactive Energy Trend")
+    charts.series(
+        comparison["Reactive Energy (kVARh)"],
+        "Interval",
+        "Reactive Energy (kVARh)",
+        line=True,
+    )
+
+    st.subheader("Reactive Power Ratio")
+    st.dataframe(comparison)
+
+    st.subheader("High Reactive Energy Periods")
+    flagged = anomalies[anomalies["Is high reactive"]]
+
+    if flagged.empty:
+        st.info("No unusually high reactive energy periods detected.")
+    else:
+        st.dataframe(flagged)
