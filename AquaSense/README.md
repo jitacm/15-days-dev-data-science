@@ -192,3 +192,38 @@ Restart the kernel and run all cells. Check the raw dimensions against the datas
 ### Dataset documentation and references
 
 The [dataset guide](data/DATASET.md) records the simulation assumptions, seed, field definitions and reuse terms. The original AquaSense banner is decorative. For implementation details see [Python](https://docs.python.org/3/), [Pandas](https://pandas.pydata.org/docs/), [NumPy](https://numpy.org/doc/), [Matplotlib](https://matplotlib.org/stable/), [Seaborn](https://seaborn.pydata.org/) and [Jupyter](https://docs.jupyter.org/).
+## Dataset Overview
+- **Records:** 5,555 water quality monitoring entries (2021–2025)
+- **Sources:** 6 water source types (rivers, lakes, wells, reservoirs, etc.)
+- **Key Columns:** `date`, `location` / `station`, `district`, `source_type`, `pH`, `turbidity`, `dissolved_oxygen`, `tds`, `temperature` (check `data/raw/` for exact column names)
+
+## Quick Start & Usage Examples
+
+### 1. Setup
+```bash
+pip install -r requirements.txt
+```
+
+### 2. Load & Inspect the Dataset
+```python
+import pandas as pd
+
+df = pd.read_csv("data/raw/water_quality.csv")  # update filename if needed
+print("Shape:", df.shape)
+print(df.head())
+print("\nMissing values:\n", df.isnull().sum())
+```
+
+### 3. Run Analysis Pipeline
+```bash
+python src/load_data.py
+python src/clean_data.py
+python src/seasonal_analysis.py
+python src/quality_alerts.py
+python src/visualize_trends.py
+```
+
+## Outputs & Reports
+- **Processed CSVs:** Cleaned dataset, station/district quality scores, seasonal summaries, and high-risk alerts under `data/processed/`
+- **Visualizations:** Trend charts and distribution plots under `reports/figures/`
+- **Summary Report:** Key insights documented in `reports/SUMMARY.md`
