@@ -1,0 +1,10 @@
+metric,raw_missing,clean_missing,raw_missing_pct,clean_missing_pct
+ph,212,211,3.816382,3.836364
+hardness_mg_l,0,0,0.000000,0.000000
+solids_mg_l,0,0,0.000000,0.000000
+chloramines_mg_l,0,0,0.000000,0.000000
+sulphate_mg_l,200,197,3.600360,3.581818
+conductivity_us_cm,0,0,0.000000,0.000000
+organic_carbon_mg_l,0,0,0.000000,0.000000
+turbidity_ntu,0,0,0.000000,0.000000
+temperature_celsius,228,226,4.104410,4.109091

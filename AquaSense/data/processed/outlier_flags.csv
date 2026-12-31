@@ -1,0 +1,632 @@
+sample_id,collection_date,state,district,sampling_location,water_source,value,metric,lower_fence,upper_fence
+W04294,2021-08-19,Rajasthan,Jaipur,Jaipur station 3,Groundwater,6.290000,ph,6.328750,8.518750
+W03629,2021-09-28,Maharashtra,Amravati,Amravati station 3,Groundwater,9.390000,ph,6.328750,8.518750
+W02484,2022-04-25,Odisha,Puri,Puri station 3,Groundwater,6.080000,ph,6.328750,8.518750
+W01879,2022-05-06,Rajasthan,Kota,Kota station 3,Groundwater,6.260000,ph,6.328750,8.518750
+W04887,2022-06-21,Gujarat,Rajkot,Rajkot station 3,Groundwater,6.320000,ph,6.328750,8.518750
+W00477,2022-07-01,Gujarat,Kheda,Kheda station 3,Groundwater,8.560000,ph,6.328750,8.518750
+W01459,2022-07-22,Maharashtra,Nagpur,Nagpur station 3,Groundwater,6.060000,ph,6.328750,8.518750
+W02832,2022-08-17,Karnataka,Hassan,Hassan station 3,Groundwater,8.560000,ph,6.328750,8.518750
+W00456,2022-12-01,Karnataka,Hassan,Hassan station 3,Groundwater,6.180000,ph,6.328750,8.518750
+W03200,2024-08-30,Punjab,Patiala,Patiala station 3,Groundwater,6.100000,ph,6.328750,8.518750
+W03141,2025-03-06,Tamil Nadu,Madurai,Madurai station 3,Groundwater,8.560000,ph,6.328750,8.518750
+W01101,2025-11-21,Madhya Pradesh,Bhopal,Bhopal station 3,Groundwater,5.920000,ph,6.328750,8.518750
+W01344,2021-11-11,Madhya Pradesh,Dewas,Dewas station 3,Groundwater,462.950000,hardness_mg_l,227.482500,442.762500
+W00225,2022-03-22,Rajasthan,Jodhpur,Jodhpur station 3,Groundwater,461.560000,hardness_mg_l,227.482500,442.762500
+W01764,2022-06-19,Madhya Pradesh,Sehore,Sehore station 3,Groundwater,473.720000,hardness_mg_l,227.482500,442.762500
+W01313,2022-11-01,Gujarat,Anand,Anand station 3,Groundwater,219.780000,hardness_mg_l,227.482500,442.762500
+W04963,2023-07-16,Uttar Pradesh,Agra,Agra station 3,Groundwater,223.980000,hardness_mg_l,227.482500,442.762500
+W04009,2023-09-13,Karnataka,Dharwad,Dharwad station 3,Groundwater,447.950000,hardness_mg_l,227.482500,442.762500
+W03363,2024-04-01,Odisha,Puri,Puri station 3,Groundwater,445.520000,hardness_mg_l,227.482500,442.762500
+W05241,2024-08-09,Punjab,Bathinda,Bathinda station 3,Groundwater,447.650000,hardness_mg_l,227.482500,442.762500
+W03716,2025-09-29,Maharashtra,Nagpur,Nagpur station 3,Groundwater,224.330000,hardness_mg_l,227.482500,442.762500
+W00327,2021-11-11,Bihar,Patna,Patna station 3,Groundwater,344.790000,solids_mg_l,350.661250,723.271250
+W02705,2022-11-19,Tamil Nadu,Thanjavur,Thanjavur station 3,Groundwater,744.040000,solids_mg_l,350.661250,723.271250
+W02639,2022-12-26,Rajasthan,Ajmer,Ajmer station 3,Groundwater,349.460000,solids_mg_l,350.661250,723.271250
+W02384,2023-01-11,Madhya Pradesh,Dewas,Dewas station 3,Groundwater,746.600000,solids_mg_l,350.661250,723.271250
+W00861,2023-03-12,Uttar Pradesh,Jhansi,Jhansi station 3,Groundwater,750.760000,solids_mg_l,350.661250,723.271250
+W04963,2023-07-16,Uttar Pradesh,Agra,Agra station 3,Groundwater,336.140000,solids_mg_l,350.661250,723.271250
+W01052,2025-02-27,Odisha,Puri,Puri station 3,Groundwater,349.370000,solids_mg_l,350.661250,723.271250
+W02705,2022-11-19,Tamil Nadu,Thanjavur,Thanjavur station 3,Groundwater,1243.310000,conductivity_us_cm,508.022500,1156.382500
+W00861,2023-03-12,Uttar Pradesh,Jhansi,Jhansi station 3,Groundwater,1192.190000,conductivity_us_cm,508.022500,1156.382500
+W04963,2023-07-16,Uttar Pradesh,Agra,Agra station 3,Groundwater,503.300000,conductivity_us_cm,508.022500,1156.382500
+W05203,2025-01-31,Odisha,Balasore,Balasore station 3,Groundwater,1184.020000,conductivity_us_cm,508.022500,1156.382500
+W02495,2022-05-03,Uttar Pradesh,Agra,Agra station 3,Groundwater,0.010000,organic_carbon_mg_l,0.210000,5.810000
+W04780,2024-05-18,Rajasthan,Jodhpur,Jodhpur station 3,Groundwater,0.010000,organic_carbon_mg_l,0.210000,5.810000
+W02228,2024-06-03,Punjab,Sangrur,Sangrur station 3,Groundwater,0.010000,organic_carbon_mg_l,0.210000,5.810000
+W04961,2024-09-03,Uttar Pradesh,Meerut,Meerut station 3,Groundwater,6.040000,organic_carbon_mg_l,0.210000,5.810000
+W01450,2021-01-25,Maharashtra,Amravati,Amravati station 3,Groundwater,6.320000,turbidity_ntu,-2.470000,5.530000
+W00582,2021-02-17,Madhya Pradesh,Sehore,Sehore station 3,Groundwater,6.000000,turbidity_ntu,-2.470000,5.530000
+W00220,2021-03-02,Karnataka,Hassan,Hassan station 3,Groundwater,7.160000,turbidity_ntu,-2.470000,5.530000
+W00218,2021-03-09,Maharashtra,Pune,Pune station 3,Groundwater,5.940000,turbidity_ntu,-2.470000,5.530000
+W05491,2021-03-12,Uttar Pradesh,Bareilly,Bareilly station 3,Groundwater,7.480000,turbidity_ntu,-2.470000,5.530000
+W03532,2021-03-18,Maharashtra,Wardha,Wardha station 3,Groundwater,5.630000,turbidity_ntu,-2.470000,5.530000
+W04866,2021-04-25,Gujarat,Surat,Surat station 3,Groundwater,6.730000,turbidity_ntu,-2.470000,5.530000
+W00068,2021-05-11,Bihar,Purnia,Purnia station 3,Groundwater,6.300000,turbidity_ntu,-2.470000,5.530000
+W02270,2021-06-08,Punjab,Bathinda,Bathinda station 3,Groundwater,10.390000,turbidity_ntu,-2.470000,5.530000
+W01448,2021-07-14,Karnataka,Hassan,Hassan station 3,Groundwater,12.820000,turbidity_ntu,-2.470000,5.530000
+W01269,2021-07-19,Bihar,Nalanda,Nalanda station 3,Groundwater,5.780000,turbidity_ntu,-2.470000,5.530000
+W03629,2021-09-28,Maharashtra,Amravati,Amravati station 3,Groundwater,6.330000,turbidity_ntu,-2.470000,5.530000
+W04228,2021-12-08,Punjab,Ludhiana,Ludhiana station 3,Groundwater,7.410000,turbidity_ntu,-2.470000,5.530000
+W01858,2021-12-27,Tamil Nadu,Salem,Salem station 3,Groundwater,9.200000,turbidity_ntu,-2.470000,5.530000
+W00447,2021-12-30,Karnataka,Dharwad,Dharwad station 3,Groundwater,6.980000,turbidity_ntu,-2.470000,5.530000
+W03798,2022-01-07,Uttar Pradesh,Agra,Agra station 3,Groundwater,5.900000,turbidity_ntu,-2.470000,5.530000
+W02353,2022-01-10,Punjab,Patiala,Patiala station 3,Groundwater,7.630000,turbidity_ntu,-2.470000,5.530000
+W03304,2022-01-21,Odisha,Ganjam,Ganjam station 3,Groundwater,6.070000,turbidity_ntu,-2.470000,5.530000
+W04967,2022-03-06,Tamil Nadu,Salem,Salem station 3,Groundwater,6.590000,turbidity_ntu,-2.470000,5.530000
+W00130,2022-03-17,Rajasthan,Alwar,Alwar station 3,Groundwater,5.900000,turbidity_ntu,-2.470000,5.530000
+W04681,2022-07-09,Uttar Pradesh,Mathura,Mathura station 3,Groundwater,7.200000,turbidity_ntu,-2.470000,5.530000
+W03134,2022-07-16,Gujarat,Kheda,Kheda station 3,Groundwater,5.640000,turbidity_ntu,-2.470000,5.530000
+W02379,2022-09-17,Tamil Nadu,Erode,Erode station 3,Groundwater,8.300000,turbidity_ntu,-2.470000,5.530000
+W04849,2022-09-18,Maharashtra,Nashik,Nashik station 3,Groundwater,7.700000,turbidity_ntu,-2.470000,5.530000
+W00764,2022-11-25,Odisha,Puri,Puri station 3,Groundwater,9.060000,turbidity_ntu,-2.470000,5.530000
+W02614,2022-12-23,Odisha,Cuttack,Cuttack station 3,Groundwater,6.150000,turbidity_ntu,-2.470000,5.530000
+W02639,2022-12-26,Rajasthan,Ajmer,Ajmer station 3,Groundwater,6.370000,turbidity_ntu,-2.470000,5.530000
+W01043,2023-04-20,Madhya Pradesh,Ujjain,Ujjain station 3,Groundwater,5.830000,turbidity_ntu,-2.470000,5.530000
+W03478,2023-04-23,Madhya Pradesh,Bhopal,Bhopal station 3,Groundwater,8.150000,turbidity_ntu,-2.470000,5.530000
+W02443,2023-07-19,Bihar,Nalanda,Nalanda station 3,Groundwater,5.630000,turbidity_ntu,-2.470000,5.530000
+W02256,2023-07-27,Maharashtra,Nagpur,Nagpur station 3,Groundwater,6.670000,turbidity_ntu,-2.470000,5.530000
+W05307,2023-08-30,Punjab,Patiala,Patiala station 3,Groundwater,6.510000,turbidity_ntu,-2.470000,5.530000
+W03470,2023-09-25,Gujarat,Rajkot,Rajkot station 3,Groundwater,10.100000,turbidity_ntu,-2.470000,5.530000
+W05183,2023-09-25,Punjab,Sangrur,Sangrur station 3,Groundwater,6.190000,turbidity_ntu,-2.470000,5.530000
+W02699,2023-10-11,Odisha,Cuttack,Cuttack station 3,Groundwater,7.620000,turbidity_ntu,-2.470000,5.530000
+W04811,2023-10-11,Odisha,Sambalpur,Sambalpur station 3,Groundwater,6.120000,turbidity_ntu,-2.470000,5.530000
+W00319,2023-12-02,Punjab,Patiala,Patiala station 3,Groundwater,6.330000,turbidity_ntu,-2.470000,5.530000
+W01245,2024-02-02,Maharashtra,Wardha,Wardha station 3,Groundwater,7.550000,turbidity_ntu,-2.470000,5.530000
+W02955,2024-04-04,Gujarat,Kheda,Kheda station 3,Groundwater,5.900000,turbidity_ntu,-2.470000,5.530000
+W00312,2024-05-08,Bihar,Purnia,Purnia station 3,Groundwater,7.950000,turbidity_ntu,-2.470000,5.530000
+W05352,2024-07-06,Karnataka,Dharwad,Dharwad station 3,Groundwater,9.400000,turbidity_ntu,-2.470000,5.530000
+W04747,2024-08-02,Punjab,Sangrur,Sangrur station 3,Groundwater,7.050000,turbidity_ntu,-2.470000,5.530000
+W01547,2024-10-01,Punjab,Bathinda,Bathinda station 3,Groundwater,7.990000,turbidity_ntu,-2.470000,5.530000
+W00457,2024-10-25,Rajasthan,Ajmer,Ajmer station 3,Groundwater,7.090000,turbidity_ntu,-2.470000,5.530000
+W05249,2024-11-25,Punjab,Ludhiana,Ludhiana station 3,Groundwater,5.990000,turbidity_ntu,-2.470000,5.530000
+W01861,2025-01-04,Madhya Pradesh,Indore,Indore station 3,Groundwater,7.800000,turbidity_ntu,-2.470000,5.530000
+W01773,2025-01-11,Maharashtra,Nashik,Nashik station 3,Groundwater,5.870000,turbidity_ntu,-2.470000,5.530000
+W04120,2025-03-17,Tamil Nadu,Salem,Salem station 3,Groundwater,6.290000,turbidity_ntu,-2.470000,5.530000
+W05327,2025-03-24,Odisha,Balasore,Balasore station 3,Groundwater,14.320000,turbidity_ntu,-2.470000,5.530000
+W04757,2025-05-23,Tamil Nadu,Madurai,Madurai station 3,Groundwater,6.160000,turbidity_ntu,-2.470000,5.530000
+W04246,2025-06-05,Gujarat,Anand,Anand station 3,Groundwater,5.880000,turbidity_ntu,-2.470000,5.530000
+W03348,2025-06-12,Maharashtra,Nashik,Nashik station 3,Groundwater,12.800000,turbidity_ntu,-2.470000,5.530000
+W05290,2025-08-05,Maharashtra,Pune,Pune station 3,Groundwater,7.430000,turbidity_ntu,-2.470000,5.530000
+W01181,2025-09-13,Uttar Pradesh,Bareilly,Bareilly station 3,Groundwater,5.910000,turbidity_ntu,-2.470000,5.530000
+W04651,2025-09-14,Madhya Pradesh,Ujjain,Ujjain station 3,Groundwater,5.930000,turbidity_ntu,-2.470000,5.530000
+W03588,2025-11-21,Gujarat,Kheda,Kheda station 3,Groundwater,6.590000,turbidity_ntu,-2.470000,5.530000
+W00106,2025-12-18,Rajasthan,Kota,Kota station 3,Groundwater,8.920000,turbidity_ntu,-2.470000,5.530000
+W00649,2025-12-24,Tamil Nadu,Coimbatore,Coimbatore station 3,Groundwater,5.900000,turbidity_ntu,-2.470000,5.530000
+W04459,2021-04-02,Rajasthan,Ajmer,Ajmer station 5,Well,8.500000,ph,6.295000,8.335000
+W02041,2021-08-08,Uttar Pradesh,Jhansi,Jhansi station 5,Well,8.540000,ph,6.295000,8.335000
+W04227,2022-06-18,Gujarat,Anand,Anand station 5,Well,6.260000,ph,6.295000,8.335000
+W04131,2024-11-20,Odisha,Ganjam,Ganjam station 5,Well,6.270000,ph,6.295000,8.335000
+W01147,2024-11-26,Uttar Pradesh,Mathura,Mathura station 5,Well,6.280000,ph,6.295000,8.335000
+W03747,2025-01-19,Madhya Pradesh,Indore,Indore station 5,Well,8.440000,ph,6.295000,8.335000
+W01297,2025-07-26,Uttar Pradesh,Meerut,Meerut station 5,Well,8.660000,ph,6.295000,8.335000
+W03150,2021-05-11,Bihar,Purnia,Purnia station 5,Well,381.290000,hardness_mg_l,146.842500,373.942500
+W01418,2021-10-26,Maharashtra,Pune,Pune station 5,Well,374.600000,hardness_mg_l,146.842500,373.942500
+W00609,2024-08-11,Uttar Pradesh,Bareilly,Bareilly station 5,Well,382.930000,hardness_mg_l,146.842500,373.942500
+W02700,2022-07-21,Tamil Nadu,Salem,Salem station 5,Well,231.310000,solids_mg_l,258.280000,622.160000
+W03678,2022-12-10,Bihar,Bhagalpur,Bhagalpur station 5,Well,679.820000,solids_mg_l,258.280000,622.160000
+W02340,2023-05-06,Karnataka,Mysuru,Mysuru station 5,Well,252.760000,solids_mg_l,258.280000,622.160000
+W04230,2025-01-27,Karnataka,Mandya,Mandya station 5,Well,622.360000,solids_mg_l,258.280000,622.160000
+W02700,2022-07-21,Tamil Nadu,Salem,Salem station 5,Well,333.730000,conductivity_us_cm,370.192500,994.332500
+W03678,2022-12-10,Bihar,Bhagalpur,Bhagalpur station 5,Well,994.430000,conductivity_us_cm,370.192500,994.332500
+W04230,2025-01-27,Karnataka,Mandya,Mandya station 5,Well,999.410000,conductivity_us_cm,370.192500,994.332500
+W04459,2021-04-02,Rajasthan,Ajmer,Ajmer station 5,Well,4.240000,organic_carbon_mg_l,4.430000,9.590000
+W03802,2021-11-25,Madhya Pradesh,Indore,Indore station 5,Well,10.170000,organic_carbon_mg_l,4.430000,9.590000
+W01686,2022-02-17,Uttar Pradesh,Meerut,Meerut station 5,Well,10.380000,organic_carbon_mg_l,4.430000,9.590000
+W03634,2022-11-19,Karnataka,Dharwad,Dharwad station 5,Well,4.330000,organic_carbon_mg_l,4.430000,9.590000
+W02020,2023-09-01,Karnataka,Belagavi,Belagavi station 5,Well,10.710000,organic_carbon_mg_l,4.430000,9.590000
+W02685,2024-08-13,Karnataka,Mandya,Mandya station 5,Well,4.020000,organic_carbon_mg_l,4.430000,9.590000
+W00463,2024-08-23,Bihar,Nalanda,Nalanda station 5,Well,10.010000,organic_carbon_mg_l,4.430000,9.590000
+W04131,2024-11-20,Odisha,Ganjam,Ganjam station 5,Well,3.820000,organic_carbon_mg_l,4.430000,9.590000
+W02660,2025-01-15,Madhya Pradesh,Bhopal,Bhopal station 5,Well,4.350000,organic_carbon_mg_l,4.430000,9.590000
+W04702,2025-03-07,Madhya Pradesh,Indore,Indore station 5,Well,3.200000,organic_carbon_mg_l,4.430000,9.590000
+W04287,2025-08-14,Madhya Pradesh,Sehore,Sehore station 5,Well,9.670000,organic_carbon_mg_l,4.430000,9.590000
+W02311,2025-09-26,Punjab,Patiala,Patiala station 5,Well,9.790000,organic_carbon_mg_l,4.430000,9.590000
+W02088,2025-09-30,Uttar Pradesh,Bareilly,Bareilly station 5,Well,4.010000,organic_carbon_mg_l,4.430000,9.590000
+W03521,2025-12-31,Karnataka,Mysuru,Mysuru station 5,Well,4.070000,organic_carbon_mg_l,4.430000,9.590000
+W04306,2021-04-16,Uttar Pradesh,Mathura,Mathura station 5,Well,6.240000,turbidity_ntu,-2.592500,5.707500
+W05292,2021-05-04,Bihar,Nalanda,Nalanda station 5,Well,9.100000,turbidity_ntu,-2.592500,5.707500
+W03106,2021-05-14,Karnataka,Mysuru,Mysuru station 5,Well,5.860000,turbidity_ntu,-2.592500,5.707500
+W04210,2021-05-16,Maharashtra,Wardha,Wardha station 5,Well,6.410000,turbidity_ntu,-2.592500,5.707500
+W02008,2021-11-02,Uttar Pradesh,Agra,Agra station 5,Well,6.150000,turbidity_ntu,-2.592500,5.707500
+W01438,2021-12-28,Madhya Pradesh,Ujjain,Ujjain station 5,Well,5.760000,turbidity_ntu,-2.592500,5.707500
+W00884,2022-01-09,Odisha,Ganjam,Ganjam station 5,Well,8.470000,turbidity_ntu,-2.592500,5.707500
+W03074,2022-02-24,Gujarat,Anand,Anand station 5,Well,7.140000,turbidity_ntu,-2.592500,5.707500
+W00651,2022-02-26,Uttar Pradesh,Agra,Agra station 5,Well,8.780000,turbidity_ntu,-2.592500,5.707500
+W01712,2022-04-17,Punjab,Moga,Moga station 5,Well,9.440000,turbidity_ntu,-2.592500,5.707500
+W03564,2022-05-07,Karnataka,Dharwad,Dharwad station 5,Well,10.930000,turbidity_ntu,-2.592500,5.707500
+W03827,2022-06-27,Maharashtra,Amravati,Amravati station 5,Well,8.400000,turbidity_ntu,-2.592500,5.707500
+W02700,2022-07-21,Tamil Nadu,Salem,Salem station 5,Well,8.420000,turbidity_ntu,-2.592500,5.707500
+W03634,2022-11-19,Karnataka,Dharwad,Dharwad station 5,Well,5.920000,turbidity_ntu,-2.592500,5.707500
+W01592,2022-12-14,Madhya Pradesh,Indore,Indore station 5,Well,5.860000,turbidity_ntu,-2.592500,5.707500
+W02966,2022-12-16,Uttar Pradesh,Mathura,Mathura station 5,Well,7.500000,turbidity_ntu,-2.592500,5.707500
+W04953,2023-02-22,Odisha,Cuttack,Cuttack station 5,Well,8.240000,turbidity_ntu,-2.592500,5.707500
+W00544,2023-03-10,Maharashtra,Nashik,Nashik station 5,Well,7.150000,turbidity_ntu,-2.592500,5.707500
+W00505,2023-04-16,Uttar Pradesh,Bareilly,Bareilly station 5,Well,6.650000,turbidity_ntu,-2.592500,5.707500
+W03828,2023-05-05,Gujarat,Anand,Anand station 5,Well,8.270000,turbidity_ntu,-2.592500,5.707500
+W03918,2023-06-16,Odisha,Balasore,Balasore station 5,Well,7.220000,turbidity_ntu,-2.592500,5.707500
+W03639,2023-08-02,Tamil Nadu,Thanjavur,Thanjavur station 5,Well,6.550000,turbidity_ntu,-2.592500,5.707500
+W01175,2023-08-08,Rajasthan,Jaipur,Jaipur station 5,Well,7.300000,turbidity_ntu,-2.592500,5.707500
+W03867,2023-08-18,Odisha,Cuttack,Cuttack station 5,Well,6.260000,turbidity_ntu,-2.592500,5.707500
+W01707,2023-09-16,Gujarat,Kheda,Kheda station 5,Well,7.470000,turbidity_ntu,-2.592500,5.707500
+W05273,2023-09-19,Gujarat,Kheda,Kheda station 5,Well,5.890000,turbidity_ntu,-2.592500,5.707500
+W00017,2023-09-30,Madhya Pradesh,Indore,Indore station 5,Well,6.920000,turbidity_ntu,-2.592500,5.707500
+W03587,2023-10-12,Karnataka,Dharwad,Dharwad station 5,Well,11.620000,turbidity_ntu,-2.592500,5.707500
+W01349,2023-11-17,Uttar Pradesh,Meerut,Meerut station 5,Well,7.540000,turbidity_ntu,-2.592500,5.707500
+W04174,2023-12-02,Maharashtra,Amravati,Amravati station 5,Well,11.050000,turbidity_ntu,-2.592500,5.707500
+W01936,2023-12-19,Punjab,Ludhiana,Ludhiana station 5,Well,6.920000,turbidity_ntu,-2.592500,5.707500
+W01583,2024-01-09,Tamil Nadu,Salem,Salem station 5,Well,6.210000,turbidity_ntu,-2.592500,5.707500
+W01888,2024-05-10,Tamil Nadu,Thanjavur,Thanjavur station 5,Well,6.480000,turbidity_ntu,-2.592500,5.707500
+W00948,2024-05-23,Rajasthan,Jodhpur,Jodhpur station 5,Well,8.710000,turbidity_ntu,-2.592500,5.707500
+W02035,2024-07-14,Rajasthan,Kota,Kota station 5,Well,5.880000,turbidity_ntu,-2.592500,5.707500
+W03961,2024-09-10,Maharashtra,Wardha,Wardha station 5,Well,7.970000,turbidity_ntu,-2.592500,5.707500
+W02418,2024-12-14,Punjab,Ludhiana,Ludhiana station 5,Well,10.610000,turbidity_ntu,-2.592500,5.707500
+W00845,2024-12-15,Rajasthan,Jaipur,Jaipur station 5,Well,6.570000,turbidity_ntu,-2.592500,5.707500
+W02471,2025-02-26,Tamil Nadu,Thanjavur,Thanjavur station 5,Well,6.240000,turbidity_ntu,-2.592500,5.707500
+W00236,2025-03-23,Uttar Pradesh,Meerut,Meerut station 5,Well,10.190000,turbidity_ntu,-2.592500,5.707500
+W04597,2025-03-25,Uttar Pradesh,Agra,Agra station 5,Well,6.980000,turbidity_ntu,-2.592500,5.707500
+W03394,2025-06-21,Madhya Pradesh,Dewas,Dewas station 5,Well,10.990000,turbidity_ntu,-2.592500,5.707500
+W02578,2025-09-07,Punjab,Patiala,Patiala station 5,Well,6.220000,turbidity_ntu,-2.592500,5.707500
+W00433,2021-01-20,Bihar,Patna,Patna station 1,River,8.530000,ph,6.167500,8.227500
+W04354,2021-05-25,Rajasthan,Jaipur,Jaipur station 1,River,8.280000,ph,6.167500,8.227500
+W01463,2021-09-11,Karnataka,Belagavi,Belagavi station 1,River,8.310000,ph,6.167500,8.227500
+W00766,2023-09-15,Odisha,Cuttack,Cuttack station 1,River,6.150000,ph,6.167500,8.227500
+W04690,2023-10-24,Punjab,Bathinda,Bathinda station 1,River,6.080000,ph,6.167500,8.227500
+W03162,2024-07-12,Karnataka,Belagavi,Belagavi station 1,River,5.980000,ph,6.167500,8.227500
+W00703,2025-10-05,Bihar,Bhagalpur,Bhagalpur station 1,River,8.330000,ph,6.167500,8.227500
+W04064,2022-08-11,Uttar Pradesh,Agra,Agra station 1,River,25.090000,hardness_mg_l,42.735000,270.615000
+W00265,2023-07-11,Madhya Pradesh,Indore,Indore station 1,River,29.600000,hardness_mg_l,42.735000,270.615000
+W04064,2022-08-11,Uttar Pradesh,Agra,Agra station 1,River,80.460000,solids_mg_l,118.170000,488.650000
+W03027,2023-11-02,Punjab,Sangrur,Sangrur station 1,River,115.880000,solids_mg_l,118.170000,488.650000
+W03785,2024-04-29,Gujarat,Bharuch,Bharuch station 1,River,492.500000,solids_mg_l,118.170000,488.650000
+W01933,2024-12-26,Tamil Nadu,Madurai,Madurai station 1,River,83.280000,solids_mg_l,118.170000,488.650000
+W00425,2025-12-29,Bihar,Bhagalpur,Bhagalpur station 1,River,489.980000,solids_mg_l,118.170000,488.650000
+W04812,2021-04-30,Madhya Pradesh,Sehore,Sehore station 1,River,174.900000,sulphate_mg_l,-63.638750,173.691250
+W04064,2022-08-11,Uttar Pradesh,Agra,Agra station 1,River,129.730000,conductivity_us_cm,173.661250,763.431250
+W02381,2023-06-25,Karnataka,Belagavi,Belagavi station 1,River,838.670000,conductivity_us_cm,173.661250,763.431250
+W02386,2023-07-10,Karnataka,Hassan,Hassan station 1,River,764.640000,conductivity_us_cm,173.661250,763.431250
+W03785,2024-04-29,Gujarat,Bharuch,Bharuch station 1,River,785.350000,conductivity_us_cm,173.661250,763.431250
+W01933,2024-12-26,Tamil Nadu,Madurai,Madurai station 1,River,142.250000,conductivity_us_cm,173.661250,763.431250
+W00425,2025-12-29,Bihar,Bhagalpur,Bhagalpur station 1,River,775.900000,conductivity_us_cm,173.661250,763.431250
+W00645,2021-03-30,Gujarat,Kheda,Kheda station 1,River,10.430000,organic_carbon_mg_l,4.250000,9.770000
+W04427,2021-06-20,Odisha,Puri,Puri station 1,River,9.920000,organic_carbon_mg_l,4.250000,9.770000
+W00915,2023-03-14,Punjab,Bathinda,Bathinda station 1,River,3.710000,organic_carbon_mg_l,4.250000,9.770000
+W04102,2023-05-05,Uttar Pradesh,Agra,Agra station 1,River,4.160000,organic_carbon_mg_l,4.250000,9.770000
+W04314,2025-06-17,Gujarat,Kheda,Kheda station 1,River,10.160000,organic_carbon_mg_l,4.250000,9.770000
+W02770,2025-09-29,Uttar Pradesh,Mathura,Mathura station 1,River,4.120000,organic_carbon_mg_l,4.250000,9.770000
+W05018,2025-10-12,Gujarat,Rajkot,Rajkot station 1,River,3.530000,organic_carbon_mg_l,4.250000,9.770000
+W00731,2021-04-17,Odisha,Ganjam,Ganjam station 1,River,12.880000,turbidity_ntu,-5.965000,12.235000
+W01439,2021-06-06,Odisha,Ganjam,Ganjam station 1,River,12.250000,turbidity_ntu,-5.965000,12.235000
+W00854,2021-06-10,Uttar Pradesh,Bareilly,Bareilly station 1,River,13.740000,turbidity_ntu,-5.965000,12.235000
+W05192,2021-06-13,Maharashtra,Pune,Pune station 1,River,19.370000,turbidity_ntu,-5.965000,12.235000
+W01362,2021-06-20,Tamil Nadu,Madurai,Madurai station 1,River,26.000000,turbidity_ntu,-5.965000,12.235000
+W01730,2021-06-20,Karnataka,Hassan,Hassan station 1,River,14.170000,turbidity_ntu,-5.965000,12.235000
+W03659,2021-07-01,Tamil Nadu,Madurai,Madurai station 1,River,28.180000,turbidity_ntu,-5.965000,12.235000
+W04189,2021-07-10,Tamil Nadu,Coimbatore,Coimbatore station 1,River,17.660000,turbidity_ntu,-5.965000,12.235000
+W03714,2021-07-11,Madhya Pradesh,Bhopal,Bhopal station 1,River,14.790000,turbidity_ntu,-5.965000,12.235000
+W02289,2021-07-14,Maharashtra,Nashik,Nashik station 1,River,37.490000,turbidity_ntu,-5.965000,12.235000
+W04366,2021-07-17,Punjab,Patiala,Patiala station 1,River,25.000000,turbidity_ntu,-5.965000,12.235000
+W03675,2021-07-18,Uttar Pradesh,Agra,Agra station 1,River,12.730000,turbidity_ntu,-5.965000,12.235000
+W03185,2021-07-21,Uttar Pradesh,Agra,Agra station 1,River,48.940000,turbidity_ntu,-5.965000,12.235000
+W00616,2021-07-24,Odisha,Ganjam,Ganjam station 1,River,21.230000,turbidity_ntu,-5.965000,12.235000
+W05430,2021-07-30,Uttar Pradesh,Meerut,Meerut station 1,River,23.270000,turbidity_ntu,-5.965000,12.235000
+W03124,2021-08-03,Maharashtra,Amravati,Amravati station 1,River,14.430000,turbidity_ntu,-5.965000,12.235000
+W02318,2021-08-05,Odisha,Sambalpur,Sambalpur station 1,River,14.180000,turbidity_ntu,-5.965000,12.235000
+W02822,2021-08-23,Madhya Pradesh,Bhopal,Bhopal station 1,River,41.830000,turbidity_ntu,-5.965000,12.235000
+W02621,2021-08-26,Maharashtra,Wardha,Wardha station 1,River,18.140000,turbidity_ntu,-5.965000,12.235000
+W04112,2021-08-26,Rajasthan,Jodhpur,Jodhpur station 1,River,13.460000,turbidity_ntu,-5.965000,12.235000
+W00252,2021-09-05,Tamil Nadu,Erode,Erode station 1,River,30.280000,turbidity_ntu,-5.965000,12.235000
+W04616,2021-09-05,Bihar,Purnia,Purnia station 1,River,24.370000,turbidity_ntu,-5.965000,12.235000
+W00989,2021-09-07,Tamil Nadu,Madurai,Madurai station 1,River,15.420000,turbidity_ntu,-5.965000,12.235000
+W00057,2021-09-14,Uttar Pradesh,Jhansi,Jhansi station 1,River,20.020000,turbidity_ntu,-5.965000,12.235000
+W04572,2021-09-15,Bihar,Bhagalpur,Bhagalpur station 1,River,14.460000,turbidity_ntu,-5.965000,12.235000
+W01779,2021-09-16,Bihar,Purnia,Purnia station 1,River,32.200000,turbidity_ntu,-5.965000,12.235000
+W00903,2021-09-17,Bihar,Patna,Patna station 1,River,15.170000,turbidity_ntu,-5.965000,12.235000
+W04115,2021-09-20,Bihar,Nalanda,Nalanda station 1,River,30.510000,turbidity_ntu,-5.965000,12.235000
+W04594,2021-09-23,Odisha,Puri,Puri station 1,River,29.850000,turbidity_ntu,-5.965000,12.235000
+W05378,2022-06-03,Tamil Nadu,Coimbatore,Coimbatore station 1,River,37.090000,turbidity_ntu,-5.965000,12.235000
+W00437,2022-06-06,Karnataka,Mysuru,Mysuru station 1,River,21.060000,turbidity_ntu,-5.965000,12.235000
+W04222,2022-06-10,Tamil Nadu,Salem,Salem station 1,River,12.430000,turbidity_ntu,-5.965000,12.235000
+W04758,2022-06-29,Bihar,Nalanda,Nalanda station 1,River,19.660000,turbidity_ntu,-5.965000,12.235000
+W04830,2022-07-16,Uttar Pradesh,Jhansi,Jhansi station 1,River,34.200000,turbidity_ntu,-5.965000,12.235000
+W04674,2022-07-19,Odisha,Sambalpur,Sambalpur station 1,River,17.840000,turbidity_ntu,-5.965000,12.235000
+W04195,2022-07-26,Rajasthan,Jaipur,Jaipur station 1,River,16.210000,turbidity_ntu,-5.965000,12.235000
+W02138,2022-07-28,Tamil Nadu,Coimbatore,Coimbatore station 1,River,26.390000,turbidity_ntu,-5.965000,12.235000
+W05015,2022-08-14,Maharashtra,Nashik,Nashik station 1,River,12.990000,turbidity_ntu,-5.965000,12.235000
+W00036,2022-08-28,Uttar Pradesh,Bareilly,Bareilly station 1,River,21.620000,turbidity_ntu,-5.965000,12.235000
+W04084,2022-09-02,Uttar Pradesh,Mathura,Mathura station 1,River,12.580000,turbidity_ntu,-5.965000,12.235000
+W03740,2022-09-07,Odisha,Puri,Puri station 1,River,14.160000,turbidity_ntu,-5.965000,12.235000
+W03198,2022-09-10,Madhya Pradesh,Ujjain,Ujjain station 1,River,31.580000,turbidity_ntu,-5.965000,12.235000
+W03093,2022-09-13,Punjab,Ludhiana,Ludhiana station 1,River,19.140000,turbidity_ntu,-5.965000,12.235000
+W01966,2022-09-15,Tamil Nadu,Erode,Erode station 1,River,13.860000,turbidity_ntu,-5.965000,12.235000
+W03878,2022-09-19,Tamil Nadu,Coimbatore,Coimbatore station 1,River,20.720000,turbidity_ntu,-5.965000,12.235000
+W02082,2022-09-27,Rajasthan,Jaipur,Jaipur station 1,River,22.550000,turbidity_ntu,-5.965000,12.235000
+W02198,2023-02-28,Rajasthan,Jodhpur,Jodhpur station 1,River,14.070000,turbidity_ntu,-5.965000,12.235000
+W02448,2023-06-21,Gujarat,Surat,Surat station 1,River,24.560000,turbidity_ntu,-5.965000,12.235000
+W03674,2023-06-24,Uttar Pradesh,Meerut,Meerut station 1,River,42.470000,turbidity_ntu,-5.965000,12.235000
+W02941,2023-07-24,Odisha,Cuttack,Cuttack station 1,River,28.170000,turbidity_ntu,-5.965000,12.235000
+W00507,2023-07-27,Punjab,Sangrur,Sangrur station 1,River,18.210000,turbidity_ntu,-5.965000,12.235000
+W02704,2023-08-07,Punjab,Sangrur,Sangrur station 1,River,12.660000,turbidity_ntu,-5.965000,12.235000
+W00760,2023-08-25,Bihar,Purnia,Purnia station 1,River,23.980000,turbidity_ntu,-5.965000,12.235000
+W03920,2023-09-15,Maharashtra,Nagpur,Nagpur station 1,River,14.230000,turbidity_ntu,-5.965000,12.235000
+W04143,2023-09-16,Odisha,Balasore,Balasore station 1,River,12.330000,turbidity_ntu,-5.965000,12.235000
+W02580,2023-09-20,Tamil Nadu,Coimbatore,Coimbatore station 1,River,23.260000,turbidity_ntu,-5.965000,12.235000
+W02486,2023-09-21,Gujarat,Rajkot,Rajkot station 1,River,34.460000,turbidity_ntu,-5.965000,12.235000
+W01202,2023-09-23,Tamil Nadu,Coimbatore,Coimbatore station 1,River,14.450000,turbidity_ntu,-5.965000,12.235000
+W04119,2024-06-14,Rajasthan,Alwar,Alwar station 1,River,14.760000,turbidity_ntu,-5.965000,12.235000
+W01128,2024-06-25,Rajasthan,Kota,Kota station 1,River,13.800000,turbidity_ntu,-5.965000,12.235000
+W03310,2024-06-27,Maharashtra,Nagpur,Nagpur station 1,River,14.410000,turbidity_ntu,-5.965000,12.235000
+W03431,2024-06-30,Gujarat,Bharuch,Bharuch station 1,River,16.830000,turbidity_ntu,-5.965000,12.235000
+W02575,2024-07-19,Maharashtra,Wardha,Wardha station 1,River,15.770000,turbidity_ntu,-5.965000,12.235000
+W03056,2024-07-20,Karnataka,Dharwad,Dharwad station 1,River,14.070000,turbidity_ntu,-5.965000,12.235000
+W00930,2024-07-30,Punjab,Moga,Moga station 1,River,16.080000,turbidity_ntu,-5.965000,12.235000
+W00454,2024-08-12,Maharashtra,Nagpur,Nagpur station 1,River,20.770000,turbidity_ntu,-5.965000,12.235000
+W03182,2024-08-14,Rajasthan,Jodhpur,Jodhpur station 1,River,15.760000,turbidity_ntu,-5.965000,12.235000
+W00104,2024-09-11,Maharashtra,Nashik,Nashik station 1,River,19.980000,turbidity_ntu,-5.965000,12.235000
+W04141,2024-09-15,Maharashtra,Pune,Pune station 1,River,18.040000,turbidity_ntu,-5.965000,12.235000
+W03341,2024-09-23,Odisha,Sambalpur,Sambalpur station 1,River,13.990000,turbidity_ntu,-5.965000,12.235000
+W00186,2024-09-30,Odisha,Ganjam,Ganjam station 1,River,16.930000,turbidity_ntu,-5.965000,12.235000
+W03981,2025-06-05,Madhya Pradesh,Ujjain,Ujjain station 1,River,16.020000,turbidity_ntu,-5.965000,12.235000
+W05351,2025-06-05,Karnataka,Belagavi,Belagavi station 1,River,20.500000,turbidity_ntu,-5.965000,12.235000
+W02320,2025-06-06,Gujarat,Kheda,Kheda station 1,River,19.530000,turbidity_ntu,-5.965000,12.235000
+W02684,2025-06-08,Madhya Pradesh,Indore,Indore station 1,River,12.490000,turbidity_ntu,-5.965000,12.235000
+W02679,2025-06-10,Uttar Pradesh,Agra,Agra station 1,River,13.470000,turbidity_ntu,-5.965000,12.235000
+W01015,2025-06-15,Tamil Nadu,Coimbatore,Coimbatore station 1,River,41.090000,turbidity_ntu,-5.965000,12.235000
+W04349,2025-06-15,Odisha,Balasore,Balasore station 1,River,61.010000,turbidity_ntu,-5.965000,12.235000
+W02455,2025-06-26,Odisha,Balasore,Balasore station 1,River,12.710000,turbidity_ntu,-5.965000,12.235000
+W02032,2025-07-03,Karnataka,Mysuru,Mysuru station 1,River,14.480000,turbidity_ntu,-5.965000,12.235000
+W00676,2025-07-09,Rajasthan,Jaipur,Jaipur station 1,River,14.800000,turbidity_ntu,-5.965000,12.235000
+W00008,2025-07-14,Maharashtra,Nagpur,Nagpur station 1,River,13.750000,turbidity_ntu,-5.965000,12.235000
+W02925,2025-07-16,Odisha,Ganjam,Ganjam station 1,River,14.630000,turbidity_ntu,-5.965000,12.235000
+W04905,2025-07-16,Gujarat,Rajkot,Rajkot station 1,River,14.510000,turbidity_ntu,-5.965000,12.235000
+W03771,2025-07-19,Karnataka,Dharwad,Dharwad station 1,River,59.130000,turbidity_ntu,-5.965000,12.235000
+W01250,2025-07-23,Odisha,Cuttack,Cuttack station 1,River,30.340000,turbidity_ntu,-5.965000,12.235000
+W01614,2025-07-26,Tamil Nadu,Salem,Salem station 1,River,37.490000,turbidity_ntu,-5.965000,12.235000
+W02166,2025-07-26,Karnataka,Dharwad,Dharwad station 1,River,23.240000,turbidity_ntu,-5.965000,12.235000
+W03791,2025-07-28,Punjab,Ludhiana,Ludhiana station 1,River,23.480000,turbidity_ntu,-5.965000,12.235000
+W00045,2025-08-03,Tamil Nadu,Erode,Erode station 1,River,24.070000,turbidity_ntu,-5.965000,12.235000
+W01972,2025-08-03,Uttar Pradesh,Jhansi,Jhansi station 1,River,39.990000,turbidity_ntu,-5.965000,12.235000
+W03731,2025-08-03,Odisha,Puri,Puri station 1,River,25.110000,turbidity_ntu,-5.965000,12.235000
+W04643,2025-08-05,Karnataka,Belagavi,Belagavi station 1,River,18.090000,turbidity_ntu,-5.965000,12.235000
+W02551,2025-08-15,Karnataka,Dharwad,Dharwad station 1,River,18.760000,turbidity_ntu,-5.965000,12.235000
+W00345,2025-08-18,Odisha,Balasore,Balasore station 1,River,26.390000,turbidity_ntu,-5.965000,12.235000
+W03283,2025-08-18,Uttar Pradesh,Meerut,Meerut station 1,River,43.380000,turbidity_ntu,-5.965000,12.235000
+W05423,2025-08-27,Karnataka,Hassan,Hassan station 1,River,18.580000,turbidity_ntu,-5.965000,12.235000
+W01051,2025-08-29,Karnataka,Belagavi,Belagavi station 1,River,19.620000,turbidity_ntu,-5.965000,12.235000
+W03993,2025-09-04,Punjab,Patiala,Patiala station 1,River,28.320000,turbidity_ntu,-5.965000,12.235000
+W04204,2025-09-16,Tamil Nadu,Erode,Erode station 1,River,14.130000,turbidity_ntu,-5.965000,12.235000
+W02770,2025-09-29,Uttar Pradesh,Mathura,Mathura station 1,River,15.090000,turbidity_ntu,-5.965000,12.235000
+W02638,2021-11-11,Uttar Pradesh,Jhansi,Jhansi station 2,Lake,6.000000,ph,6.095000,8.215000
+W02631,2025-07-25,Bihar,Purnia,Purnia station 2,Lake,8.290000,ph,6.095000,8.215000
+W00527,2021-01-23,Madhya Pradesh,Dewas,Dewas station 2,Lake,260.470000,hardness_mg_l,30.192500,246.832500
+W04776,2022-07-24,Uttar Pradesh,Jhansi,Jhansi station 2,Lake,260.180000,hardness_mg_l,30.192500,246.832500
+W05356,2023-04-19,Karnataka,Belagavi,Belagavi station 2,Lake,256.370000,hardness_mg_l,30.192500,246.832500
+W00818,2023-06-13,Karnataka,Mysuru,Mysuru station 2,Lake,19.690000,hardness_mg_l,30.192500,246.832500
+W02909,2024-02-27,Rajasthan,Alwar,Alwar station 2,Lake,256.490000,hardness_mg_l,30.192500,246.832500
+W01993,2024-03-04,Uttar Pradesh,Agra,Agra station 2,Lake,23.240000,hardness_mg_l,30.192500,246.832500
+W02542,2024-10-17,Maharashtra,Nagpur,Nagpur station 2,Lake,6.040000,hardness_mg_l,30.192500,246.832500
+W03054,2024-10-27,Tamil Nadu,Thanjavur,Thanjavur station 2,Lake,257.360000,hardness_mg_l,30.192500,246.832500
+W04776,2022-07-24,Uttar Pradesh,Jhansi,Jhansi station 2,Lake,483.880000,solids_mg_l,97.627500,459.827500
+W02327,2023-12-18,Tamil Nadu,Salem,Salem station 2,Lake,87.710000,solids_mg_l,97.627500,459.827500
+W00188,2024-03-27,Karnataka,Mandya,Mandya station 2,Lake,24.660000,solids_mg_l,97.627500,459.827500
+W05282,2024-06-21,Madhya Pradesh,Ujjain,Ujjain station 2,Lake,57.450000,solids_mg_l,97.627500,459.827500
+W02542,2024-10-17,Maharashtra,Nagpur,Nagpur station 2,Lake,51.610000,solids_mg_l,97.627500,459.827500
+W03054,2024-10-27,Tamil Nadu,Thanjavur,Thanjavur station 2,Lake,461.770000,solids_mg_l,97.627500,459.827500
+W02468,2025-12-21,Madhya Pradesh,Bhopal,Bhopal station 2,Lake,79.290000,solids_mg_l,97.627500,459.827500
+W02633,2024-08-07,Tamil Nadu,Thanjavur,Thanjavur station 2,Lake,157.400000,sulphate_mg_l,-52.172500,156.927500
+W04978,2024-09-21,Odisha,Sambalpur,Sambalpur station 2,Lake,163.590000,sulphate_mg_l,-52.172500,156.927500
+W02413,2024-11-06,Gujarat,Rajkot,Rajkot station 2,Lake,161.370000,sulphate_mg_l,-52.172500,156.927500
+W00527,2021-01-23,Madhya Pradesh,Dewas,Dewas station 2,Lake,719.980000,conductivity_us_cm,146.985000,714.565000
+W01931,2022-01-11,Maharashtra,Pune,Pune station 2,Lake,718.940000,conductivity_us_cm,146.985000,714.565000
+W01874,2023-10-10,Karnataka,Mandya,Mandya station 2,Lake,124.430000,conductivity_us_cm,146.985000,714.565000
+W02327,2023-12-18,Tamil Nadu,Salem,Salem station 2,Lake,125.160000,conductivity_us_cm,146.985000,714.565000
+W00188,2024-03-27,Karnataka,Mandya,Mandya station 2,Lake,33.700000,conductivity_us_cm,146.985000,714.565000
+W05282,2024-06-21,Madhya Pradesh,Ujjain,Ujjain station 2,Lake,91.970000,conductivity_us_cm,146.985000,714.565000
+W02633,2024-08-07,Tamil Nadu,Thanjavur,Thanjavur station 2,Lake,769.670000,conductivity_us_cm,146.985000,714.565000
+W02542,2024-10-17,Maharashtra,Nagpur,Nagpur station 2,Lake,69.850000,conductivity_us_cm,146.985000,714.565000
+W03054,2024-10-27,Tamil Nadu,Thanjavur,Thanjavur station 2,Lake,747.080000,conductivity_us_cm,146.985000,714.565000
+W01804,2025-02-02,Odisha,Sambalpur,Sambalpur station 2,Lake,739.660000,conductivity_us_cm,146.985000,714.565000
+W02468,2025-12-21,Madhya Pradesh,Bhopal,Bhopal station 2,Lake,130.750000,conductivity_us_cm,146.985000,714.565000
+W01983,2021-02-28,Karnataka,Dharwad,Dharwad station 2,Lake,3.460000,organic_carbon_mg_l,4.145000,9.865000
+W00237,2021-05-04,Odisha,Puri,Puri station 2,Lake,4.060000,organic_carbon_mg_l,4.145000,9.865000
+W03271,2022-09-25,Gujarat,Surat,Surat station 2,Lake,3.870000,organic_carbon_mg_l,4.145000,9.865000
+W03068,2021-06-17,Rajasthan,Alwar,Alwar station 2,Lake,16.850000,turbidity_ntu,-5.170000,10.990000
+W01570,2021-06-19,Tamil Nadu,Salem,Salem station 2,Lake,13.110000,turbidity_ntu,-5.170000,10.990000
+W00514,2021-06-23,Bihar,Gaya,Gaya station 2,Lake,24.030000,turbidity_ntu,-5.170000,10.990000
+W02114,2021-07-05,Tamil Nadu,Salem,Salem station 2,Lake,11.090000,turbidity_ntu,-5.170000,10.990000
+W05354,2021-07-07,Karnataka,Mandya,Mandya station 2,Lake,12.080000,turbidity_ntu,-5.170000,10.990000
+W00289,2021-07-14,Punjab,Patiala,Patiala station 2,Lake,31.210000,turbidity_ntu,-5.170000,10.990000
+W00214,2021-07-18,Tamil Nadu,Coimbatore,Coimbatore station 2,Lake,12.930000,turbidity_ntu,-5.170000,10.990000
+W01897,2021-08-28,Rajasthan,Jodhpur,Jodhpur station 2,Lake,25.710000,turbidity_ntu,-5.170000,10.990000
+W02706,2021-08-30,Madhya Pradesh,Indore,Indore station 2,Lake,48.040000,turbidity_ntu,-5.170000,10.990000
+W02935,2021-09-03,Tamil Nadu,Thanjavur,Thanjavur station 2,Lake,16.610000,turbidity_ntu,-5.170000,10.990000
+W00642,2021-09-05,Uttar Pradesh,Mathura,Mathura station 2,Lake,49.210000,turbidity_ntu,-5.170000,10.990000
+W00378,2021-09-14,Odisha,Cuttack,Cuttack station 2,Lake,31.090000,turbidity_ntu,-5.170000,10.990000
+W00889,2021-09-19,Bihar,Purnia,Purnia station 2,Lake,14.130000,turbidity_ntu,-5.170000,10.990000
+W00062,2021-09-21,Odisha,Cuttack,Cuttack station 2,Lake,14.030000,turbidity_ntu,-5.170000,10.990000
+W04785,2021-09-23,Karnataka,Belagavi,Belagavi station 2,Lake,12.800000,turbidity_ntu,-5.170000,10.990000
+W04929,2021-09-27,Bihar,Purnia,Purnia station 2,Lake,13.770000,turbidity_ntu,-5.170000,10.990000
+W02399,2022-06-08,Bihar,Bhagalpur,Bhagalpur station 2,Lake,17.980000,turbidity_ntu,-5.170000,10.990000
+W00590,2022-06-20,Uttar Pradesh,Meerut,Meerut station 2,Lake,19.110000,turbidity_ntu,-5.170000,10.990000
+W05189,2022-06-26,Uttar Pradesh,Agra,Agra station 2,Lake,15.580000,turbidity_ntu,-5.170000,10.990000
+W03064,2022-07-10,Uttar Pradesh,Meerut,Meerut station 2,Lake,17.340000,turbidity_ntu,-5.170000,10.990000
+W01091,2022-07-20,Madhya Pradesh,Indore,Indore station 2,Lake,17.850000,turbidity_ntu,-5.170000,10.990000
+W04776,2022-07-24,Uttar Pradesh,Jhansi,Jhansi station 2,Lake,21.330000,turbidity_ntu,-5.170000,10.990000
+W05059,2022-07-28,Karnataka,Hassan,Hassan station 2,Lake,23.630000,turbidity_ntu,-5.170000,10.990000
+W01305,2022-08-04,Madhya Pradesh,Bhopal,Bhopal station 2,Lake,33.200000,turbidity_ntu,-5.170000,10.990000
+W04393,2022-08-04,Gujarat,Anand,Anand station 2,Lake,23.190000,turbidity_ntu,-5.170000,10.990000
+W03347,2022-08-12,Bihar,Nalanda,Nalanda station 2,Lake,49.220000,turbidity_ntu,-5.170000,10.990000
+W00207,2022-08-27,Odisha,Ganjam,Ganjam station 2,Lake,16.400000,turbidity_ntu,-5.170000,10.990000
+W00858,2022-08-28,Tamil Nadu,Thanjavur,Thanjavur station 2,Lake,15.190000,turbidity_ntu,-5.170000,10.990000
+W00388,2022-08-30,Uttar Pradesh,Meerut,Meerut station 2,Lake,11.770000,turbidity_ntu,-5.170000,10.990000
+W04990,2022-08-31,Gujarat,Bharuch,Bharuch station 2,Lake,22.960000,turbidity_ntu,-5.170000,10.990000
+W02774,2022-09-11,Gujarat,Kheda,Kheda station 2,Lake,31.390000,turbidity_ntu,-5.170000,10.990000
+W05498,2022-09-15,Gujarat,Bharuch,Bharuch station 2,Lake,71.990000,turbidity_ntu,-5.170000,10.990000
+W05416,2022-09-19,Punjab,Patiala,Patiala station 2,Lake,21.870000,turbidity_ntu,-5.170000,10.990000
+W04986,2022-09-24,Bihar,Purnia,Purnia station 2,Lake,21.590000,turbidity_ntu,-5.170000,10.990000
+W03271,2022-09-25,Gujarat,Surat,Surat station 2,Lake,11.070000,turbidity_ntu,-5.170000,10.990000
+W04919,2022-12-24,Rajasthan,Alwar,Alwar station 2,Lake,14.060000,turbidity_ntu,-5.170000,10.990000
+W02365,2023-06-03,Maharashtra,Wardha,Wardha station 2,Lake,14.410000,turbidity_ntu,-5.170000,10.990000
+W03836,2023-06-05,Odisha,Sambalpur,Sambalpur station 2,Lake,16.930000,turbidity_ntu,-5.170000,10.990000
+W04666,2023-06-06,Punjab,Patiala,Patiala station 2,Lake,11.090000,turbidity_ntu,-5.170000,10.990000
+W00283,2023-06-09,Rajasthan,Alwar,Alwar station 2,Lake,28.480000,turbidity_ntu,-5.170000,10.990000
+W00672,2023-06-09,Bihar,Purnia,Purnia station 2,Lake,11.340000,turbidity_ntu,-5.170000,10.990000
+W02199,2023-06-20,Karnataka,Belagavi,Belagavi station 2,Lake,20.550000,turbidity_ntu,-5.170000,10.990000
+W01834,2023-06-21,Maharashtra,Amravati,Amravati station 2,Lake,20.230000,turbidity_ntu,-5.170000,10.990000
+W02535,2023-06-26,Uttar Pradesh,Bareilly,Bareilly station 2,Lake,14.640000,turbidity_ntu,-5.170000,10.990000
+W01854,2023-07-12,Bihar,Bhagalpur,Bhagalpur station 2,Lake,26.090000,turbidity_ntu,-5.170000,10.990000
+W05011,2023-07-16,Uttar Pradesh,Meerut,Meerut station 2,Lake,11.180000,turbidity_ntu,-5.170000,10.990000
+W04002,2023-07-24,Punjab,Moga,Moga station 2,Lake,17.700000,turbidity_ntu,-5.170000,10.990000
+W03386,2023-07-28,Maharashtra,Wardha,Wardha station 2,Lake,20.410000,turbidity_ntu,-5.170000,10.990000
+W01829,2023-08-13,Tamil Nadu,Salem,Salem station 2,Lake,15.330000,turbidity_ntu,-5.170000,10.990000
+W02590,2023-08-15,Karnataka,Hassan,Hassan station 2,Lake,15.790000,turbidity_ntu,-5.170000,10.990000
+W03287,2023-08-18,Punjab,Patiala,Patiala station 2,Lake,11.450000,turbidity_ntu,-5.170000,10.990000
+W02841,2023-08-19,Madhya Pradesh,Sehore,Sehore station 2,Lake,14.800000,turbidity_ntu,-5.170000,10.990000
+W03922,2023-08-26,Maharashtra,Wardha,Wardha station 2,Lake,33.030000,turbidity_ntu,-5.170000,10.990000
+W03957,2023-09-04,Tamil Nadu,Thanjavur,Thanjavur station 2,Lake,11.930000,turbidity_ntu,-5.170000,10.990000
+W04941,2023-09-12,Tamil Nadu,Madurai,Madurai station 2,Lake,35.570000,turbidity_ntu,-5.170000,10.990000
+W03231,2023-09-14,Gujarat,Kheda,Kheda station 2,Lake,18.460000,turbidity_ntu,-5.170000,10.990000
+W05487,2023-09-15,Rajasthan,Ajmer,Ajmer station 2,Lake,11.720000,turbidity_ntu,-5.170000,10.990000
+W01327,2023-09-26,Bihar,Purnia,Purnia station 2,Lake,11.090000,turbidity_ntu,-5.170000,10.990000
+W03369,2024-06-02,Madhya Pradesh,Indore,Indore station 2,Lake,12.430000,turbidity_ntu,-5.170000,10.990000
+W02354,2024-06-04,Odisha,Cuttack,Cuttack station 2,Lake,13.840000,turbidity_ntu,-5.170000,10.990000
+W03010,2024-06-24,Odisha,Sambalpur,Sambalpur station 2,Lake,12.810000,turbidity_ntu,-5.170000,10.990000
+W01484,2024-06-26,Bihar,Bhagalpur,Bhagalpur station 2,Lake,23.970000,turbidity_ntu,-5.170000,10.990000
+W03446,2024-07-13,Gujarat,Bharuch,Bharuch station 2,Lake,59.500000,turbidity_ntu,-5.170000,10.990000
+W03608,2024-07-15,Madhya Pradesh,Bhopal,Bhopal station 2,Lake,29.080000,turbidity_ntu,-5.170000,10.990000
+W02671,2024-07-19,Gujarat,Surat,Surat station 2,Lake,13.530000,turbidity_ntu,-5.170000,10.990000
+W00222,2024-08-01,Maharashtra,Amravati,Amravati station 2,Lake,16.280000,turbidity_ntu,-5.170000,10.990000
+W04956,2024-08-04,Rajasthan,Jodhpur,Jodhpur station 2,Lake,26.940000,turbidity_ntu,-5.170000,10.990000
+W05450,2024-08-07,Maharashtra,Nashik,Nashik station 2,Lake,16.030000,turbidity_ntu,-5.170000,10.990000
+W04050,2024-08-12,Bihar,Patna,Patna station 2,Lake,24.140000,turbidity_ntu,-5.170000,10.990000
+W03770,2024-08-14,Madhya Pradesh,Ujjain,Ujjain station 2,Lake,12.790000,turbidity_ntu,-5.170000,10.990000
+W01277,2024-08-24,Maharashtra,Amravati,Amravati station 2,Lake,33.370000,turbidity_ntu,-5.170000,10.990000
+W02952,2024-08-24,Uttar Pradesh,Bareilly,Bareilly station 2,Lake,15.480000,turbidity_ntu,-5.170000,10.990000
+W00079,2024-08-25,Gujarat,Anand,Anand station 2,Lake,24.620000,turbidity_ntu,-5.170000,10.990000
+W04411,2024-09-02,Gujarat,Kheda,Kheda station 2,Lake,14.660000,turbidity_ntu,-5.170000,10.990000
+W04404,2024-09-04,Tamil Nadu,Thanjavur,Thanjavur station 2,Lake,37.420000,turbidity_ntu,-5.170000,10.990000
+W00632,2024-09-11,Gujarat,Anand,Anand station 2,Lake,32.990000,turbidity_ntu,-5.170000,10.990000
+W02797,2024-09-23,Gujarat,Rajkot,Rajkot station 2,Lake,13.240000,turbidity_ntu,-5.170000,10.990000
+W02896,2024-09-29,Uttar Pradesh,Meerut,Meerut station 2,Lake,14.560000,turbidity_ntu,-5.170000,10.990000
+W02315,2025-06-01,Karnataka,Mandya,Mandya station 2,Lake,11.310000,turbidity_ntu,-5.170000,10.990000
+W00600,2025-06-16,Bihar,Purnia,Purnia station 2,Lake,25.370000,turbidity_ntu,-5.170000,10.990000
+W00322,2025-06-22,Karnataka,Mandya,Mandya station 2,Lake,37.140000,turbidity_ntu,-5.170000,10.990000
+W05235,2025-06-29,Rajasthan,Alwar,Alwar station 2,Lake,20.580000,turbidity_ntu,-5.170000,10.990000
+W03799,2025-07-16,Bihar,Gaya,Gaya station 2,Lake,11.720000,turbidity_ntu,-5.170000,10.990000
+W04592,2025-07-20,Bihar,Nalanda,Nalanda station 2,Lake,17.670000,turbidity_ntu,-5.170000,10.990000
+W01591,2025-07-23,Maharashtra,Nashik,Nashik station 2,Lake,14.920000,turbidity_ntu,-5.170000,10.990000
+W02631,2025-07-25,Bihar,Purnia,Purnia station 2,Lake,12.750000,turbidity_ntu,-5.170000,10.990000
+W04936,2025-07-25,Uttar Pradesh,Mathura,Mathura station 2,Lake,14.110000,turbidity_ntu,-5.170000,10.990000
+W01355,2025-08-23,Karnataka,Belagavi,Belagavi station 2,Lake,29.620000,turbidity_ntu,-5.170000,10.990000
+W05005,2025-08-27,Rajasthan,Jodhpur,Jodhpur station 2,Lake,11.010000,turbidity_ntu,-5.170000,10.990000
+W00314,2025-09-01,Tamil Nadu,Coimbatore,Coimbatore station 2,Lake,16.320000,turbidity_ntu,-5.170000,10.990000
+W02622,2025-09-10,Madhya Pradesh,Sehore,Sehore station 2,Lake,29.140000,turbidity_ntu,-5.170000,10.990000
+W03767,2025-09-12,Odisha,Cuttack,Cuttack station 2,Lake,12.360000,turbidity_ntu,-5.170000,10.990000
+W03467,2025-09-16,Madhya Pradesh,Sehore,Sehore station 2,Lake,37.860000,turbidity_ntu,-5.170000,10.990000
+W00874,2025-09-17,Uttar Pradesh,Meerut,Meerut station 2,Lake,13.340000,turbidity_ntu,-5.170000,10.990000
+W03423,2025-09-18,Maharashtra,Wardha,Wardha station 2,Lake,29.590000,turbidity_ntu,-5.170000,10.990000
+W03487,2021-11-11,Rajasthan,Alwar,Alwar station 4,Reservoir,8.430000,ph,6.135000,8.175000
+W01544,2021-11-26,Odisha,Cuttack,Cuttack station 4,Reservoir,6.040000,ph,6.135000,8.175000
+W05379,2022-08-12,Tamil Nadu,Salem,Salem station 4,Reservoir,8.220000,ph,6.135000,8.175000
+W01193,2023-07-23,Uttar Pradesh,Bareilly,Bareilly station 4,Reservoir,8.180000,ph,6.135000,8.175000
+W00346,2023-09-03,Odisha,Puri,Puri station 4,Reservoir,8.310000,ph,6.135000,8.175000
+W04497,2023-10-26,Odisha,Cuttack,Cuttack station 4,Reservoir,6.090000,ph,6.135000,8.175000
+W03123,2025-05-08,Karnataka,Belagavi,Belagavi station 4,Reservoir,8.370000,ph,6.135000,8.175000
+W03088,2021-06-22,Gujarat,Surat,Surat station 4,Reservoir,3.340000,hardness_mg_l,17.588750,237.058750
+W01229,2021-12-21,Gujarat,Kheda,Kheda station 4,Reservoir,257.700000,hardness_mg_l,17.588750,237.058750
+W02308,2022-10-23,Punjab,Sangrur,Sangrur station 4,Reservoir,251.560000,hardness_mg_l,17.588750,237.058750
+W01756,2025-03-26,Madhya Pradesh,Indore,Indore station 4,Reservoir,7.970000,hardness_mg_l,17.588750,237.058750
+W05147,2025-07-18,Punjab,Moga,Moga station 4,Reservoir,266.550000,hardness_mg_l,17.588750,237.058750
+W00828,2021-01-20,Uttar Pradesh,Meerut,Meerut station 4,Reservoir,76.650000,solids_mg_l,84.372500,453.512500
+W03455,2021-09-30,Bihar,Bhagalpur,Bhagalpur station 4,Reservoir,463.100000,solids_mg_l,84.372500,453.512500
+W01229,2021-12-21,Gujarat,Kheda,Kheda station 4,Reservoir,490.590000,solids_mg_l,84.372500,453.512500
+W04966,2022-09-10,Karnataka,Mysuru,Mysuru station 4,Reservoir,34.280000,solids_mg_l,84.372500,453.512500
+W02308,2022-10-23,Punjab,Sangrur,Sangrur station 4,Reservoir,483.910000,solids_mg_l,84.372500,453.512500
+W05156,2024-08-28,Punjab,Moga,Moga station 4,Reservoir,62.880000,solids_mg_l,84.372500,453.512500
+W00700,2024-12-28,Madhya Pradesh,Dewas,Dewas station 4,Reservoir,462.560000,solids_mg_l,84.372500,453.512500
+W05147,2025-07-18,Punjab,Moga,Moga station 4,Reservoir,474.400000,solids_mg_l,84.372500,453.512500
+W01048,2025-04-04,Rajasthan,Jodhpur,Jodhpur station 4,Reservoir,167.430000,sulphate_mg_l,-61.750000,163.770000
+W00828,2021-01-20,Uttar Pradesh,Meerut,Meerut station 4,Reservoir,103.810000,conductivity_us_cm,121.590000,712.090000
+W03455,2021-09-30,Bihar,Bhagalpur,Bhagalpur station 4,Reservoir,736.950000,conductivity_us_cm,121.590000,712.090000
+W01229,2021-12-21,Gujarat,Kheda,Kheda station 4,Reservoir,775.370000,conductivity_us_cm,121.590000,712.090000
+W04966,2022-09-10,Karnataka,Mysuru,Mysuru station 4,Reservoir,51.270000,conductivity_us_cm,121.590000,712.090000
+W00348,2022-11-03,Gujarat,Bharuch,Bharuch station 4,Reservoir,749.000000,conductivity_us_cm,121.590000,712.090000
+W05156,2024-08-28,Punjab,Moga,Moga station 4,Reservoir,94.650000,conductivity_us_cm,121.590000,712.090000
+W01087,2024-09-16,Maharashtra,Pune,Pune station 4,Reservoir,719.320000,conductivity_us_cm,121.590000,712.090000
+W00700,2024-12-28,Madhya Pradesh,Dewas,Dewas station 4,Reservoir,796.910000,conductivity_us_cm,121.590000,712.090000
+W05147,2025-07-18,Punjab,Moga,Moga station 4,Reservoir,748.910000,conductivity_us_cm,121.590000,712.090000
+W01102,2025-11-04,Bihar,Bhagalpur,Bhagalpur station 4,Reservoir,716.410000,conductivity_us_cm,121.590000,712.090000
+W01121,2021-01-05,Punjab,Sangrur,Sangrur station 4,Reservoir,9.750000,organic_carbon_mg_l,4.350000,9.530000
+W04476,2021-01-16,Punjab,Moga,Moga station 4,Reservoir,4.350000,organic_carbon_mg_l,4.350000,9.530000
+W04395,2022-06-15,Punjab,Bathinda,Bathinda station 4,Reservoir,10.080000,organic_carbon_mg_l,4.350000,9.530000
+W01159,2022-07-13,Bihar,Purnia,Purnia station 4,Reservoir,4.220000,organic_carbon_mg_l,4.350000,9.530000
+W03990,2022-12-26,Uttar Pradesh,Agra,Agra station 4,Reservoir,4.280000,organic_carbon_mg_l,4.350000,9.530000
+W02907,2023-01-06,Punjab,Ludhiana,Ludhiana station 4,Reservoir,4.310000,organic_carbon_mg_l,4.350000,9.530000
+W01404,2023-12-03,Uttar Pradesh,Jhansi,Jhansi station 4,Reservoir,4.350000,organic_carbon_mg_l,4.350000,9.530000
+W04610,2024-01-31,Rajasthan,Alwar,Alwar station 4,Reservoir,3.940000,organic_carbon_mg_l,4.350000,9.530000
+W00111,2024-03-26,Uttar Pradesh,Mathura,Mathura station 4,Reservoir,4.300000,organic_carbon_mg_l,4.350000,9.530000
+W00090,2021-06-11,Maharashtra,Nagpur,Nagpur station 4,Reservoir,19.340000,turbidity_ntu,-5.552500,11.307500
+W00205,2021-06-15,Tamil Nadu,Coimbatore,Coimbatore station 4,Reservoir,13.350000,turbidity_ntu,-5.552500,11.307500
+W02466,2021-06-16,Tamil Nadu,Coimbatore,Coimbatore station 4,Reservoir,22.140000,turbidity_ntu,-5.552500,11.307500
+W01210,2021-06-18,Odisha,Cuttack,Cuttack station 4,Reservoir,15.360000,turbidity_ntu,-5.552500,11.307500
+W03088,2021-06-22,Gujarat,Surat,Surat station 4,Reservoir,11.320000,turbidity_ntu,-5.552500,11.307500
+W05135,2021-06-26,Tamil Nadu,Madurai,Madurai station 4,Reservoir,16.620000,turbidity_ntu,-5.552500,11.307500
+W05215,2021-06-30,Uttar Pradesh,Mathura,Mathura station 4,Reservoir,16.540000,turbidity_ntu,-5.552500,11.307500
+W03808,2021-07-08,Punjab,Moga,Moga station 4,Reservoir,15.950000,turbidity_ntu,-5.552500,11.307500
+W02541,2021-07-16,Gujarat,Kheda,Kheda station 4,Reservoir,15.640000,turbidity_ntu,-5.552500,11.307500
+W03585,2021-07-21,Maharashtra,Pune,Pune station 4,Reservoir,40.600000,turbidity_ntu,-5.552500,11.307500
+W01174,2021-08-02,Tamil Nadu,Coimbatore,Coimbatore station 4,Reservoir,24.990000,turbidity_ntu,-5.552500,11.307500
+W02065,2021-08-07,Odisha,Ganjam,Ganjam station 4,Reservoir,27.810000,turbidity_ntu,-5.552500,11.307500
+W02414,2021-08-15,Punjab,Sangrur,Sangrur station 4,Reservoir,16.330000,turbidity_ntu,-5.552500,11.307500
+W01669,2021-08-22,Gujarat,Anand,Anand station 4,Reservoir,29.070000,turbidity_ntu,-5.552500,11.307500
+W03048,2021-08-31,Rajasthan,Ajmer,Ajmer station 4,Reservoir,15.410000,turbidity_ntu,-5.552500,11.307500
+W03995,2021-09-08,Karnataka,Mysuru,Mysuru station 4,Reservoir,11.820000,turbidity_ntu,-5.552500,11.307500
+W03645,2021-09-12,Punjab,Ludhiana,Ludhiana station 4,Reservoir,29.650000,turbidity_ntu,-5.552500,11.307500
+W00016,2021-09-19,Uttar Pradesh,Bareilly,Bareilly station 4,Reservoir,15.170000,turbidity_ntu,-5.552500,11.307500
+W00193,2021-09-29,Gujarat,Rajkot,Rajkot station 4,Reservoir,18.950000,turbidity_ntu,-5.552500,11.307500
+W01003,2022-06-10,Odisha,Balasore,Balasore station 4,Reservoir,20.470000,turbidity_ntu,-5.552500,11.307500
+W05065,2022-06-19,Odisha,Puri,Puri station 4,Reservoir,15.580000,turbidity_ntu,-5.552500,11.307500
+W00673,2022-06-29,Karnataka,Mandya,Mandya station 4,Reservoir,31.710000,turbidity_ntu,-5.552500,11.307500
+W04199,2022-07-11,Punjab,Moga,Moga station 4,Reservoir,18.870000,turbidity_ntu,-5.552500,11.307500
+W05452,2022-07-13,Maharashtra,Nagpur,Nagpur station 4,Reservoir,15.300000,turbidity_ntu,-5.552500,11.307500
+W00852,2022-07-17,Rajasthan,Ajmer,Ajmer station 4,Reservoir,38.960000,turbidity_ntu,-5.552500,11.307500
+W04010,2022-07-17,Gujarat,Bharuch,Bharuch station 4,Reservoir,24.250000,turbidity_ntu,-5.552500,11.307500
+W02733,2022-07-21,Madhya Pradesh,Indore,Indore station 4,Reservoir,20.060000,turbidity_ntu,-5.552500,11.307500
+W03125,2022-08-05,Gujarat,Bharuch,Bharuch station 4,Reservoir,14.680000,turbidity_ntu,-5.552500,11.307500
+W04232,2022-08-14,Karnataka,Dharwad,Dharwad station 4,Reservoir,37.840000,turbidity_ntu,-5.552500,11.307500
+W00073,2022-08-24,Uttar Pradesh,Meerut,Meerut station 4,Reservoir,11.580000,turbidity_ntu,-5.552500,11.307500
+W01826,2022-09-01,Uttar Pradesh,Bareilly,Bareilly station 4,Reservoir,24.130000,turbidity_ntu,-5.552500,11.307500
+W01811,2022-09-06,Gujarat,Surat,Surat station 4,Reservoir,18.220000,turbidity_ntu,-5.552500,11.307500
+W05137,2022-09-08,Maharashtra,Pune,Pune station 4,Reservoir,23.040000,turbidity_ntu,-5.552500,11.307500
+W00615,2022-09-14,Uttar Pradesh,Bareilly,Bareilly station 4,Reservoir,16.690000,turbidity_ntu,-5.552500,11.307500
+W02382,2022-09-14,Madhya Pradesh,Dewas,Dewas station 4,Reservoir,27.630000,turbidity_ntu,-5.552500,11.307500
+W03081,2022-09-15,Tamil Nadu,Salem,Salem station 4,Reservoir,15.040000,turbidity_ntu,-5.552500,11.307500
+W00725,2022-09-18,Rajasthan,Jaipur,Jaipur station 4,Reservoir,13.380000,turbidity_ntu,-5.552500,11.307500
+W03370,2023-06-03,Odisha,Balasore,Balasore station 4,Reservoir,19.190000,turbidity_ntu,-5.552500,11.307500
+W01976,2023-06-05,Gujarat,Anand,Anand station 4,Reservoir,16.220000,turbidity_ntu,-5.552500,11.307500
+W03511,2023-06-06,Bihar,Purnia,Purnia station 4,Reservoir,23.800000,turbidity_ntu,-5.552500,11.307500
+W02991,2023-06-10,Rajasthan,Alwar,Alwar station 4,Reservoir,20.280000,turbidity_ntu,-5.552500,11.307500
+W04853,2023-07-04,Madhya Pradesh,Indore,Indore station 4,Reservoir,37.770000,turbidity_ntu,-5.552500,11.307500
+W02498,2023-07-10,Odisha,Ganjam,Ganjam station 4,Reservoir,13.060000,turbidity_ntu,-5.552500,11.307500
+W00606,2023-07-12,Odisha,Balasore,Balasore station 4,Reservoir,17.790000,turbidity_ntu,-5.552500,11.307500
+W01193,2023-07-23,Uttar Pradesh,Bareilly,Bareilly station 4,Reservoir,19.160000,turbidity_ntu,-5.552500,11.307500
+W03187,2023-07-29,Gujarat,Anand,Anand station 4,Reservoir,23.580000,turbidity_ntu,-5.552500,11.307500
+W01814,2023-07-30,Karnataka,Dharwad,Dharwad station 4,Reservoir,13.440000,turbidity_ntu,-5.552500,11.307500
+W01022,2023-07-31,Uttar Pradesh,Agra,Agra station 4,Reservoir,12.950000,turbidity_ntu,-5.552500,11.307500
+W02045,2023-08-12,Gujarat,Rajkot,Rajkot station 4,Reservoir,61.530000,turbidity_ntu,-5.552500,11.307500
+W03238,2023-08-26,Rajasthan,Ajmer,Ajmer station 4,Reservoir,23.260000,turbidity_ntu,-5.552500,11.307500
+W04144,2023-08-26,Bihar,Nalanda,Nalanda station 4,Reservoir,18.040000,turbidity_ntu,-5.552500,11.307500
+W05473,2023-08-26,Rajasthan,Kota,Kota station 4,Reservoir,13.650000,turbidity_ntu,-5.552500,11.307500
+W05030,2023-09-05,Rajasthan,Alwar,Alwar station 4,Reservoir,36.830000,turbidity_ntu,-5.552500,11.307500
+W03907,2023-09-13,Tamil Nadu,Madurai,Madurai station 4,Reservoir,15.690000,turbidity_ntu,-5.552500,11.307500
+W00085,2023-09-14,Maharashtra,Amravati,Amravati station 4,Reservoir,17.980000,turbidity_ntu,-5.552500,11.307500
+W00139,2023-09-21,Bihar,Patna,Patna station 4,Reservoir,21.300000,turbidity_ntu,-5.552500,11.307500
+W02368,2023-09-23,Gujarat,Anand,Anand station 4,Reservoir,42.920000,turbidity_ntu,-5.552500,11.307500
+W02307,2023-09-27,Uttar Pradesh,Jhansi,Jhansi station 4,Reservoir,27.320000,turbidity_ntu,-5.552500,11.307500
+W01407,2024-06-30,Madhya Pradesh,Indore,Indore station 4,Reservoir,15.460000,turbidity_ntu,-5.552500,11.307500
+W01681,2024-07-04,Maharashtra,Wardha,Wardha station 4,Reservoir,58.890000,turbidity_ntu,-5.552500,11.307500
+W04280,2024-07-13,Tamil Nadu,Coimbatore,Coimbatore station 4,Reservoir,13.680000,turbidity_ntu,-5.552500,11.307500
+W04470,2024-08-04,Gujarat,Surat,Surat station 4,Reservoir,16.390000,turbidity_ntu,-5.552500,11.307500
+W00767,2024-08-06,Bihar,Gaya,Gaya station 4,Reservoir,12.190000,turbidity_ntu,-5.552500,11.307500
+W02825,2024-08-06,Madhya Pradesh,Sehore,Sehore station 4,Reservoir,13.330000,turbidity_ntu,-5.552500,11.307500
+W02562,2024-08-09,Rajasthan,Kota,Kota station 4,Reservoir,14.670000,turbidity_ntu,-5.552500,11.307500
+W01282,2024-08-12,Madhya Pradesh,Ujjain,Ujjain station 4,Reservoir,25.680000,turbidity_ntu,-5.552500,11.307500
+W02682,2024-08-13,Gujarat,Surat,Surat station 4,Reservoir,29.550000,turbidity_ntu,-5.552500,11.307500
+W04601,2024-08-22,Uttar Pradesh,Agra,Agra station 4,Reservoir,15.900000,turbidity_ntu,-5.552500,11.307500
+W05405,2024-08-22,Uttar Pradesh,Jhansi,Jhansi station 4,Reservoir,15.230000,turbidity_ntu,-5.552500,11.307500
+W02059,2024-08-26,Bihar,Patna,Patna station 4,Reservoir,22.610000,turbidity_ntu,-5.552500,11.307500
+W04136,2025-02-11,Madhya Pradesh,Bhopal,Bhopal station 4,Reservoir,14.150000,turbidity_ntu,-5.552500,11.307500
+W04171,2025-06-01,Rajasthan,Jaipur,Jaipur station 4,Reservoir,24.920000,turbidity_ntu,-5.552500,11.307500
+W04796,2025-06-05,Gujarat,Bharuch,Bharuch station 4,Reservoir,18.650000,turbidity_ntu,-5.552500,11.307500
+W01434,2025-06-10,Maharashtra,Amravati,Amravati station 4,Reservoir,12.940000,turbidity_ntu,-5.552500,11.307500
+W04532,2025-07-03,Maharashtra,Wardha,Wardha station 4,Reservoir,18.310000,turbidity_ntu,-5.552500,11.307500
+W04903,2025-07-03,Rajasthan,Jaipur,Jaipur station 4,Reservoir,15.460000,turbidity_ntu,-5.552500,11.307500
+W00597,2025-07-06,Gujarat,Kheda,Kheda station 4,Reservoir,28.820000,turbidity_ntu,-5.552500,11.307500
+W00684,2025-07-06,Odisha,Ganjam,Ganjam station 4,Reservoir,14.650000,turbidity_ntu,-5.552500,11.307500
+W02137,2025-07-10,Punjab,Patiala,Patiala station 4,Reservoir,22.610000,turbidity_ntu,-5.552500,11.307500
+W00310,2025-07-21,Maharashtra,Pune,Pune station 4,Reservoir,16.540000,turbidity_ntu,-5.552500,11.307500
+W01251,2025-07-30,Karnataka,Belagavi,Belagavi station 4,Reservoir,52.720000,turbidity_ntu,-5.552500,11.307500
+W01624,2025-08-03,Karnataka,Belagavi,Belagavi station 4,Reservoir,43.820000,turbidity_ntu,-5.552500,11.307500
+W03757,2025-08-22,Maharashtra,Wardha,Wardha station 4,Reservoir,13.830000,turbidity_ntu,-5.552500,11.307500
+W00397,2025-08-25,Maharashtra,Amravati,Amravati station 4,Reservoir,17.630000,turbidity_ntu,-5.552500,11.307500
+W00949,2025-09-09,Tamil Nadu,Thanjavur,Thanjavur station 4,Reservoir,11.850000,turbidity_ntu,-5.552500,11.307500
+W00412,2025-09-12,Madhya Pradesh,Dewas,Dewas station 4,Reservoir,16.490000,turbidity_ntu,-5.552500,11.307500
+W02649,2025-09-12,Tamil Nadu,Salem,Salem station 4,Reservoir,14.370000,turbidity_ntu,-5.552500,11.307500
+W04333,2025-09-15,Uttar Pradesh,Agra,Agra station 4,Reservoir,22.920000,turbidity_ntu,-5.552500,11.307500
+W01219,2025-09-18,Maharashtra,Amravati,Amravati station 4,Reservoir,16.940000,turbidity_ntu,-5.552500,11.307500
+W01189,2025-09-19,Madhya Pradesh,Ujjain,Ujjain station 4,Reservoir,20.240000,turbidity_ntu,-5.552500,11.307500
+W01492,2025-09-26,Odisha,Ganjam,Ganjam station 4,Reservoir,37.210000,turbidity_ntu,-5.552500,11.307500
+W00048,2022-02-12,Punjab,Ludhiana,Ludhiana station 6,Municipal supply,6.030000,ph,6.050000,8.210000
+W04577,2022-10-09,Rajasthan,Kota,Kota station 6,Municipal supply,8.270000,ph,6.050000,8.210000
+W05122,2023-03-21,Uttar Pradesh,Mathura,Mathura station 6,Municipal supply,5.970000,ph,6.050000,8.210000
+W03479,2023-07-17,Madhya Pradesh,Sehore,Sehore station 6,Municipal supply,8.680000,ph,6.050000,8.210000
+W01090,2023-10-31,Bihar,Gaya,Gaya station 6,Municipal supply,5.990000,ph,6.050000,8.210000
+W02159,2024-07-11,Uttar Pradesh,Bareilly,Bareilly station 6,Municipal supply,8.320000,ph,6.050000,8.210000
+W02111,2024-09-22,Tamil Nadu,Madurai,Madurai station 6,Municipal supply,8.340000,ph,6.050000,8.210000
+W02472,2021-05-04,Odisha,Ganjam,Ganjam station 6,Municipal supply,222.480000,hardness_mg_l,7.705000,221.465000
+W04673,2022-05-28,Gujarat,Bharuch,Bharuch station 6,Municipal supply,0.010000,hardness_mg_l,7.705000,221.465000
+W01581,2022-11-11,Madhya Pradesh,Dewas,Dewas station 6,Municipal supply,237.920000,hardness_mg_l,7.705000,221.465000
+W01942,2023-10-19,Tamil Nadu,Madurai,Madurai station 6,Municipal supply,5.190000,hardness_mg_l,7.705000,221.465000
+W02058,2024-04-10,Madhya Pradesh,Sehore,Sehore station 6,Municipal supply,234.370000,hardness_mg_l,7.705000,221.465000
+W04417,2025-05-10,Karnataka,Mysuru,Mysuru station 6,Municipal supply,5.570000,hardness_mg_l,7.705000,221.465000
+W03383,2021-12-04,Punjab,Sangrur,Sangrur station 6,Municipal supply,434.780000,solids_mg_l,68.487500,430.187500
+W01942,2023-10-19,Tamil Nadu,Madurai,Madurai station 6,Municipal supply,47.410000,solids_mg_l,68.487500,430.187500
+W02402,2024-09-04,Maharashtra,Nashik,Nashik station 6,Municipal supply,446.770000,solids_mg_l,68.487500,430.187500
+W02695,2025-01-29,Rajasthan,Jodhpur,Jodhpur station 6,Municipal supply,439.320000,solids_mg_l,68.487500,430.187500
+W03091,2025-03-18,Punjab,Bathinda,Bathinda station 6,Municipal supply,438.170000,solids_mg_l,68.487500,430.187500
+W02063,2025-06-09,Uttar Pradesh,Mathura,Mathura station 6,Municipal supply,459.530000,solids_mg_l,68.487500,430.187500
+W04669,2025-06-21,Rajasthan,Kota,Kota station 6,Municipal supply,42.500000,solids_mg_l,68.487500,430.187500
+W03923,2022-07-09,Madhya Pradesh,Dewas,Dewas station 6,Municipal supply,144.440000,sulphate_mg_l,-47.547500,142.432500
+W04348,2023-08-16,Madhya Pradesh,Ujjain,Ujjain station 6,Municipal supply,144.030000,sulphate_mg_l,-47.547500,142.432500
+W03148,2023-12-30,Karnataka,Hassan,Hassan station 6,Municipal supply,144.110000,sulphate_mg_l,-47.547500,142.432500
+W03251,2024-07-17,Uttar Pradesh,Bareilly,Bareilly station 6,Municipal supply,144.460000,sulphate_mg_l,-47.547500,142.432500
+W02063,2025-06-09,Uttar Pradesh,Mathura,Mathura station 6,Municipal supply,149.850000,sulphate_mg_l,-47.547500,142.432500
+W01942,2023-10-19,Tamil Nadu,Madurai,Madurai station 6,Municipal supply,78.670000,conductivity_us_cm,82.425000,686.345000
+W02695,2025-01-29,Rajasthan,Jodhpur,Jodhpur station 6,Municipal supply,718.070000,conductivity_us_cm,82.425000,686.345000
+W03091,2025-03-18,Punjab,Bathinda,Bathinda station 6,Municipal supply,709.960000,conductivity_us_cm,82.425000,686.345000
+W02063,2025-06-09,Uttar Pradesh,Mathura,Mathura station 6,Municipal supply,687.990000,conductivity_us_cm,82.425000,686.345000
+W04669,2025-06-21,Rajasthan,Kota,Kota station 6,Municipal supply,63.430000,conductivity_us_cm,82.425000,686.345000
+W01825,2025-10-04,Odisha,Puri,Puri station 6,Municipal supply,0.130000,organic_carbon_mg_l,0.230000,5.790000
+W05261,2021-02-17,Odisha,Ganjam,Ganjam station 6,Municipal supply,6.320000,turbidity_ntu,-2.582500,5.717500
+W02275,2021-03-05,Karnataka,Mandya,Mandya station 6,Municipal supply,6.550000,turbidity_ntu,-2.582500,5.717500
+W00822,2021-03-31,Punjab,Bathinda,Bathinda station 6,Municipal supply,5.890000,turbidity_ntu,-2.582500,5.717500
+W04660,2021-09-30,Punjab,Bathinda,Bathinda station 6,Municipal supply,8.180000,turbidity_ntu,-2.582500,5.717500
+W00241,2021-12-12,Odisha,Cuttack,Cuttack station 6,Municipal supply,9.700000,turbidity_ntu,-2.582500,5.717500
+W04918,2021-12-30,Odisha,Ganjam,Ganjam station 6,Municipal supply,6.020000,turbidity_ntu,-2.582500,5.717500
+W05032,2022-02-13,Punjab,Bathinda,Bathinda station 6,Municipal supply,9.590000,turbidity_ntu,-2.582500,5.717500
+W05154,2022-02-18,Punjab,Ludhiana,Ludhiana station 6,Municipal supply,12.960000,turbidity_ntu,-2.582500,5.717500
+W04783,2022-03-06,Maharashtra,Nagpur,Nagpur station 6,Municipal supply,14.640000,turbidity_ntu,-2.582500,5.717500
+W02467,2022-04-24,Uttar Pradesh,Meerut,Meerut station 6,Municipal supply,7.050000,turbidity_ntu,-2.582500,5.717500
+W03179,2022-05-16,Punjab,Sangrur,Sangrur station 6,Municipal supply,6.460000,turbidity_ntu,-2.582500,5.717500
+W00892,2022-06-02,Gujarat,Rajkot,Rajkot station 6,Municipal supply,9.000000,turbidity_ntu,-2.582500,5.717500
+W00875,2022-07-14,Karnataka,Mandya,Mandya station 6,Municipal supply,8.700000,turbidity_ntu,-2.582500,5.717500
+W02616,2022-09-03,Karnataka,Mandya,Mandya station 6,Municipal supply,6.790000,turbidity_ntu,-2.582500,5.717500
+W02310,2022-11-21,Punjab,Bathinda,Bathinda station 6,Municipal supply,7.960000,turbidity_ntu,-2.582500,5.717500
+W04800,2023-01-07,Karnataka,Mysuru,Mysuru station 6,Municipal supply,7.990000,turbidity_ntu,-2.582500,5.717500
+W02764,2023-02-11,Karnataka,Hassan,Hassan station 6,Municipal supply,8.410000,turbidity_ntu,-2.582500,5.717500
+W03067,2023-05-19,Bihar,Gaya,Gaya station 6,Municipal supply,9.120000,turbidity_ntu,-2.582500,5.717500
+W01452,2023-06-14,Rajasthan,Alwar,Alwar station 6,Municipal supply,7.690000,turbidity_ntu,-2.582500,5.717500
+W04751,2023-07-09,Bihar,Patna,Patna station 6,Municipal supply,7.350000,turbidity_ntu,-2.582500,5.717500
+W03479,2023-07-17,Madhya Pradesh,Sehore,Sehore station 6,Municipal supply,6.850000,turbidity_ntu,-2.582500,5.717500
+W02424,2023-07-25,Uttar Pradesh,Meerut,Meerut station 6,Municipal supply,8.590000,turbidity_ntu,-2.582500,5.717500
+W02723,2023-08-11,Madhya Pradesh,Indore,Indore station 6,Municipal supply,9.980000,turbidity_ntu,-2.582500,5.717500
+W01942,2023-10-19,Tamil Nadu,Madurai,Madurai station 6,Municipal supply,6.670000,turbidity_ntu,-2.582500,5.717500
+W01668,2023-10-25,Punjab,Moga,Moga station 6,Municipal supply,6.700000,turbidity_ntu,-2.582500,5.717500
+W00323,2023-11-10,Rajasthan,Jaipur,Jaipur station 6,Municipal supply,5.990000,turbidity_ntu,-2.582500,5.717500
+W05265,2024-03-17,Gujarat,Bharuch,Bharuch station 6,Municipal supply,11.920000,turbidity_ntu,-2.582500,5.717500
+W05206,2024-03-24,Uttar Pradesh,Bareilly,Bareilly station 6,Municipal supply,5.800000,turbidity_ntu,-2.582500,5.717500
+W01034,2024-04-17,Bihar,Patna,Patna station 6,Municipal supply,7.170000,turbidity_ntu,-2.582500,5.717500
+W01065,2024-05-05,Maharashtra,Nashik,Nashik station 6,Municipal supply,10.930000,turbidity_ntu,-2.582500,5.717500
+W03919,2024-05-05,Rajasthan,Kota,Kota station 6,Municipal supply,7.330000,turbidity_ntu,-2.582500,5.717500
+W02690,2024-05-17,Karnataka,Mandya,Mandya station 6,Municipal supply,11.910000,turbidity_ntu,-2.582500,5.717500
+W02488,2024-09-15,Madhya Pradesh,Dewas,Dewas station 6,Municipal supply,7.040000,turbidity_ntu,-2.582500,5.717500
+W01365,2024-10-15,Madhya Pradesh,Dewas,Dewas station 6,Municipal supply,5.770000,turbidity_ntu,-2.582500,5.717500
+W00724,2024-11-24,Uttar Pradesh,Meerut,Meerut station 6,Municipal supply,7.210000,turbidity_ntu,-2.582500,5.717500
+W04103,2025-01-04,Punjab,Ludhiana,Ludhiana station 6,Municipal supply,6.560000,turbidity_ntu,-2.582500,5.717500
+W03485,2025-02-06,Maharashtra,Nagpur,Nagpur station 6,Municipal supply,5.970000,turbidity_ntu,-2.582500,5.717500
+W00866,2025-02-11,Maharashtra,Pune,Pune station 6,Municipal supply,13.430000,turbidity_ntu,-2.582500,5.717500
+W00857,2025-03-24,Punjab,Ludhiana,Ludhiana station 6,Municipal supply,6.410000,turbidity_ntu,-2.582500,5.717500
+W00869,2025-03-28,Rajasthan,Kota,Kota station 6,Municipal supply,6.310000,turbidity_ntu,-2.582500,5.717500
+W02090,2025-05-22,Gujarat,Bharuch,Bharuch station 6,Municipal supply,5.850000,turbidity_ntu,-2.582500,5.717500
+W03737,2025-08-22,Karnataka,Mandya,Mandya station 6,Municipal supply,8.580000,turbidity_ntu,-2.582500,5.717500
+W04139,2025-09-10,Madhya Pradesh,Ujjain,Ujjain station 6,Municipal supply,6.330000,turbidity_ntu,-2.582500,5.717500

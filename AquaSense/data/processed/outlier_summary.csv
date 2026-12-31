@@ -1,0 +1,55 @@
+water_source,metric,n,flagged,flagged_pct
+Groundwater,ph,894,12,1.342282
+Lake,ph,880,2,0.227273
+Municipal supply,ph,852,7,0.821596
+Reservoir,ph,843,7,0.830368
+River,ph,927,7,0.755124
+Well,ph,893,7,0.783875
+Groundwater,hardness_mg_l,932,9,0.965665
+Lake,hardness_mg_l,920,8,0.869565
+Municipal supply,hardness_mg_l,895,6,0.670391
+Reservoir,hardness_mg_l,874,5,0.572082
+River,hardness_mg_l,956,2,0.209205
+Well,hardness_mg_l,923,3,0.325027
+Groundwater,solids_mg_l,932,7,0.751073
+Lake,solids_mg_l,920,7,0.760870
+Municipal supply,solids_mg_l,895,7,0.782123
+Reservoir,solids_mg_l,874,8,0.915332
+River,solids_mg_l,956,5,0.523013
+Well,solids_mg_l,923,4,0.433369
+Groundwater,chloramines_mg_l,932,0,0.000000
+Lake,chloramines_mg_l,920,0,0.000000
+Municipal supply,chloramines_mg_l,895,0,0.000000
+Reservoir,chloramines_mg_l,874,0,0.000000
+River,chloramines_mg_l,956,0,0.000000
+Well,chloramines_mg_l,923,0,0.000000
+Groundwater,sulphate_mg_l,894,0,0.000000
+Lake,sulphate_mg_l,891,3,0.336700
+Municipal supply,sulphate_mg_l,859,5,0.582072
+Reservoir,sulphate_mg_l,845,1,0.118343
+River,sulphate_mg_l,928,1,0.107759
+Well,sulphate_mg_l,886,0,0.000000
+Groundwater,conductivity_us_cm,932,4,0.429185
+Lake,conductivity_us_cm,920,11,1.195652
+Municipal supply,conductivity_us_cm,895,5,0.558659
+Reservoir,conductivity_us_cm,874,10,1.144165
+River,conductivity_us_cm,956,6,0.627615
+Well,conductivity_us_cm,923,3,0.325027
+Groundwater,organic_carbon_mg_l,932,4,0.429185
+Lake,organic_carbon_mg_l,920,3,0.326087
+Municipal supply,organic_carbon_mg_l,895,1,0.111732
+Reservoir,organic_carbon_mg_l,874,9,1.029748
+River,organic_carbon_mg_l,956,7,0.732218
+Well,organic_carbon_mg_l,923,14,1.516793
+Groundwater,turbidity_ntu,932,58,6.223176
+Lake,turbidity_ntu,920,95,10.326087
+Municipal supply,turbidity_ntu,895,43,4.804469
+Reservoir,turbidity_ntu,874,91,10.411899
+River,turbidity_ntu,956,101,10.564854
+Well,turbidity_ntu,923,43,4.658722
+Groundwater,temperature_celsius,898,0,0.000000
+Lake,temperature_celsius,879,0,0.000000
+Municipal supply,temperature_celsius,855,0,0.000000
+Reservoir,temperature_celsius,843,0,0.000000
+River,temperature_celsius,917,0,0.000000
+Well,temperature_celsius,882,0,0.000000
