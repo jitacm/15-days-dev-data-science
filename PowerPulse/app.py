@@ -6,11 +6,11 @@ import pandas as pd
 import plotly.express as px
 from src.data_loader import ROOT, RAW, load
 from src.preprocessing import clean, window
-from src import charts, energy_analysis as a, time_series as b, sub_metering as c
+from src import charts, energy_analysis as a, time_series as b, sub_metering as c, load_duration_analysis as ld
 
 NAME = "PowerPulse"
 TAG = "Understand the energy behind everyday life."
-pages = ["Overview", "Consumption Trends", "Sub-Metering", "Dataset Explorer", "About"]
+pages = ["Overview", "Consumption Trends", "Sub-Metering", "Load Duration", "Dataset Explorer", "About"]
 assets = ROOT / "assets"
 hero = str(assets / "images/hero.webp")
 st.set_page_config(
@@ -160,5 +160,42 @@ elif page == pages[2]:
     st.write("Minute readings in Wh")
     st.dataframe(readings.describe())
 elif page == pages[3]:
+    st.caption(
+        "Readings are sorted from highest to lowest. The horizontal position shows the share of valid observed minutes at or above each rank."
+    )
+    power = b.unique_minutes(d).Global_active_power
+    curve = ld.load_duration_curve(power)
+    summary = ld.demand_summary(power)
+    metric_cols = st.columns(4)
+    for col, label in zip(
+        metric_cols,
+        ["Peak demand (kW)", "Average demand (kW)", "Minimum demand (kW)", "Valid readings"],
+    ):
+        value = summary[label]
+        col.metric(label, "—" if pd.isna(value) else f"{value:,.2f}")
+    if curve.empty:
+        st.info("No valid active-power observations for this selection.")
+    else:
+        fig = px.line(
+            curve,
+            x="Duration (%)",
+            y="Active power (kW)",
+            title="Load Duration Curve",
+            labels={"Duration (%)": "Share of observed minutes (%)"},
+        )
+        fig.update_yaxes(rangemode="tozero")
+        charts.show(fig)
+        thresholds = pd.DataFrame(
+            [
+                {"Demand threshold (kW)": threshold, "Observed duration (%)": summary[f"Duration ≥ {threshold:g} kW (%)"]}
+                for threshold in ld.DEFAULT_THRESHOLDS
+            ]
+        )
+        st.subheader("Time spent at or above demand thresholds")
+        st.dataframe(thresholds, hide_index=True, width="stretch")
+    st.caption(
+        "Duration is calculated from valid, unique minute readings only. Missing minutes are not imputed; percentages use the number of valid observations as the denominator."
+    )
+elif page == pages[4]:
     inspect()
     st.dataframe(d.select_dtypes("number").describe())

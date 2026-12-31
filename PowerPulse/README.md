@@ -19,6 +19,7 @@ The objective is to trace each chart back to recorded observations. Use the dash
 - **Overview** — Check measured kWh, mean and peak kW, voltage and minute coverage.
 - **Consumption Trends** — Switch between daily and hourly totals. Read time on x and kWh on y, then inspect coverage in the table.
 - **Sub-Metering** — Compare channel totals and daily lines in kWh. The descriptive table retains original minute Wh.
+- **Load Duration** — Inspect demand readings from highest to lowest, summary demand statistics and the share of valid minutes above selected thresholds.
 - **Dataset Explorer** — Search source strings and parsed timestamps. Compare missing markers with numeric counts.
 - **About** — Review provenance, selection, credits and the complete field dictionary.
 
@@ -112,7 +113,7 @@ One household in France cannot represent a population. Gaps reduce measured ener
 
 ## Methods
 
-Combine day-first date and clock, coerce invalid measurements to missing and sort by timestamp. For repeated timestamps the first row supplies the interval. Totals require a valid observation. Coverage in each bin uses 60 or 1,440 possible minutes. The overview uses the span between selected timestamps.
+Combine day-first date and clock, coerce invalid measurements to missing and sort by timestamp. For repeated timestamps the first row supplies the interval. Totals require a valid observation. Coverage in each bin uses 60 or 1,440 possible minutes. The overview uses the span between selected timestamps. The Load Duration page sorts valid, unique active-power observations in descending order and plots power against the percentage of observed minutes at or above each rank. Threshold percentages use valid readings as the denominator; missing minutes are not imputed.
 
 **Calculation.** For each valid minute, E = P × (1/60 h). Two readings of 3 kW contribute 0.1 kWh. Coverage = valid unique minutes / clock minutes in the window. Sub-meters already record Wh per minute.
 
@@ -182,10 +183,12 @@ Paths are relative to `PowerPulse/`.
 | `src/charts.py` | Chart construction and labels |
 | `src/data_loader.py` | Raw validation and loading |
 | `src/energy_analysis.py` | Interval conversion |
+| `src/load_duration_analysis.py` | Load duration curve and demand statistics |
 | `src/preprocessing.py` | Typed copy and calendar selection |
 | `src/sub_metering.py` | Channel selection and Wh conversion |
 | `src/time_series.py` | Unique timestamps and coverage |
 | `tests/test_energy_calculations.py` | Offline regression tests |
+| `tests/test_load_duration_analysis.py` | Load duration calculations and edge cases |
 | `tests/test_preprocessing.py` | Offline regression tests |
 
 ## Notebook
