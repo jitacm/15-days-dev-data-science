@@ -1,0 +1,9 @@
+{
+  "url": "https://archive.ics.uci.edu/static/public/235/individual+household+electric+power+consumption.zip",
+  "selection": "First 129,600 consecutive minute rows from the semicolon text file in the UCI ZIP. This spans 90 days from a mid-day start, with partial first and last calendar days.",
+  "retrieved_utc": "2026-12-29",
+  "rows": 129600,
+  "columns": 9,
+  "bytes": 8367811,
+  "sha256": "49a3bde7b6a87e50ef12c66775f418bdc10878022599472f2fe218080ff5dccd"
+}

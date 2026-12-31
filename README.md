@@ -16,7 +16,7 @@ Each project has its own folder and README with the problem statement, current f
 | Project4 | 28 Dec 2026 | AgriVision |
 | Project5 | 29 Dec 2026 | GameMetrics |
 | Project6 | 30 Dec 2026 | UrbanFlow |
-| Project7 | 31 Dec 2026 | To be announced |
+| Project7 | 31 Dec 2026 | PowerPulse |
 | Project8 | 01 Jan 2027 | To be announced |
 | Project9 | 02 Jan 2027 | To be announced |
 | Project10 | 03 Jan 2027 | To be announced |
