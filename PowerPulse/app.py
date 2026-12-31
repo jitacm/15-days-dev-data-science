@@ -7,10 +7,18 @@ import plotly.express as px
 from src.data_loader import ROOT, RAW, load
 from src.preprocessing import clean, window
 from src import charts, energy_analysis as a, time_series as b, sub_metering as c
+from src import anomaly_detection as anomaly
 
 NAME = "PowerPulse"
 TAG = "Understand the energy behind everyday life."
-pages = ["Overview", "Consumption Trends", "Sub-Metering", "Dataset Explorer", "About"]
+pages = [
+    "Overview",
+    "Consumption Trends",
+    "Sub-Metering",
+    "Anomaly Detection",
+    "Dataset Explorer",
+    "About",
+]
 assets = ROOT / "assets"
 hero = str(assets / "images/hero.webp")
 st.set_page_config(
@@ -159,6 +167,43 @@ elif page == pages[2]:
     )
     st.write("Minute readings in Wh")
     st.dataframe(readings.describe())
+
 elif page == pages[3]:
+    st.subheader("Unusual Hourly Energy Consumption")
+
+    result = anomaly.detect_hourly_anomalies(d)
+
+    if result.empty:
+        st.info("Not enough valid observations to detect anomalies.")
+    else:
+        flagged = result[result["Is anomaly"]]
+
+        col1, col2 = st.columns(2)
+        col1.metric("Hours analysed", len(result))
+        col2.metric("Anomalies detected", len(flagged))
+
+        charts.show(
+            px.scatter(
+                result.reset_index(),
+                x="date",
+                y="Energy (kWh)",
+                color="Is anomaly",
+                color_discrete_map={
+                    False: "#059669",
+                    True: "#F472B6",
+                },
+                title="Hourly Energy Consumption Anomalies",
+                labels={
+                    "date": "Hour",
+                    "Energy (kWh)": "Energy (kWh)",
+                    "Is anomaly": "Anomaly",
+                },
+            )
+        )
+
+        st.subheader("Flagged observations")
+        st.dataframe(flagged)
+
+elif page == pages[4]:
     inspect()
     st.dataframe(d.select_dtypes("number").describe())
