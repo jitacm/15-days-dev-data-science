@@ -2,6 +2,8 @@
 
 import pandas as pd
 
+SUPPORTED_FREQUENCIES = {"h": 60, "D": 1440}
+
 
 def unique_minutes(d):
     """Use the first row per recorded minute without imputing gaps."""
@@ -9,6 +11,10 @@ def unique_minutes(d):
 
 
 def totals(d, freq):
+    if freq not in SUPPORTED_FREQUENCIES:
+        supported = ", ".join(repr(value) for value in sorted(SUPPORTED_FREQUENCIES))
+        raise ValueError(f"Unsupported frequency {freq!r}. Supported frequencies: {supported}")
+
     from .energy_analysis import energy
 
     a = unique_minutes(d).Global_active_power
@@ -17,6 +23,6 @@ def totals(d, freq):
         {"Energy (kWh)": groups.sum(min_count=1), "Minutes observed": groups.count()}
     )
     result["Coverage (%)"] = (
-        100 * result["Minutes observed"] / {"h": 60, "D": 1440}[freq]
+        100 * result["Minutes observed"] / SUPPORTED_FREQUENCIES[freq]
     )
     return result

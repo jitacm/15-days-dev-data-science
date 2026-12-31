@@ -64,3 +64,8 @@ def test_sub(d):
 
 def test_absent(d):
     assert pd.isna(c.meter_totals(d).iloc[2])
+
+
+def test_unsupported_frequency(d):
+    with pytest.raises(ValueError, match="Unsupported frequency"):
+        b.totals(d, "M")
