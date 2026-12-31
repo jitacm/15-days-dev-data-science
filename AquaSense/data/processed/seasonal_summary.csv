@@ -1,0 +1,5 @@
+season,ph_count,ph_mean,ph_median,turbidity_ntu_count,turbidity_ntu_mean,turbidity_ntu_median,temperature_celsius_count,temperature_celsius_mean,temperature_celsius_median
+Monsoon,1776,7.23,7.22,1843,4.89,2.31,1764,28.73,29.95
+Post-Monsoon,894,7.24,7.24,929,2.34,1.5,903,23.73,23.43
+Summer,1355,7.23,7.22,1414,2.6,1.46,1350,24.93,25.02
+Winter,1264,7.23,7.23,1314,2.43,1.43,1257,21.03,19.79
