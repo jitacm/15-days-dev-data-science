@@ -1,0 +1,9 @@
+check,count
+Raw observations,5555
+Exact duplicate rows removed,55
+Retained unique sample IDs,5500
+District labels standardized,187
+Source labels standardized,212
+DD/MM/YYYY dates parsed,229
+Invalid dates / conflicting IDs / station mappings,0
+Readings imputed or statistical outliers deleted,0

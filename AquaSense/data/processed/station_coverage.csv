@@ -1,0 +1,301 @@
+state,district,sampling_location,water_source,samples,first_date,last_date
+Bihar,Bhagalpur,Bhagalpur station 1,River,23,2021-01-26,2025-12-29
+Bihar,Bhagalpur,Bhagalpur station 2,Lake,13,2021-06-17,2025-12-16
+Bihar,Bhagalpur,Bhagalpur station 3,Groundwater,15,2021-01-26,2025-07-07
+Bihar,Bhagalpur,Bhagalpur station 4,Reservoir,19,2021-05-29,2025-11-04
+Bihar,Bhagalpur,Bhagalpur station 5,Well,19,2021-01-11,2025-11-25
+Bihar,Bhagalpur,Bhagalpur station 6,Municipal supply,18,2021-04-30,2025-12-25
+Bihar,Gaya,Gaya station 1,River,15,2021-01-08,2025-04-12
+Bihar,Gaya,Gaya station 2,Lake,18,2021-06-23,2025-10-03
+Bihar,Gaya,Gaya station 3,Groundwater,13,2021-05-11,2025-12-22
+Bihar,Gaya,Gaya station 4,Reservoir,14,2021-04-22,2025-10-31
+Bihar,Gaya,Gaya station 5,Well,15,2021-06-27,2025-09-27
+Bihar,Gaya,Gaya station 6,Municipal supply,12,2022-01-29,2025-12-11
+Bihar,Nalanda,Nalanda station 1,River,23,2021-05-26,2025-10-14
+Bihar,Nalanda,Nalanda station 2,Lake,19,2021-04-06,2025-12-25
+Bihar,Nalanda,Nalanda station 3,Groundwater,21,2021-04-11,2025-10-23
+Bihar,Nalanda,Nalanda station 4,Reservoir,18,2021-01-25,2025-12-05
+Bihar,Nalanda,Nalanda station 5,Well,24,2021-04-13,2025-11-11
+Bihar,Nalanda,Nalanda station 6,Municipal supply,24,2021-01-01,2025-10-05
+Bihar,Patna,Patna station 1,River,13,2021-01-20,2025-12-15
+Bihar,Patna,Patna station 2,Lake,12,2022-07-06,2025-08-24
+Bihar,Patna,Patna station 3,Groundwater,19,2021-01-04,2025-12-06
+Bihar,Patna,Patna station 4,Reservoir,16,2021-03-27,2025-12-18
+Bihar,Patna,Patna station 5,Well,19,2021-06-16,2025-08-09
+Bihar,Patna,Patna station 6,Municipal supply,15,2021-09-20,2025-09-17
+Bihar,Purnia,Purnia station 1,River,12,2021-07-11,2025-02-09
+Bihar,Purnia,Purnia station 2,Lake,23,2021-05-22,2025-07-25
+Bihar,Purnia,Purnia station 3,Groundwater,22,2021-01-14,2025-11-23
+Bihar,Purnia,Purnia station 4,Reservoir,10,2021-01-31,2025-10-09
+Bihar,Purnia,Purnia station 5,Well,26,2021-05-11,2025-12-27
+Bihar,Purnia,Purnia station 6,Municipal supply,10,2022-08-06,2025-12-28
+Gujarat,Anand,Anand station 1,River,16,2021-03-19,2025-08-25
+Gujarat,Anand,Anand station 2,Lake,16,2022-08-04,2025-10-24
+Gujarat,Anand,Anand station 3,Groundwater,20,2022-01-07,2025-06-05
+Gujarat,Anand,Anand station 4,Reservoir,15,2021-03-05,2025-12-23
+Gujarat,Anand,Anand station 5,Well,21,2021-03-13,2025-11-05
+Gujarat,Anand,Anand station 6,Municipal supply,15,2021-06-14,2025-05-20
+Gujarat,Bharuch,Bharuch station 1,River,24,2021-02-02,2025-11-27
+Gujarat,Bharuch,Bharuch station 2,Lake,14,2021-04-09,2025-12-17
+Gujarat,Bharuch,Bharuch station 3,Groundwater,16,2021-01-12,2024-08-14
+Gujarat,Bharuch,Bharuch station 4,Reservoir,16,2021-05-24,2025-12-10
+Gujarat,Bharuch,Bharuch station 5,Well,18,2021-02-19,2025-11-09
+Gujarat,Bharuch,Bharuch station 6,Municipal supply,20,2021-05-19,2025-11-24
+Gujarat,Kheda,Kheda station 1,River,13,2021-02-27,2025-08-07
+Gujarat,Kheda,Kheda station 2,Lake,19,2021-05-26,2025-11-20
+Gujarat,Kheda,Kheda station 3,Groundwater,25,2021-10-06,2025-12-10
+Gujarat,Kheda,Kheda station 4,Reservoir,12,2021-02-03,2025-07-06
+Gujarat,Kheda,Kheda station 5,Well,22,2021-01-19,2025-12-26
+Gujarat,Kheda,Kheda station 6,Municipal supply,21,2021-01-31,2025-11-25
+Gujarat,Rajkot,Rajkot station 1,River,25,2021-03-30,2025-11-23
+Gujarat,Rajkot,Rajkot station 2,Lake,16,2022-08-20,2025-06-22
+Gujarat,Rajkot,Rajkot station 3,Groundwater,14,2021-04-27,2025-05-12
+Gujarat,Rajkot,Rajkot station 4,Reservoir,16,2021-09-29,2025-10-25
+Gujarat,Rajkot,Rajkot station 5,Well,20,2021-02-09,2025-09-30
+Gujarat,Rajkot,Rajkot station 6,Municipal supply,20,2021-02-12,2025-07-03
+Gujarat,Surat,Surat station 1,River,20,2021-08-13,2025-07-31
+Gujarat,Surat,Surat station 2,Lake,16,2021-06-27,2025-10-21
+Gujarat,Surat,Surat station 3,Groundwater,17,2021-04-25,2025-11-04
+Gujarat,Surat,Surat station 4,Reservoir,14,2021-05-26,2025-04-02
+Gujarat,Surat,Surat station 5,Well,17,2021-02-23,2025-10-12
+Gujarat,Surat,Surat station 6,Municipal supply,19,2021-02-25,2025-12-05
+Karnataka,Belagavi,Belagavi station 1,River,19,2021-01-09,2025-11-30
+Karnataka,Belagavi,Belagavi station 2,Lake,19,2021-02-23,2025-10-16
+Karnataka,Belagavi,Belagavi station 3,Groundwater,12,2021-07-21,2025-10-14
+Karnataka,Belagavi,Belagavi station 4,Reservoir,11,2021-04-05,2025-08-03
+Karnataka,Belagavi,Belagavi station 5,Well,14,2021-01-22,2025-11-17
+Karnataka,Belagavi,Belagavi station 6,Municipal supply,16,2021-05-18,2025-12-28
+Karnataka,Dharwad,Dharwad station 1,River,23,2021-03-10,2025-08-15
+Karnataka,Dharwad,Dharwad station 2,Lake,12,2021-02-28,2025-08-03
+Karnataka,Dharwad,Dharwad station 3,Groundwater,12,2021-07-22,2024-07-06
+Karnataka,Dharwad,Dharwad station 4,Reservoir,18,2021-03-04,2025-10-24
+Karnataka,Dharwad,Dharwad station 5,Well,21,2021-01-13,2025-12-06
+Karnataka,Dharwad,Dharwad station 6,Municipal supply,11,2021-02-09,2024-10-13
+Karnataka,Hassan,Hassan station 1,River,28,2021-01-05,2025-08-27
+Karnataka,Hassan,Hassan station 2,Lake,25,2021-03-18,2025-11-10
+Karnataka,Hassan,Hassan station 3,Groundwater,14,2021-03-02,2024-11-28
+Karnataka,Hassan,Hassan station 4,Reservoir,10,2021-02-19,2025-02-12
+Karnataka,Hassan,Hassan station 5,Well,16,2021-03-10,2025-12-20
+Karnataka,Hassan,Hassan station 6,Municipal supply,17,2021-01-02,2025-11-04
+Karnataka,Mandya,Mandya station 1,River,18,2021-03-27,2025-11-16
+Karnataka,Mandya,Mandya station 2,Lake,16,2021-07-07,2025-06-22
+Karnataka,Mandya,Mandya station 3,Groundwater,12,2021-04-02,2024-11-19
+Karnataka,Mandya,Mandya station 4,Reservoir,19,2021-01-27,2025-09-21
+Karnataka,Mandya,Mandya station 5,Well,18,2021-02-27,2025-10-23
+Karnataka,Mandya,Mandya station 6,Municipal supply,23,2021-01-13,2025-09-19
+Karnataka,Mysuru,Mysuru station 1,River,16,2021-01-02,2025-10-25
+Karnataka,Mysuru,Mysuru station 2,Lake,16,2021-02-01,2025-09-19
+Karnataka,Mysuru,Mysuru station 3,Groundwater,18,2021-02-05,2025-09-23
+Karnataka,Mysuru,Mysuru station 4,Reservoir,12,2021-02-22,2025-06-06
+Karnataka,Mysuru,Mysuru station 5,Well,19,2021-01-12,2025-12-31
+Karnataka,Mysuru,Mysuru station 6,Municipal supply,16,2021-07-20,2025-11-19
+Madhya Pradesh,Bhopal,Bhopal station 1,River,14,2021-04-27,2025-05-07
+Madhya Pradesh,Bhopal,Bhopal station 2,Lake,17,2021-02-09,2025-12-23
+Madhya Pradesh,Bhopal,Bhopal station 3,Groundwater,14,2021-02-20,2025-11-21
+Madhya Pradesh,Bhopal,Bhopal station 4,Reservoir,15,2021-03-12,2025-11-14
+Madhya Pradesh,Bhopal,Bhopal station 5,Well,31,2021-01-18,2025-10-07
+Madhya Pradesh,Bhopal,Bhopal station 6,Municipal supply,18,2021-05-07,2025-10-07
+Madhya Pradesh,Dewas,Dewas station 1,River,12,2021-07-15,2025-11-02
+Madhya Pradesh,Dewas,Dewas station 2,Lake,20,2021-01-13,2025-12-11
+Madhya Pradesh,Dewas,Dewas station 3,Groundwater,16,2021-07-16,2025-11-30
+Madhya Pradesh,Dewas,Dewas station 4,Reservoir,18,2022-03-23,2025-11-15
+Madhya Pradesh,Dewas,Dewas station 5,Well,21,2021-01-09,2025-06-21
+Madhya Pradesh,Dewas,Dewas station 6,Municipal supply,19,2021-07-23,2025-12-02
+Madhya Pradesh,Indore,Indore station 1,River,17,2021-04-12,2025-09-03
+Madhya Pradesh,Indore,Indore station 2,Lake,16,2021-01-08,2025-10-24
+Madhya Pradesh,Indore,Indore station 3,Groundwater,14,2021-06-29,2025-11-15
+Madhya Pradesh,Indore,Indore station 4,Reservoir,23,2021-01-18,2025-07-17
+Madhya Pradesh,Indore,Indore station 5,Well,26,2021-01-10,2025-07-19
+Madhya Pradesh,Indore,Indore station 6,Municipal supply,15,2021-02-11,2025-04-14
+Madhya Pradesh,Sehore,Sehore station 1,River,14,2021-02-08,2025-12-16
+Madhya Pradesh,Sehore,Sehore station 2,Lake,23,2021-04-06,2025-10-05
+Madhya Pradesh,Sehore,Sehore station 3,Groundwater,17,2021-02-17,2025-10-23
+Madhya Pradesh,Sehore,Sehore station 4,Reservoir,14,2021-01-04,2025-08-03
+Madhya Pradesh,Sehore,Sehore station 5,Well,15,2021-04-21,2025-12-14
+Madhya Pradesh,Sehore,Sehore station 6,Municipal supply,23,2021-02-05,2025-12-23
+Madhya Pradesh,Ujjain,Ujjain station 1,River,14,2021-02-05,2025-12-16
+Madhya Pradesh,Ujjain,Ujjain station 2,Lake,15,2021-05-12,2025-09-05
+Madhya Pradesh,Ujjain,Ujjain station 3,Groundwater,20,2021-06-19,2025-12-06
+Madhya Pradesh,Ujjain,Ujjain station 4,Reservoir,22,2021-03-12,2025-09-19
+Madhya Pradesh,Ujjain,Ujjain station 5,Well,13,2021-04-22,2025-09-07
+Madhya Pradesh,Ujjain,Ujjain station 6,Municipal supply,19,2021-02-18,2025-11-27
+Maharashtra,Amravati,Amravati station 1,River,19,2021-01-24,2025-08-29
+Maharashtra,Amravati,Amravati station 2,Lake,21,2021-08-18,2025-09-16
+Maharashtra,Amravati,Amravati station 3,Groundwater,16,2021-01-25,2025-10-09
+Maharashtra,Amravati,Amravati station 4,Reservoir,17,2021-10-16,2025-12-15
+Maharashtra,Amravati,Amravati station 5,Well,18,2021-05-01,2025-09-08
+Maharashtra,Amravati,Amravati station 6,Municipal supply,14,2021-03-11,2025-12-22
+Maharashtra,Nagpur,Nagpur station 1,River,20,2021-02-07,2025-11-26
+Maharashtra,Nagpur,Nagpur station 2,Lake,13,2021-05-01,2025-10-19
+Maharashtra,Nagpur,Nagpur station 3,Groundwater,21,2021-02-02,2025-09-29
+Maharashtra,Nagpur,Nagpur station 4,Reservoir,18,2021-03-13,2025-06-12
+Maharashtra,Nagpur,Nagpur station 5,Well,27,2021-01-04,2024-12-13
+Maharashtra,Nagpur,Nagpur station 6,Municipal supply,23,2021-03-17,2025-06-26
+Maharashtra,Nashik,Nashik station 1,River,27,2021-02-09,2025-11-13
+Maharashtra,Nashik,Nashik station 2,Lake,24,2021-06-10,2025-12-27
+Maharashtra,Nashik,Nashik station 3,Groundwater,15,2022-03-13,2025-08-10
+Maharashtra,Nashik,Nashik station 4,Reservoir,16,2021-05-02,2025-12-19
+Maharashtra,Nashik,Nashik station 5,Well,13,2021-01-19,2025-12-23
+Maharashtra,Nashik,Nashik station 6,Municipal supply,14,2021-01-06,2025-04-17
+Maharashtra,Pune,Pune station 1,River,15,2021-06-13,2025-03-21
+Maharashtra,Pune,Pune station 2,Lake,14,2021-04-30,2025-10-07
+Maharashtra,Pune,Pune station 3,Groundwater,24,2021-01-13,2025-08-05
+Maharashtra,Pune,Pune station 4,Reservoir,21,2021-04-06,2025-12-14
+Maharashtra,Pune,Pune station 5,Well,21,2021-01-04,2025-12-05
+Maharashtra,Pune,Pune station 6,Municipal supply,19,2021-03-23,2025-09-08
+Maharashtra,Wardha,Wardha station 1,River,21,2021-01-23,2025-11-29
+Maharashtra,Wardha,Wardha station 2,Lake,25,2021-03-08,2025-11-09
+Maharashtra,Wardha,Wardha station 3,Groundwater,17,2021-03-18,2025-12-15
+Maharashtra,Wardha,Wardha station 4,Reservoir,11,2022-02-05,2025-08-22
+Maharashtra,Wardha,Wardha station 5,Well,24,2021-01-07,2025-11-16
+Maharashtra,Wardha,Wardha station 6,Municipal supply,13,2021-04-16,2025-09-16
+Odisha,Balasore,Balasore station 1,River,23,2021-05-09,2025-12-05
+Odisha,Balasore,Balasore station 2,Lake,18,2021-04-15,2025-12-25
+Odisha,Balasore,Balasore station 3,Groundwater,15,2021-05-07,2025-10-03
+Odisha,Balasore,Balasore station 4,Reservoir,25,2021-02-23,2025-12-21
+Odisha,Balasore,Balasore station 5,Well,20,2021-01-11,2025-05-04
+Odisha,Balasore,Balasore station 6,Municipal supply,14,2021-01-03,2025-08-28
+Odisha,Cuttack,Cuttack station 1,River,23,2021-03-21,2025-07-23
+Odisha,Cuttack,Cuttack station 2,Lake,18,2021-03-04,2025-09-12
+Odisha,Cuttack,Cuttack station 3,Groundwater,18,2021-04-05,2025-10-17
+Odisha,Cuttack,Cuttack station 4,Reservoir,31,2021-01-08,2025-12-28
+Odisha,Cuttack,Cuttack station 5,Well,23,2021-09-26,2025-09-03
+Odisha,Cuttack,Cuttack station 6,Municipal supply,15,2021-04-05,2025-10-06
+Odisha,Ganjam,Ganjam station 1,River,22,2021-04-07,2025-07-16
+Odisha,Ganjam,Ganjam station 2,Lake,18,2021-04-05,2025-12-06
+Odisha,Ganjam,Ganjam station 3,Groundwater,26,2021-04-19,2025-10-10
+Odisha,Ganjam,Ganjam station 4,Reservoir,22,2021-04-08,2025-09-26
+Odisha,Ganjam,Ganjam station 5,Well,11,2021-10-21,2025-12-31
+Odisha,Ganjam,Ganjam station 6,Municipal supply,21,2021-02-17,2025-07-19
+Odisha,Puri,Puri station 1,River,20,2021-06-20,2025-10-22
+Odisha,Puri,Puri station 2,Lake,20,2021-01-05,2025-12-15
+Odisha,Puri,Puri station 3,Groundwater,31,2021-10-08,2025-11-21
+Odisha,Puri,Puri station 4,Reservoir,17,2021-05-03,2025-10-17
+Odisha,Puri,Puri station 5,Well,16,2021-04-01,2025-06-29
+Odisha,Puri,Puri station 6,Municipal supply,18,2021-01-08,2025-10-24
+Odisha,Sambalpur,Sambalpur station 1,River,19,2021-01-04,2025-12-30
+Odisha,Sambalpur,Sambalpur station 2,Lake,10,2022-12-06,2025-05-12
+Odisha,Sambalpur,Sambalpur station 3,Groundwater,17,2021-04-14,2025-11-25
+Odisha,Sambalpur,Sambalpur station 4,Reservoir,14,2021-05-10,2025-07-24
+Odisha,Sambalpur,Sambalpur station 5,Well,14,2022-01-19,2025-05-06
+Odisha,Sambalpur,Sambalpur station 6,Municipal supply,11,2022-03-28,2025-06-15
+Punjab,Bathinda,Bathinda station 1,River,12,2021-05-19,2024-10-19
+Punjab,Bathinda,Bathinda station 2,Lake,19,2021-01-14,2025-04-09
+Punjab,Bathinda,Bathinda station 3,Groundwater,21,2021-06-08,2025-05-28
+Punjab,Bathinda,Bathinda station 4,Reservoir,19,2021-04-22,2025-05-20
+Punjab,Bathinda,Bathinda station 5,Well,10,2021-03-07,2025-09-21
+Punjab,Bathinda,Bathinda station 6,Municipal supply,21,2021-01-09,2025-11-18
+Punjab,Ludhiana,Ludhiana station 1,River,23,2021-01-05,2025-12-27
+Punjab,Ludhiana,Ludhiana station 2,Lake,13,2022-02-28,2025-06-22
+Punjab,Ludhiana,Ludhiana station 3,Groundwater,22,2021-05-09,2025-11-23
+Punjab,Ludhiana,Ludhiana station 4,Reservoir,17,2021-03-26,2025-11-24
+Punjab,Ludhiana,Ludhiana station 5,Well,14,2023-05-02,2025-11-24
+Punjab,Ludhiana,Ludhiana station 6,Municipal supply,18,2021-02-26,2025-07-13
+Punjab,Moga,Moga station 1,River,24,2021-06-28,2025-09-02
+Punjab,Moga,Moga station 2,Lake,21,2021-09-30,2025-10-26
+Punjab,Moga,Moga station 3,Groundwater,25,2021-02-19,2025-11-30
+Punjab,Moga,Moga station 4,Reservoir,24,2021-01-16,2025-11-02
+Punjab,Moga,Moga station 5,Well,13,2021-05-05,2025-09-12
+Punjab,Moga,Moga station 6,Municipal supply,21,2021-02-02,2025-10-02
+Punjab,Patiala,Patiala station 1,River,16,2021-02-05,2025-10-05
+Punjab,Patiala,Patiala station 2,Lake,31,2021-01-07,2025-09-27
+Punjab,Patiala,Patiala station 3,Groundwater,27,2021-01-18,2025-08-23
+Punjab,Patiala,Patiala station 4,Reservoir,21,2021-02-12,2025-07-10
+Punjab,Patiala,Patiala station 5,Well,12,2021-01-18,2025-12-27
+Punjab,Patiala,Patiala station 6,Municipal supply,22,2021-01-06,2025-12-20
+Punjab,Sangrur,Sangrur station 1,River,17,2021-02-07,2025-01-19
+Punjab,Sangrur,Sangrur station 2,Lake,18,2021-04-05,2025-12-20
+Punjab,Sangrur,Sangrur station 3,Groundwater,19,2021-01-23,2025-10-13
+Punjab,Sangrur,Sangrur station 4,Reservoir,23,2021-01-05,2025-12-20
+Punjab,Sangrur,Sangrur station 5,Well,19,2021-01-06,2025-12-26
+Punjab,Sangrur,Sangrur station 6,Municipal supply,15,2021-01-21,2025-10-22
+Rajasthan,Ajmer,Ajmer station 1,River,10,2022-01-19,2025-11-10
+Rajasthan,Ajmer,Ajmer station 2,Lake,15,2021-03-20,2025-11-15
+Rajasthan,Ajmer,Ajmer station 3,Groundwater,19,2021-08-27,2025-11-20
+Rajasthan,Ajmer,Ajmer station 4,Reservoir,19,2021-06-07,2025-10-07
+Rajasthan,Ajmer,Ajmer station 5,Well,21,2021-01-09,2025-01-19
+Rajasthan,Ajmer,Ajmer station 6,Municipal supply,23,2021-01-03,2025-07-27
+Rajasthan,Alwar,Alwar station 1,River,15,2021-03-04,2025-06-22
+Rajasthan,Alwar,Alwar station 2,Lake,15,2021-05-16,2025-06-29
+Rajasthan,Alwar,Alwar station 3,Groundwater,15,2021-06-15,2025-05-05
+Rajasthan,Alwar,Alwar station 4,Reservoir,18,2021-01-13,2025-07-03
+Rajasthan,Alwar,Alwar station 5,Well,16,2021-02-02,2025-08-05
+Rajasthan,Alwar,Alwar station 6,Municipal supply,17,2021-01-01,2025-11-24
+Rajasthan,Jaipur,Jaipur station 1,River,26,2021-02-03,2025-10-29
+Rajasthan,Jaipur,Jaipur station 2,Lake,19,2021-04-18,2025-10-21
+Rajasthan,Jaipur,Jaipur station 3,Groundwater,20,2021-03-04,2025-09-13
+Rajasthan,Jaipur,Jaipur station 4,Reservoir,18,2021-01-25,2025-09-30
+Rajasthan,Jaipur,Jaipur station 5,Well,23,2021-03-04,2025-11-20
+Rajasthan,Jaipur,Jaipur station 6,Municipal supply,18,2021-01-06,2025-12-15
+Rajasthan,Jodhpur,Jodhpur station 1,River,18,2021-03-01,2025-06-07
+Rajasthan,Jodhpur,Jodhpur station 2,Lake,22,2021-03-09,2025-11-11
+Rajasthan,Jodhpur,Jodhpur station 3,Groundwater,22,2021-07-21,2025-12-22
+Rajasthan,Jodhpur,Jodhpur station 4,Reservoir,18,2021-03-01,2025-08-28
+Rajasthan,Jodhpur,Jodhpur station 5,Well,22,2021-01-05,2025-11-24
+Rajasthan,Jodhpur,Jodhpur station 6,Municipal supply,22,2021-08-19,2025-10-06
+Rajasthan,Kota,Kota station 1,River,31,2021-01-03,2025-12-15
+Rajasthan,Kota,Kota station 2,Lake,18,2021-04-19,2025-10-08
+Rajasthan,Kota,Kota station 3,Groundwater,22,2021-05-13,2025-12-18
+Rajasthan,Kota,Kota station 4,Reservoir,29,2021-01-28,2025-08-31
+Rajasthan,Kota,Kota station 5,Well,12,2021-05-26,2025-02-10
+Rajasthan,Kota,Kota station 6,Municipal supply,27,2021-02-26,2025-07-26
+Tamil Nadu,Coimbatore,Coimbatore station 1,River,26,2021-01-19,2025-06-15
+Tamil Nadu,Coimbatore,Coimbatore station 2,Lake,26,2021-02-16,2025-09-01
+Tamil Nadu,Coimbatore,Coimbatore station 3,Groundwater,19,2021-04-23,2025-12-24
+Tamil Nadu,Coimbatore,Coimbatore station 4,Reservoir,18,2021-02-28,2025-12-10
+Tamil Nadu,Coimbatore,Coimbatore station 5,Well,17,2021-06-14,2025-10-07
+Tamil Nadu,Coimbatore,Coimbatore station 6,Municipal supply,19,2021-02-17,2025-04-15
+Tamil Nadu,Erode,Erode station 1,River,25,2021-09-05,2025-09-16
+Tamil Nadu,Erode,Erode station 2,Lake,17,2021-04-27,2025-08-15
+Tamil Nadu,Erode,Erode station 3,Groundwater,19,2021-01-29,2025-03-01
+Tamil Nadu,Erode,Erode station 4,Reservoir,16,2021-02-21,2025-11-08
+Tamil Nadu,Erode,Erode station 5,Well,14,2021-01-27,2025-12-20
+Tamil Nadu,Erode,Erode station 6,Municipal supply,19,2021-05-20,2025-09-23
+Tamil Nadu,Madurai,Madurai station 1,River,17,2021-03-02,2025-10-11
+Tamil Nadu,Madurai,Madurai station 2,Lake,17,2021-03-19,2025-10-22
+Tamil Nadu,Madurai,Madurai station 3,Groundwater,31,2021-02-03,2025-07-27
+Tamil Nadu,Madurai,Madurai station 4,Reservoir,13,2021-02-16,2025-10-10
+Tamil Nadu,Madurai,Madurai station 5,Well,20,2021-02-24,2025-12-07
+Tamil Nadu,Madurai,Madurai station 6,Municipal supply,13,2021-10-14,2025-09-29
+Tamil Nadu,Salem,Salem station 1,River,14,2021-02-14,2025-07-26
+Tamil Nadu,Salem,Salem station 2,Lake,23,2021-02-13,2025-08-25
+Tamil Nadu,Salem,Salem station 3,Groundwater,19,2021-01-04,2025-03-17
+Tamil Nadu,Salem,Salem station 4,Reservoir,15,2022-03-27,2025-09-12
+Tamil Nadu,Salem,Salem station 5,Well,18,2021-04-11,2025-08-24
+Tamil Nadu,Salem,Salem station 6,Municipal supply,15,2021-09-14,2025-11-25
+Tamil Nadu,Thanjavur,Thanjavur station 1,River,15,2021-11-16,2025-12-24
+Tamil Nadu,Thanjavur,Thanjavur station 2,Lake,28,2021-03-25,2025-12-21
+Tamil Nadu,Thanjavur,Thanjavur station 3,Groundwater,23,2021-04-06,2025-08-13
+Tamil Nadu,Thanjavur,Thanjavur station 4,Reservoir,16,2021-01-03,2025-10-16
+Tamil Nadu,Thanjavur,Thanjavur station 5,Well,16,2021-09-25,2025-10-04
+Tamil Nadu,Thanjavur,Thanjavur station 6,Municipal supply,19,2021-02-04,2025-12-08
+Uttar Pradesh,Agra,Agra station 1,River,24,2021-01-08,2025-12-24
+Uttar Pradesh,Agra,Agra station 2,Lake,22,2021-08-09,2025-11-19
+Uttar Pradesh,Agra,Agra station 3,Groundwater,17,2021-01-03,2025-11-18
+Uttar Pradesh,Agra,Agra station 4,Reservoir,18,2021-03-05,2025-09-15
+Uttar Pradesh,Agra,Agra station 5,Well,22,2021-07-20,2025-11-28
+Uttar Pradesh,Agra,Agra station 6,Municipal supply,10,2021-07-12,2025-08-25
+Uttar Pradesh,Bareilly,Bareilly station 1,River,13,2021-01-28,2025-12-17
+Uttar Pradesh,Bareilly,Bareilly station 2,Lake,19,2021-02-26,2025-08-15
+Uttar Pradesh,Bareilly,Bareilly station 3,Groundwater,17,2021-03-12,2025-11-12
+Uttar Pradesh,Bareilly,Bareilly station 4,Reservoir,20,2021-05-13,2025-10-20
+Uttar Pradesh,Bareilly,Bareilly station 5,Well,17,2021-03-19,2025-09-30
+Uttar Pradesh,Bareilly,Bareilly station 6,Municipal supply,21,2021-02-18,2025-11-18
+Uttar Pradesh,Jhansi,Jhansi station 1,River,27,2021-09-14,2025-12-23
+Uttar Pradesh,Jhansi,Jhansi station 2,Lake,20,2021-01-28,2025-12-19
+Uttar Pradesh,Jhansi,Jhansi station 3,Groundwater,13,2021-01-12,2025-12-02
+Uttar Pradesh,Jhansi,Jhansi station 4,Reservoir,22,2021-03-02,2025-12-19
+Uttar Pradesh,Jhansi,Jhansi station 5,Well,16,2021-03-01,2025-02-14
+Uttar Pradesh,Jhansi,Jhansi station 6,Municipal supply,26,2021-07-08,2025-12-24
+Uttar Pradesh,Mathura,Mathura station 1,River,15,2021-04-11,2025-09-29
+Uttar Pradesh,Mathura,Mathura station 2,Lake,9,2021-09-05,2025-07-25
+Uttar Pradesh,Mathura,Mathura station 3,Groundwater,22,2021-03-19,2025-10-13
+Uttar Pradesh,Mathura,Mathura station 4,Reservoir,14,2021-04-19,2025-12-06
+Uttar Pradesh,Mathura,Mathura station 5,Well,19,2021-04-02,2025-03-29
+Uttar Pradesh,Mathura,Mathura station 6,Municipal supply,16,2021-07-04,2025-09-23
+Uttar Pradesh,Meerut,Meerut station 1,River,20,2021-04-09,2025-08-18
+Uttar Pradesh,Meerut,Meerut station 2,Lake,22,2021-01-16,2025-09-17
+Uttar Pradesh,Meerut,Meerut station 3,Groundwater,9,2021-06-15,2025-09-01
+Uttar Pradesh,Meerut,Meerut station 4,Reservoir,12,2021-01-20,2025-12-08
+Uttar Pradesh,Meerut,Meerut station 5,Well,20,2021-01-31,2025-12-30
+Uttar Pradesh,Meerut,Meerut station 6,Municipal supply,20,2021-03-12,2025-08-12

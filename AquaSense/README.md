@@ -28,9 +28,15 @@ Water quality varies across geographical locations, environmental conditions and
 
 Water monitoring teams could plan repeat sampling and laboratory staff could review unusual readings before publication. In a review meeting, bring both the comparison and a count of records excluded from it. This lets readers distinguish a difference in coverage from a difference in the underlying measurements.
 
-## Existing functionality
+## Completed analysis
 
-The [Python loader](src/load_data.py) locates input files relative to its own folder. It checks for missing files, empty tables and basic parsing errors. Call load_dataset() to obtain a Pandas DataFrame. The [notebook](notebooks/AquaSense.ipynb) previews the first ten rows and lists raw categories for water_source. Later sections provide space for investigation. Running the starter leaves all input files intact.
+- [Complete Jupyter notebook](notebooks/AquaSense.ipynb): guided cleaning, visualizations, statistics, explanations and embedded outputs.
+- [Interactive analytical report](reports/AquaSense_Report.html): standalone offline HTML with 12 charts, tables, findings and district/source/measurement filters.
+- [Markdown report](reports/AquaSense_Report.md): repository-friendly version with linked figures.
+- [Cleaned dataset](data/processed/cleaned_water_quality.csv) and [cleaning audit](data/processed/cleaning_audit.csv): all 5,500 unique observations, original labels and date fields preserved.
+- [Reusable analysis pipeline](src/analysis.py) and [regression tests](tests/test_analysis.py).
+
+The dataset is synthetic; do not interpret the findings as a drinking-water safety assessment.
 
 ### Technology stack
 
@@ -88,27 +94,65 @@ Mixed collection dates and spelling variants in source and district labels can s
 
 ```text
 AquaSense/
-├── assets/
-│   └── banner.png
+├── assets/banner.png
 ├── data/
-│   ├── raw/
-│   │   └── water_quality.csv
-│   ├── processed/
-│   │   └── .gitkeep
-│   └── DATASET.md
-├── notebooks/
-│   └── AquaSense.ipynb
+│   ├── raw/water_quality.csv
+│   ├── DATASET.md
+│   └── processed/              # 16 generated CSV tables
+├── notebooks/AquaSense.ipynb   # complete notebook with outputs
 ├── reports/
-│   └── figures/
-│       └── .gitkeep
+│   ├── figures/                # 12 analytical PNG charts
+│   ├── AquaSense_Report.html   # standalone offline interactive report
+│   └── AquaSense_Report.md     # Markdown report
 ├── src/
-│   └── load_data.py
+│   ├── load_data.py
+│   ├── analysis.py             # shared cleaning, EDA, charts and report
+│   └── build_notebook.py       # rebuild notebook with outputs
+├── tests/test_analysis.py
 ├── requirements.txt
 ├── README.md
 └── CONTRIBUTING.md
 ```
 
-The banner in `assets` illustrates the project. The raw directory holds the source observations described in the dictionary. The dataset guide explains their origins. Keep derived CSVs in `data/processed` and charts in `reports/figures`. Both directories use `.gitkeep` to stay in version control while empty. The notebook contains the investigation, and the script provides reusable input checks. The requirements file lists dependencies. This README covers usage and the contribution guide covers review.
+### Asset flow
+
+```mermaid
+flowchart LR
+    Raw[Raw CSV] --> Loader[Loader]
+    Loader --> Clean[Cleaning and validation]
+    Clean --> Tables[Processed CSV summaries]
+    Tables --> Charts[12 PNG visualizations]
+    Tables --> Report[HTML and Markdown reports]
+    Charts --> Report
+    Clean --> Notebook[Jupyter notebook]
+    Tables --> Notebook
+    Charts --> Notebook
+    Banner[Original banner] --> Report
+    Banner --> Notebook
+```
+
+All numerical assets are produced from the same data by the reusable Python pipeline. The standalone report embeds its charts, banner and filterable group summaries. The notebook and Markdown report reference the shared project files.
+
+### Processed table index
+
+| File | Purpose |
+|---|---|
+| [cleaned_water_quality.csv](data/processed/cleaned_water_quality.csv) | Cleaned observations, audit labels, calendar fields |
+| [cleaning_audit.csv](data/processed/cleaning_audit.csv) | Cleaning decisions and counts |
+| [missingness.csv](data/processed/missingness.csv) | Before/after missing readings |
+| [descriptive_statistics.csv](data/processed/descriptive_statistics.csv) | Overall summary per metric |
+| [source_statistics.csv](data/processed/source_statistics.csv) | Source-level sample sizes, mean, median, IQR |
+| [district_statistics.csv](data/processed/district_statistics.csv) | District-level statistics |
+| [monthly_statistics.csv](data/processed/monthly_statistics.csv) | Calendar-month/source statistics |
+| [annual_statistics.csv](data/processed/annual_statistics.csv) | Year/source statistics |
+| [district_source_coverage.csv](data/processed/district_source_coverage.csv) | District × source count grid |
+| [source_missingness_pct.csv](data/processed/source_missingness_pct.csv) | Missingness rates by source |
+| [pearson_correlation.csv](data/processed/pearson_correlation.csv) | Pairwise-complete Pearson correlations |
+| [correlation_pair_counts.csv](data/processed/correlation_pair_counts.csv) | Available paired readings |
+| [outlier_flags.csv](data/processed/outlier_flags.csv) | Sample-level measurement flags, not deletions |
+| [outlier_summary.csv](data/processed/outlier_summary.csv) | Flag counts and rates |
+| [station_coverage.csv](data/processed/station_coverage.csv) | Station visits and date coverage |
+| [monthly_coverage.csv](data/processed/monthly_coverage.csv) | Year-month/source sample counts |
 
 ## Installation
 
@@ -126,21 +170,28 @@ python -m pip install -r requirements.txt
 
 ## How to run
 
+From the extracted AquaSense directory:
+
 ```sh
-python src/load_data.py
+python src/analysis.py
+python -m unittest discover -s tests -v
 jupyter notebook
 ```
 
-Open [the notebook](notebooks/AquaSense.ipynb), select the environment’s Python kernel and run the cells in order. The data files work offline after installation. If imports fail, check which Python the kernel uses.
+Open [the notebook](notebooks/AquaSense.ipynb), select your environment and run all cells. For a quick review, open [the interactive HTML report](reports/AquaSense_Report.html) in a browser; no server or internet required. Regenerate the notebook with its precomputed outputs after rerunning the pipeline:
+
+```sh
+python src/build_notebook.py
+```
 
 ### Notebook walkthrough
 
-1. Read the problem, objectives and dataset introduction. Identify the meaning of `sample_id` before interpreting row counts.
-2. Run imports and loading. The path check accepts either the project root or its notebooks folder.
-3. Inspect the preview, dimensions, column information and inferred types. Compare field names to the dictionary.
-4. Read the descriptive statistics and blank counts together. The numeric count can be smaller than the row count. Inspect category spelling before grouping.
-5. Use cleaning and preprocessing sections for decisions and checks. Develop exploratory questions, visualizations and statistical comparisons in the following sections.
-6. Link findings to the tables that support them. Explain limitations in the conclusion and record unresolved questions under future enhancements.
+1. Load and inspect the raw data and identify missingness and category variants.
+2. Clean and validate the sample identity, dates, labels and station mappings.
+3. Generate the reproducible analytical tables, reports and figures.
+4. Explore distributions, source differences, correlations, seasonal patterns, district coverage and extreme observations.
+5. Read findings with limitations, sample counts, units and links to the supporting evidence.
+6. Use the configurable district/source comparison or the HTML report's filters.
 
 ## Exploration
 
@@ -175,7 +226,7 @@ A station can be sampled repeatedly. Distinguish a repeat visit from a repeated 
 
 ### Future enhancements
 
-How can readers explore a station over time? Consider building the following extension — offline filterable notebook view. Document inputs and include an example that another contributor can reproduce.
+Add matched station-level longitudinal comparisons, measurement uncertainty and validated real-world laboratory context. The existing notebook and offline report already include configurable district and source comparisons.
 
 ## Contributions
 

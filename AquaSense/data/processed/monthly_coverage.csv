@@ -1,0 +1,361 @@
+year_month,water_source,samples
+2021-01,Groundwater,13
+2021-01,Lake,9
+2021-01,Municipal supply,19
+2021-01,Reservoir,15
+2021-01,River,16
+2021-01,Well,20
+2021-02,Groundwater,12
+2021-02,Lake,8
+2021-02,Municipal supply,16
+2021-02,Reservoir,16
+2021-02,River,17
+2021-02,Well,7
+2021-03,Groundwater,15
+2021-03,Lake,15
+2021-03,Municipal supply,17
+2021-03,Reservoir,16
+2021-03,River,15
+2021-03,Well,18
+2021-04,Groundwater,17
+2021-04,Lake,20
+2021-04,Municipal supply,10
+2021-04,Reservoir,18
+2021-04,River,23
+2021-04,Well,19
+2021-05,Groundwater,11
+2021-05,Lake,16
+2021-05,Municipal supply,10
+2021-05,Reservoir,19
+2021-05,River,24
+2021-05,Well,20
+2021-06,Groundwater,11
+2021-06,Lake,20
+2021-06,Municipal supply,7
+2021-06,Reservoir,21
+2021-06,River,13
+2021-06,Well,22
+2021-07,Groundwater,17
+2021-07,Lake,13
+2021-07,Municipal supply,20
+2021-07,Reservoir,14
+2021-07,River,25
+2021-07,Well,14
+2021-08,Groundwater,12
+2021-08,Lake,10
+2021-08,Municipal supply,15
+2021-08,Reservoir,15
+2021-08,River,15
+2021-08,Well,9
+2021-09,Groundwater,13
+2021-09,Lake,13
+2021-09,Municipal supply,11
+2021-09,Reservoir,14
+2021-09,River,17
+2021-09,Well,11
+2021-10,Groundwater,16
+2021-10,Lake,9
+2021-10,Municipal supply,12
+2021-10,Reservoir,14
+2021-10,River,20
+2021-10,Well,11
+2021-11,Groundwater,16
+2021-11,Lake,13
+2021-11,Municipal supply,18
+2021-11,Reservoir,15
+2021-11,River,16
+2021-11,Well,16
+2021-12,Groundwater,12
+2021-12,Lake,19
+2021-12,Municipal supply,15
+2021-12,Reservoir,19
+2021-12,River,17
+2021-12,Well,16
+2022-01,Groundwater,14
+2022-01,Lake,14
+2022-01,Municipal supply,18
+2022-01,Reservoir,13
+2022-01,River,19
+2022-01,Well,19
+2022-02,Groundwater,10
+2022-02,Lake,15
+2022-02,Municipal supply,20
+2022-02,Reservoir,10
+2022-02,River,9
+2022-02,Well,20
+2022-03,Groundwater,16
+2022-03,Lake,15
+2022-03,Municipal supply,17
+2022-03,Reservoir,16
+2022-03,River,12
+2022-03,Well,10
+2022-04,Groundwater,11
+2022-04,Lake,13
+2022-04,Municipal supply,6
+2022-04,Reservoir,12
+2022-04,River,19
+2022-04,Well,15
+2022-05,Groundwater,8
+2022-05,Lake,16
+2022-05,Municipal supply,11
+2022-05,Reservoir,12
+2022-05,River,15
+2022-05,Well,16
+2022-06,Groundwater,15
+2022-06,Lake,6
+2022-06,Municipal supply,16
+2022-06,Reservoir,18
+2022-06,River,16
+2022-06,Well,17
+2022-07,Groundwater,10
+2022-07,Lake,16
+2022-07,Municipal supply,17
+2022-07,Reservoir,11
+2022-07,River,20
+2022-07,Well,20
+2022-08,Groundwater,33
+2022-08,Lake,20
+2022-08,Municipal supply,10
+2022-08,Reservoir,13
+2022-08,River,15
+2022-08,Well,11
+2022-09,Groundwater,18
+2022-09,Lake,14
+2022-09,Municipal supply,13
+2022-09,Reservoir,15
+2022-09,River,20
+2022-09,Well,14
+2022-10,Groundwater,16
+2022-10,Lake,15
+2022-10,Municipal supply,17
+2022-10,Reservoir,16
+2022-10,River,9
+2022-10,Well,14
+2022-11,Groundwater,17
+2022-11,Lake,14
+2022-11,Municipal supply,12
+2022-11,Reservoir,19
+2022-11,River,17
+2022-11,Well,19
+2022-12,Groundwater,20
+2022-12,Lake,22
+2022-12,Municipal supply,11
+2022-12,Reservoir,17
+2022-12,River,14
+2022-12,Well,16
+2023-01,Groundwater,19
+2023-01,Lake,12
+2023-01,Municipal supply,11
+2023-01,Reservoir,16
+2023-01,River,16
+2023-01,Well,19
+2023-02,Groundwater,15
+2023-02,Lake,11
+2023-02,Municipal supply,14
+2023-02,Reservoir,16
+2023-02,River,13
+2023-02,Well,10
+2023-03,Groundwater,13
+2023-03,Lake,22
+2023-03,Municipal supply,22
+2023-03,Reservoir,10
+2023-03,River,15
+2023-03,Well,16
+2023-04,Groundwater,18
+2023-04,Lake,18
+2023-04,Municipal supply,10
+2023-04,Reservoir,12
+2023-04,River,28
+2023-04,Well,15
+2023-05,Groundwater,13
+2023-05,Lake,11
+2023-05,Municipal supply,10
+2023-05,Reservoir,12
+2023-05,River,14
+2023-05,Well,15
+2023-06,Groundwater,14
+2023-06,Lake,20
+2023-06,Municipal supply,14
+2023-06,Reservoir,7
+2023-06,River,13
+2023-06,Well,13
+2023-07,Groundwater,24
+2023-07,Lake,11
+2023-07,Municipal supply,16
+2023-07,Reservoir,24
+2023-07,River,11
+2023-07,Well,11
+2023-08,Groundwater,21
+2023-08,Lake,17
+2023-08,Municipal supply,18
+2023-08,Reservoir,16
+2023-08,River,11
+2023-08,Well,12
+2023-09,Groundwater,18
+2023-09,Lake,13
+2023-09,Municipal supply,14
+2023-09,Reservoir,20
+2023-09,River,22
+2023-09,Well,18
+2023-10,Groundwater,14
+2023-10,Lake,17
+2023-10,Municipal supply,14
+2023-10,Reservoir,13
+2023-10,River,12
+2023-10,Well,10
+2023-11,Groundwater,18
+2023-11,Lake,18
+2023-11,Municipal supply,18
+2023-11,Reservoir,18
+2023-11,River,13
+2023-11,Well,14
+2023-12,Groundwater,24
+2023-12,Lake,22
+2023-12,Municipal supply,20
+2023-12,Reservoir,16
+2023-12,River,13
+2023-12,Well,15
+2024-01,Groundwater,13
+2024-01,Lake,13
+2024-01,Municipal supply,14
+2024-01,Reservoir,13
+2024-01,River,10
+2024-01,Well,13
+2024-02,Groundwater,11
+2024-02,Lake,18
+2024-02,Municipal supply,13
+2024-02,Reservoir,22
+2024-02,River,14
+2024-02,Well,14
+2024-03,Groundwater,22
+2024-03,Lake,13
+2024-03,Municipal supply,16
+2024-03,Reservoir,16
+2024-03,River,13
+2024-03,Well,17
+2024-04,Groundwater,18
+2024-04,Lake,21
+2024-04,Municipal supply,17
+2024-04,Reservoir,18
+2024-04,River,20
+2024-04,Well,15
+2024-05,Groundwater,18
+2024-05,Lake,19
+2024-05,Municipal supply,16
+2024-05,Reservoir,14
+2024-05,River,13
+2024-05,Well,17
+2024-06,Groundwater,21
+2024-06,Lake,15
+2024-06,Municipal supply,13
+2024-06,Reservoir,12
+2024-06,River,18
+2024-06,Well,15
+2024-07,Groundwater,19
+2024-07,Lake,11
+2024-07,Municipal supply,15
+2024-07,Reservoir,14
+2024-07,River,17
+2024-07,Well,11
+2024-08,Groundwater,16
+2024-08,Lake,20
+2024-08,Municipal supply,14
+2024-08,Reservoir,24
+2024-08,River,14
+2024-08,Well,18
+2024-09,Groundwater,18
+2024-09,Lake,16
+2024-09,Municipal supply,15
+2024-09,Reservoir,8
+2024-09,River,11
+2024-09,Well,22
+2024-10,Groundwater,16
+2024-10,Lake,20
+2024-10,Municipal supply,20
+2024-10,Reservoir,11
+2024-10,River,15
+2024-10,Well,15
+2024-11,Groundwater,17
+2024-11,Lake,20
+2024-11,Municipal supply,14
+2024-11,Reservoir,9
+2024-11,River,11
+2024-11,Well,12
+2024-12,Groundwater,14
+2024-12,Lake,24
+2024-12,Municipal supply,13
+2024-12,Reservoir,8
+2024-12,River,15
+2024-12,Well,18
+2025-01,Groundwater,13
+2025-01,Lake,9
+2025-01,Municipal supply,17
+2025-01,Reservoir,11
+2025-01,River,13
+2025-01,Well,24
+2025-02,Groundwater,17
+2025-02,Lake,18
+2025-02,Municipal supply,11
+2025-02,Reservoir,12
+2025-02,River,17
+2025-02,Well,15
+2025-03,Groundwater,16
+2025-03,Lake,10
+2025-03,Municipal supply,18
+2025-03,Reservoir,15
+2025-03,River,17
+2025-03,Well,19
+2025-04,Groundwater,9
+2025-04,Lake,11
+2025-04,Municipal supply,22
+2025-04,Reservoir,12
+2025-04,River,19
+2025-04,Well,10
+2025-05,Groundwater,16
+2025-05,Lake,17
+2025-05,Municipal supply,17
+2025-05,Reservoir,15
+2025-05,River,20
+2025-05,Well,13
+2025-06,Groundwater,10
+2025-06,Lake,14
+2025-06,Municipal supply,16
+2025-06,Reservoir,13
+2025-06,River,17
+2025-06,Well,10
+2025-07,Groundwater,12
+2025-07,Lake,15
+2025-07,Municipal supply,16
+2025-07,Reservoir,20
+2025-07,River,23
+2025-07,Well,12
+2025-08,Groundwater,12
+2025-08,Lake,16
+2025-08,Municipal supply,12
+2025-08,Reservoir,11
+2025-08,River,20
+2025-08,Well,13
+2025-09,Groundwater,16
+2025-09,Lake,15
+2025-09,Municipal supply,22
+2025-09,Reservoir,11
+2025-09,River,11
+2025-09,Well,25
+2025-10,Groundwater,16
+2025-10,Lake,24
+2025-10,Municipal supply,16
+2025-10,Reservoir,13
+2025-10,River,16
+2025-10,Well,15
+2025-11,Groundwater,17
+2025-11,Lake,11
+2025-11,Municipal supply,16
+2025-11,Reservoir,8
+2025-11,River,15
+2025-11,Well,21
+2025-12,Groundwater,11
+2025-12,Lake,13
+2025-12,Municipal supply,13
+2025-12,Reservoir,16
+2025-12,River,13
+2025-12,Well,17
