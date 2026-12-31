@@ -1,0 +1,121 @@
+crop_name,irrigation_category,record_count,avg_yield_t_per_ha
+ Bajra ,Rainfed (0%),1,1.9409861577524776
+ Bajra ,Mostly Irrigated (>=50%),4,1.8015753644613715
+ Bajra ,Partially Irrigated (<50%),1,1.3333182665119805
+ Chickpea ,Mostly Irrigated (>=50%),5,1.044616619819187
+ Chickpea ,Partially Irrigated (<50%),4,0.9492063087657128
+ Chickpea ,Rainfed (0%),2,0.9159587333953588
+ Cotton ,Mostly Irrigated (>=50%),3,1.964301762860563
+ Cotton ,Partially Irrigated (<50%),6,1.5359290829891854
+ Groundnut ,Rainfed (0%),1,1.8479484518188163
+ Groundnut ,Mostly Irrigated (>=50%),22,1.7652262253000133
+ Groundnut ,Partially Irrigated (<50%),7,1.6563049516108772
+ Jowar ,Rainfed (0%),1,1.614901524958032
+ Jowar ,Mostly Irrigated (>=50%),13,1.4419232469083103
+ Jowar ,Partially Irrigated (<50%),13,1.145001588830847
+ Maize ,Rainfed (0%),1,3.834649661987255
+ Maize ,Mostly Irrigated (>=50%),20,3.5170900507340086
+ Maize ,Partially Irrigated (<50%),8,3.224209078626575
+ Mustard ,Rainfed (0%),2,1.3609132071326802
+ Mustard ,Mostly Irrigated (>=50%),6,1.3519157851646113
+ Mustard ,Partially Irrigated (<50%),7,1.0070927887427914
+ Rice ,Partially Irrigated (<50%),4,3.0261143949429217
+ Rice ,Mostly Irrigated (>=50%),20,2.815096393011959
+ Rice ,Rainfed (0%),4,2.6796336879403087
+ Soybean ,Mostly Irrigated (>=50%),5,1.4887426938448898
+ Soybean ,Rainfed (0%),1,1.4770467681425925
+ Soybean ,Partially Irrigated (<50%),4,1.212288326455091
+ Sugarcane ,Mostly Irrigated (>=50%),21,71.45520808913545
+ Tur ,Mostly Irrigated (>=50%),4,1.130856084740889
+ Tur ,Partially Irrigated (<50%),1,0.9314937157167331
+ Tur ,Rainfed (0%),1,0.9202032147217466
+ Wheat ,Mostly Irrigated (>=50%),6,3.642241823015832
+ Wheat ,Partially Irrigated (<50%),2,2.681693015391052
+BAJRA,Mostly Irrigated (>=50%),3,1.933975822224216
+BAJRA,Partially Irrigated (<50%),3,1.292603655326923
+Bajra,Mostly Irrigated (>=50%),327,1.6887320151938707
+Bajra,Rainfed (0%),26,1.4515808188266974
+Bajra,Partially Irrigated (<50%),281,1.4241485001399894
+CHICKPEA,Mostly Irrigated (>=50%),4,1.049576822726524
+CHICKPEA,Partially Irrigated (<50%),8,0.8059404549512629
+COTTON,Mostly Irrigated (>=50%),5,1.6775552088303392
+COTTON,Rainfed (0%),1,1.5282115477745999
+COTTON,Partially Irrigated (<50%),9,1.5078998371893757
+Chickpea,Mostly Irrigated (>=50%),453,1.0349430442495071
+Chickpea,Rainfed (0%),43,1.0105257780981904
+Chickpea,Partially Irrigated (<50%),487,0.8498173265791173
+Cotton,Mostly Irrigated (>=50%),291,1.766916942371978
+Cotton,Rainfed (0%),39,1.6263938378062102
+Cotton,Partially Irrigated (<50%),300,1.5020327464942753
+GROUNDNUT,Mostly Irrigated (>=50%),15,1.67469847084062
+GROUNDNUT,Partially Irrigated (<50%),4,1.6244617547137925
+Groundnut,Rainfed (0%),88,1.697378144756996
+Groundnut,Mostly Irrigated (>=50%),1553,1.6907189438552612
+Groundnut,Partially Irrigated (<50%),306,1.6194528273573185
+JOWAR,Mostly Irrigated (>=50%),10,1.4720626238797414
+JOWAR,Partially Irrigated (<50%),10,1.264274121264912
+Jowar,Mostly Irrigated (>=50%),808,1.4154389293053946
+Jowar,Rainfed (0%),75,1.2898037386146661
+Jowar,Partially Irrigated (<50%),821,1.1750084586543568
+MAIZE,Mostly Irrigated (>=50%),26,3.518147694106424
+MAIZE,Partially Irrigated (<50%),9,3.0944624439992126
+MAIZE,Rainfed (0%),1,2.948045461202117
+MUSTARD,Mostly Irrigated (>=50%),3,1.2690919445721855
+MUSTARD,Partially Irrigated (<50%),7,0.9519825518412873
+MUSTARD,Rainfed (0%),1,0.9257601933121344
+Maize,Mostly Irrigated (>=50%),2041,3.5628502802220012
+Maize,Rainfed (0%),108,3.3921383993950105
+Maize,Partially Irrigated (<50%),799,3.059089175685015
+Mustard,Mostly Irrigated (>=50%),511,1.2319088258282203
+Mustard,Rainfed (0%),44,1.1524562004082617
+Mustard,Partially Irrigated (<50%),483,1.014532984826197
+RICE,Mostly Irrigated (>=50%),14,3.091520419192293
+RICE,Partially Irrigated (<50%),3,2.777006642332084
+Rice,Rainfed (0%),80,3.0214307480707556
+Rice,Mostly Irrigated (>=50%),1542,2.9788566509203234
+Rice,Partially Irrigated (<50%),307,2.8771242898730764
+SOYBEAN,Mostly Irrigated (>=50%),6,1.5616514252907647
+SOYBEAN,Partially Irrigated (<50%),3,1.2097317112634043
+SUGARCANE,Mostly Irrigated (>=50%),13,67.05520617932547
+Soybean,Rainfed (0%),22,1.5077276867806282
+Soybean,Mostly Irrigated (>=50%),283,1.4765222123566542
+Soybean,Partially Irrigated (<50%),304,1.2298586566383414
+Sugarcane,Mostly Irrigated (>=50%),1215,70.02409637774366
+Sugarcane,Rainfed (0%),43,68.54682583621023
+TUR,Mostly Irrigated (>=50%),2,0.9720224648617244
+TUR,Partially Irrigated (<50%),3,0.9631921365962319
+Tur,Mostly Irrigated (>=50%),280,1.065934751130577
+Tur,Rainfed (0%),21,0.966320216814403
+Tur,Partially Irrigated (<50%),342,0.9026824768530632
+WHEAT,Mostly Irrigated (>=50%),3,3.357058131077293
+WHEAT,Partially Irrigated (<50%),9,2.7098644771798823
+Wheat,Mostly Irrigated (>=50%),465,3.3115065870160834
+Wheat,Rainfed (0%),40,3.045693423563489
+Wheat,Partially Irrigated (<50%),523,2.725016056070725
+bajra,Rainfed (0%),1,1.93782732978851
+bajra,Mostly Irrigated (>=50%),3,1.8646354670269176
+bajra,Partially Irrigated (<50%),5,1.42780847902441
+chickpea,Mostly Irrigated (>=50%),5,1.1402430312434897
+chickpea,Partially Irrigated (<50%),6,0.8385193747835759
+cotton,Mostly Irrigated (>=50%),1,2.0922174581701047
+cotton,Partially Irrigated (<50%),5,1.6151913170667143
+groundnut,Rainfed (0%),1,2.291371909340659
+groundnut,Mostly Irrigated (>=50%),18,1.6824890250266846
+groundnut,Partially Irrigated (<50%),3,1.4850782970107919
+jowar,Mostly Irrigated (>=50%),11,1.3147333479560592
+jowar,Partially Irrigated (<50%),9,1.2333503576037894
+maize,Mostly Irrigated (>=50%),23,3.515418342595033
+maize,Partially Irrigated (<50%),16,2.9514609100502085
+mustard,Rainfed (0%),1,1.296211960101872
+mustard,Mostly Irrigated (>=50%),4,1.2447628522248797
+mustard,Partially Irrigated (<50%),9,0.9693590232621949
+rice,Mostly Irrigated (>=50%),14,3.0818442612400756
+rice,Partially Irrigated (<50%),2,3.057604679997118
+rice,Rainfed (0%),1,2.774080166219375
+soybean,Mostly Irrigated (>=50%),2,1.4143356520215717
+soybean,Partially Irrigated (<50%),1,1.2393210734262026
+sugarcane,Mostly Irrigated (>=50%),8,73.11179341075743
+tur,Mostly Irrigated (>=50%),4,1.0776027919061983
+tur,Partially Irrigated (<50%),4,0.8497531556314261
+wheat,Mostly Irrigated (>=50%),11,3.1667146005996343
+wheat,Partially Irrigated (<50%),13,2.720811440321183
