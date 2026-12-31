@@ -16,7 +16,8 @@ The objective is to trace each chart back to recorded observations. Use the dash
 
 ## Workspace
 
-- **Overview** — Compare valid trips, all rows, mean minutes, station count and membership bars.
+- **Overview** — Compare valid trips, all rows, mean minutes, station count, membership bars and geographic data quality for starting and ending coordinates.
+
 - **Trip Explorer** — Use membership and calendar bounds, then search the table using its toolbar. Check missing counts against selected rows.
 - **Travel Patterns** — Read departure counts by hour and weekday, the ten busiest named starts and a duration histogram in minutes.
 - **Station Map** — Choose station names and open blue markers. The coordinate table includes departure counts.
@@ -122,6 +123,19 @@ Parse ISO start and end clocks independently. The overview counts all selected r
 
 A DataFrame holds one source record per row. Grouping combines rows with a common label. Counts measure frequency, while the arithmetic mean divides the observed sum by its valid count. Empty groups and missing measurements have distinct meanings. Exact duplicates remain in the raw file. Zero minutes remain valid. Negative and invalid intervals appear separately.
 
+### Geographic data quality
+
+UrbanFlow validates both starting and ending station coordinate pairs.
+
+- **Valid:** Both latitude and longitude are numeric and within their geographic ranges.
+- **Missing:** At least one coordinate is null or contains a recognized missing marker.
+- **Non-numeric:** A coordinate contains a value that cannot be converted to a number.
+- **Out-of-range:** Latitude is outside -90 to 90 degrees, or longitude is outside -180 to 180 degrees.
+
+The Overview dashboard reports these categories separately for the currently selected records. Coordinate quality is calculated from the original source values before invalid coordinates are normalized to missing values in the cleaned analytical copy.
+
+Missing, non-numeric and out-of-range categories are mutually exclusive at the coordinate-pair level. Valid pairs contain two numeric, in-range coordinates.
+
 ## Architecture
 
 ```mermaid
@@ -188,8 +202,10 @@ Paths are relative to `UrbanFlow/`.
 | `src/charts.py` | Chart construction and labels |
 | `src/data_loader.py` | Raw validation and loading |
 | `src/map_visualization.py` | Departure markers |
-| `src/preprocessing.py` | Typed copy and calendar selection |
-| `src/station_analysis.py` | Station ranks and point selection |
+| `src/preprocessing.py` | Typed copy, timestamp handling and start/end coordinate validation |
+| `src/station_analysis.py` | Station ranks, point selection and coordinate quality reporting |
+| `tests/test_preprocessing.py` | Offline regression tests for timestamp and coordinate validation |
+| `tests/test_station_analysis.py` | Offline tests for coordinate quality classification |
 | `src/trip_analysis.py` | Duration and calendar groups |
 | `tests/test_data_loader.py` | Offline regression tests |
 | `tests/test_trip_analysis.py` | Offline regression tests |

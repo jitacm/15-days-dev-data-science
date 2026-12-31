@@ -1,5 +1,6 @@
 """Urban Mobility and Bicycle Sharing Analysis."""
 
+
 import json
 import streamlit as st
 import pandas as pd
@@ -141,6 +142,40 @@ if page == pages[0]:
         metrics(2)
     charts.series(a.memberships(d), "Membership", "Valid trips")
     st.caption("Trip starts measure recorded activity, not bicycle availability.")
+
+    st.divider()
+    st.subheader("Geographic Data Quality")
+    st.caption(
+        "Coordinate quality for the currently selected records. "
+        "Missing, non-numeric and out-of-range coordinates are reported separately."
+    )
+
+    quality = b.coordinate_quality(raw.loc[d.index])
+    start = quality["start"]
+    end = quality["end"]
+
+    q1, q2 = st.columns(2)
+
+    with q1:
+        st.markdown("**Starting station coordinates**")
+        if start["available"]:
+            st.metric("Valid coordinate pairs", f'{start["valid"]:,}')
+            st.metric("Missing coordinate pairs", f'{start["missing"]:,}')
+            st.metric("Non-numeric coordinate pairs", f'{start["non_numeric"]:,}')
+            st.metric("Out-of-range coordinate pairs", f'{start["out_of_range"]:,}')
+        else:
+            st.info("Starting coordinate columns unavailable.")
+
+    with q2:
+        st.markdown("**Ending station coordinates**")
+        if end["available"]:
+            st.metric("Valid coordinate pairs", f'{end["valid"]:,}')
+            st.metric("Missing coordinate pairs", f'{end["missing"]:,}')
+            st.metric("Non-numeric coordinate pairs", f'{end["non_numeric"]:,}')
+            st.metric("Out-of-range coordinate pairs", f'{end["out_of_range"]:,}')
+        else:
+            st.info("Ending coordinate columns unavailable.")
+
 elif page == pages[1]:
     inspect()
 elif page == pages[2]:
