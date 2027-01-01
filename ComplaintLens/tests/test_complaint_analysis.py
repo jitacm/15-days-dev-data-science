@@ -1,4 +1,4 @@
-"""Small artificial examples used only in tests."""
+﻿"""Small artificial examples used only in tests."""
 
 import pandas as pd
 import pytest
@@ -31,6 +31,15 @@ def test_empty_selection(d):
 
 def test_date(d):
     assert d.date.isna().sum() == 1
+
+
+def test_rate_trims_whitespace():
+    frame = pd.DataFrame(
+        {"Timely response?": [" Yes ", "No ", "unknown", ""]},
+        dtype="string",
+    )
+
+    assert b.timely(frame) == (50, 2)
 
 
 def test_count(d):
