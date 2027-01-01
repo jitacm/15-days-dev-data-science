@@ -1,0 +1,9 @@
+{
+  "url": "https://files.consumerfinance.gov/f/documents/CCDB_Export_15_January_2026_through_February_2026.zip",
+  "selection": "CFPB [narrative archive](https://www.consumerfinance.gov/foia-requests/foia-electronic-reading-room/cfpb-consumer-complaint-database-narratives-archive/), January and February 2026 ZIP. Keep the first record then every 40th record in export order. CSV quoting is serialized again without changing field values.",
+  "retrieved_utc": "2026-12-29",
+  "rows": 25960,
+  "columns": 16,
+  "bytes": 9194455,
+  "sha256": "cacf76f7d8f7b3f655ae6755d98ad1b48f1c3f5a947d5e9d561de6b527a67a75"
+}
