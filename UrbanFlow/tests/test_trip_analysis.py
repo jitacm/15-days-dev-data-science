@@ -57,5 +57,29 @@ def test_coordinates(d):
     assert list(b.locations(d).index) == ["Hill"]
 
 
+@pytest.fixture
+def trips():
+    return pd.DataFrame(
+        {
+            "start_station_name": ["Hill", "Hill", "Bay", pd.NA],
+            "end_station_name": ["Bay", "Bay", pd.NA, "Dock"],
+        },
+        dtype="string",
+    )
+
+
+def test_net_flow(trips):
+    flow = b.net_flow(trips)
+    assert list(flow.index) == ["Hill", "Bay", "Dock"]
+    assert flow.loc["Hill"].tolist() == [2, 0, -2]
+    assert flow.loc["Bay"].tolist() == [1, 2, 1]
+    assert flow.loc["Dock"].tolist() == [0, 1, 1]
+
+
+def test_net_flow_empty(trips):
+    flow = b.net_flow(trips.iloc[:0])
+    assert flow.empty and list(flow) == ["Departures", "Arrivals", "Net"]
+
+
 def test_hour(d):
     assert a.hourly(d).loc[9] == 1

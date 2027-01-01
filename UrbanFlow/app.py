@@ -11,6 +11,7 @@ from src import (
     trip_analysis as a,
     station_analysis as b,
     map_visualization as c,
+    rebalancing as r,
 )
 
 NAME = "UrbanFlow"
@@ -154,6 +155,52 @@ elif page == pages[2]:
         b.departures(v).head(10), "Start station", "Departures", horizontal=True
     )
     charts.hist(v.minutes, "Duration (min)")
+    st.subheader("Net station flow")
+    st.caption(
+        "Net is arrivals minus departures in the selected trips. Negative stations lose bicycles and positive stations gain them. Blank station names are skipped. This is a sample of rides, not a count of bicycles at a dock."
+    )
+    left, right = st.columns(2)
+    first = left.selectbox("From hour", range(24), index=0)
+    last = right.selectbox("To hour, included", range(24), index=23)
+    flow = b.net_flow(r.in_hours(v, first, last))
+    st.dataframe(flow)
+    st.subheader("Suggested transfers")
+    left, right = st.columns(2)
+    limit = left.slider("Longest distance (km)", 0.25, 5.0, 1.0, 0.25)
+    worst = right.slider("Losing stations to cover", 1, 30, 10)
+    points = r.positions(v)
+    moves = r.transfers(flow, points, limit, worst)
+    result = r.coverage(flow, moves, worst)
+    if moves.empty:
+        st.info("No gaining station is close enough. Raise the distance.")
+    else:
+        from streamlit_folium import st_folium
+
+        st.write(
+            f"{len(moves)} transfers offset {result['Offset']:,} of {result['Lost']:,} trips lost by these stations ({result['Share']:.0%})."
+        )
+        st.dataframe(
+            moves,
+            hide_index=True,
+            column_config={
+                "Distance km": st.column_config.NumberColumn(format="%.2f")
+            },
+        )
+        st.download_button(
+            "Download transfers",
+            moves.to_csv(index=False).encode("utf-8"),
+            f"transfers-{first:02d}-{last:02d}.csv",
+            "text/csv",
+        )
+        st_folium(
+            c.build_transfers(moves, flow, points),
+            height=420,
+            use_container_width=True,
+            returned_objects=[],
+        )
+    st.caption(
+        "The largest losses are covered first, each from the nearest gaining stations. Red stations lose trips and green stations gain them. Distances are straight lines. Counts add up the sampled trips of every selected day, so use them to compare stations, not as a number of bicycles to move."
+    )
 elif page == pages[3]:
     from streamlit_folium import st_folium
 
