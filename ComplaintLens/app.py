@@ -130,7 +130,7 @@ def inspect():
         ).assign(Parsed=d.date.to_numpy()),
         hide_index=True,
     )
-    missing = selected.replace(["", "?", "None", "null"], pd.NA).isna().sum()
+    missing = clean(selected)[selected.columns].isna().sum()
     st.subheader("Field guide · selected rows")
     st.dataframe(
         dictionary.assign(
