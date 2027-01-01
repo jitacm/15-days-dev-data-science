@@ -1,0 +1,7 @@
+[data-testid="stMainBlockContainer"] {max-width:1440px;padding-top:3.5rem}
+h1,h2 {letter-spacing:-.035em;font-family:Georgia,serif}
+[data-testid="stMetric"] {padding:1rem;background:#FFFFFF;box-shadow:0 6px 24px #0000000a;border-radius:0;border-bottom:2px solid #D4A017}
+[data-testid="stMetricValue"] {font-size:clamp(1.15rem,2.2vw,2rem)}
+[data-testid="stMain"] img {border-radius:0px}
+[data-testid="stSidebar"] h2 {color:#fff}
+@media(max-width:700px){[data-testid="stMainBlockContainer"]{padding:3.5rem 1rem 2rem}}

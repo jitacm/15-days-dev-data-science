@@ -1,0 +1,17 @@
+Field,Type,Meaning,Unit,Example,If missing
+Date received,date/time,Receipt day,calendar date,2026-02-08,"Unknown, excluded from calculation"
+Product,text,Financial product,—,Credit reporting or other personal consumer reports,Unreported or inapplicable
+Sub-product,text,Product detail,—,Credit reporting,Unreported or inapplicable
+Issue,text,Issue category,—,Problem with a company's investigation into an existing problem,Unreported or inapplicable
+Sub-issue,text,Issue detail,—,Problem with personal statement of dispute,Unreported or inapplicable
+Consumer complaint narrative,text,Public redacted text,—,Withheld for privacy,No public narrative
+Company public response,text,Company public statement,—,Company has responded to the consumer and the CFPB and chooses not to provide ,Unreported or inapplicable
+Company,text,Company name,—,"CITIBANK, N.A.",Unreported or inapplicable
+State,text,State or territory,—,NY,Unreported or inapplicable
+ZIP code,text,Published postal code,—,Withheld for privacy,Unreported or inapplicable
+Tags,text,Consumer tags,—,Withheld for privacy,Unreported or inapplicable
+Submitted via,text,Intake channel,—,Web,Unreported or inapplicable
+Date sent to company,date/time,Dispatch day,calendar date,2026-02-08,"Unknown, excluded from calculation"
+Company response to consumer,text,Response category,—,Closed with non-monetary relief,Unreported or inapplicable
+Timely response?,text,Timeliness flag,—,Yes,Unreported or inapplicable
+Complaint ID,text,Complaint identifier,—,Withheld for privacy,Unreported or inapplicable
