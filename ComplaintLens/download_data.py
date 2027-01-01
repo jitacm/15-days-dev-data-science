@@ -49,10 +49,16 @@ def acquire():
     meta = RAW.parents[1] / "metadata/snapshot.json"
     if RAW.exists():
         info = manifest(RAW)
-        if meta.exists() and json.loads(meta.read_text())["sha256"] != info["sha256"]:
-            raise ValueError(
-                "Snapshot differs from metadata. Preserve it and inspect before use."
-            )
+
+        if meta.exists():
+            if json.loads(meta.read_text())["sha256"] != info["sha256"]:
+                raise ValueError(
+                    "Snapshot differs from metadata. Preserve it and inspect before use."
+                )
+        else:
+            meta.parent.mkdir(exist_ok=True, parents=True)
+            meta.write_text(json.dumps(info, indent=2))
+
         print("Reusing", RAW, info["rows"])
         return
     with TemporaryDirectory(dir=RAW.parent) as folder:
