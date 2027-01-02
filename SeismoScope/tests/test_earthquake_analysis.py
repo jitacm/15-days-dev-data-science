@@ -2,7 +2,7 @@
 
 import pandas as pd
 import pytest
-from src.preprocessing import clean, window
+from src.preprocessing import clean, window, validate_coordinates
 from src import magnitude_analysis as a, temporal_analysis as b, earthquake_map as c
 
 
@@ -62,3 +62,52 @@ def test_mean(d):
 
 def test_empty(d):
     assert a.summary(d.iloc[:0])["Events"] == 0
+
+
+from src.preprocessing import validate_coordinates
+
+
+def test_valid_coordinates():
+    frame = pd.DataFrame({
+        "latitude": ["0", "90", "-90"],
+        "longitude": ["0", "180", "-180"],
+    })
+
+    result = validate_coordinates(frame)
+
+    assert result["coordinate_valid"].all()
+
+
+@pytest.mark.parametrize(
+    "latitude,longitude,expected_issue",
+    [
+        ("", "10", "latitude_missing"),
+        ("abc", "10", "latitude_non_numeric"),
+        ("inf", "10", "latitude_non_finite"),
+        ("91", "10", "latitude_out_of_range"),
+        ("10", "181", "longitude_out_of_range"),
+        ("10", "?", "longitude_missing"),
+    ],
+)
+def test_invalid_coordinates(latitude, longitude, expected_issue):
+    frame = pd.DataFrame({
+        "latitude": [latitude],
+        "longitude": [longitude],
+    })
+
+    result = validate_coordinates(frame)
+
+    assert not result["coordinate_valid"].iloc[0]
+    assert expected_issue in result["coordinate_issue"].iloc[0]
+
+
+def test_coordinate_validation_preserves_source():
+    frame = pd.DataFrame({
+        "latitude": ["91"],
+        "longitude": ["10"],
+    })
+    original = frame.copy()
+
+    validate_coordinates(frame)
+
+    pd.testing.assert_frame_equal(frame, original)

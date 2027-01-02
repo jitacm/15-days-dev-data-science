@@ -1,11 +1,15 @@
 """Earthquake map for SeismoScope."""
 
 import folium
+from src.preprocessing import validate_coordinates
 from html import escape
 
 
 def points(d):
-    return d.loc[d.latitude.between(-90, 90) & d.longitude.between(-180, 180)]
+    validated = validate_coordinates(d)
+    return validated.loc[validated["coordinate_valid"]].drop(
+        columns=["coordinate_valid", "coordinate_issue"]
+    )
 
 
 def build(d):

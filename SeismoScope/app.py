@@ -148,39 +148,58 @@ elif page == pages[1]:
     event = st.selectbox("Event ID", d.id.dropna().unique())
     st.dataframe(d.loc[d.id == event].T.astype(str))
     inspect()
+
 elif page == pages[2]:
     from streamlit_folium import st_folium
+    from src.preprocessing import validate_coordinates
+
+    validated = validate_coordinates(d)
+
+    valid_count = int(validated["coordinate_valid"].sum())
+    invalid_count = len(validated) - valid_count
+
+    left, right = st.columns(2)
+    left.metric("Valid coordinates", f"{valid_count:,}")
+    right.metric("Invalid coordinates", f"{invalid_count:,}")
+
+    if invalid_count:
+        with st.expander("View invalid coordinate records"):
+            invalid = validated.loc[
+                ~validated["coordinate_valid"],
+                ["id", "latitude", "longitude", "coordinate_issue"],
+            ]
+            st.dataframe(invalid, hide_index=True)
 
     points = c.points(d).sort_values("date", ascending=False)
+
     if points.empty:
-        st.info("No valid coordinates.")
+        st.info("No valid coordinates available for mapping.")
         st.stop()
+
     batch = st.number_input(
-        "Map page · 500 events per page, newest first", 1, (len(points) + 499) // 500, 1
+        "Map page · 500 events per page, newest first",
+        1,
+        (len(points) + 499) // 500,
+        1,
     )
+
     chunk = points.iloc[(batch - 1) * 500 : batch * 500]
+
     st.caption(
         "Larger circles indicate higher magnitude. Cyan <5 · yellow 5 to <6 · orange ≥6 · gray unknown. Coordinates below remain available offline."
     )
-    st_folium(c.build(chunk), height=520, use_container_width=True, returned_objects=[])
-    st.dataframe(chunk[["id", "date", "latitude", "longitude", "depth", "mag"]])
-elif page == pages[3]:
-    left, right = st.columns(2)
-    with left:
-        charts.hist(d.mag, "Magnitude")
-    with right:
-        charts.hist(d.depth, "Depth (km)")
-    charts.show(
-        px.scatter(
-            d.dropna(subset=["mag", "depth"]),
-            x="mag",
-            y="depth",
-            labels={"mag": "Magnitude", "depth": "Depth (km)"},
-            hover_name="id",
-            opacity=0.55,
-        )
+
+    st_folium(
+        c.build(chunk),
+        height=520,
+        use_container_width=True,
+        returned_objects=[],
     )
-    st.dataframe(d[["mag", "depth"]].describe())
+
+    st.dataframe(
+        chunk[["id", "date", "latitude", "longitude", "depth", "mag"]]
+    )
+
 elif page == pages[4]:
     months = b.monthly(d)
     charts.series(months.Events, "Month (UTC)", "Events")
