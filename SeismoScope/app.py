@@ -1,9 +1,9 @@
 """Global Earthquake Pattern Analysis."""
 
-import json
 import streamlit as st
 import pandas as pd
 import plotly.express as px
+from src.metadata import load_metadata
 from src.data_loader import ROOT, RAW, load
 from src.preprocessing import clean, window
 from src import (
@@ -46,7 +46,7 @@ try:
     dictionary = pd.read_csv(
         ROOT / "data/metadata/fields.csv", index_col=0, keep_default_na=False
     )
-    metadata = json.loads((ROOT / "data/metadata/snapshot.json").read_text())
+    metadata = load_metadata(ROOT / "data/metadata/snapshot.json")
 except (ValueError, OSError) as error:
     st.error(
         f"Cannot read snapshot. {error}. Check data/metadata and data/raw. Run python download_data.py for absent data."
