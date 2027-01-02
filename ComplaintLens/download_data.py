@@ -49,10 +49,30 @@ def acquire():
     meta = RAW.parents[1] / "metadata/snapshot.json"
     if RAW.exists():
         info = manifest(RAW)
-        if meta.exists() and json.loads(meta.read_text())["sha256"] != info["sha256"]:
-            raise ValueError(
-                "Snapshot differs from metadata. Preserve it and inspect before use."
-            )
+
+        if meta.exists():
+            try:
+                metadata = json.loads(meta.read_text(encoding="utf-8"))
+            except (json.JSONDecodeError, UnicodeDecodeError) as error:
+                raise ValueError(
+                    f"Invalid snapshot metadata at {meta}: expected valid JSON."
+                ) from error
+
+            if (
+                not isinstance(metadata, dict)
+                or not isinstance(metadata.get("sha256"), str)
+                or not metadata["sha256"].strip()
+            ):
+                raise ValueError(
+                    f"Invalid snapshot metadata at {meta}: "
+                    "expected a non-empty 'sha256' string."
+                )
+
+            if metadata["sha256"] != info["sha256"]:
+                raise ValueError(
+                    "Snapshot differs from metadata. Preserve it and inspect before use."
+                )
+
         print("Reusing", RAW, info["rows"])
         return
     with TemporaryDirectory(dir=RAW.parent) as folder:
